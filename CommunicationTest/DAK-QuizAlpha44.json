@@ -1,0 +1,420 @@
+[
+  {
+    "q": "ನಪುಂಸಕಲಿಂಗಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆಗಳು ಸರಿಯಾಗಿವೆ? ಹೇಳಿಕೆ-1: ಎಲ್ಲಾ ನಿರ್ಜೀವ ವಸ್ತುಗಳು ನಪುಂಸಕ ಲಿಂಗವಾಗಿರುತ್ತವೆ. ಹೇಳಿಕೆ-2: ಪ್ರಾಣಿ ಪಕ್ಷಿ ವರ್ಗಗಳಲ್ಲಿ ಕೆಲವು ನಪುಂಸಕ ಲಿಂಗವಾಗಿರುವುದಿಲ್ಲ.",
+    "o": [
+      "ಹೇಳಿಕೆ-1 ತಪ್ಪು ಮತ್ತು ಹೇಳಿಕೆ-2 ಸರಿ",
+      "ಹೇಳಿಕೆ-1 ಸರಿ ಮತ್ತು ಹೇಳಿಕೆ-2 ತಪ್ಪು",
+      "ಹೇಳಿಕೆ-1 ಸರಿ ಮತ್ತು ಹೇಳಿಕೆ-2 ಸರಿ",
+      "ಹೇಳಿಕೆ-1 ತಪ್ಪು ಮತ್ತು ಹೇಳಿಕೆ-2 ತಪ್ಪು"
+    ],
+    "a": 2,
+    "e": "ಕನ್ನಡ ವ್ಯಾಕರಣದಲ್ಲಿ ನಿರ್ಜೀವ ವಸ್ತುಗಳು ಸಾಮಾನ್ಯವಾಗಿ ನಪುಂಸಕ ಲಿಂಗವಾಗುತ್ತವೆ, ಮತ್ತು ಪ್ರಾಣಿ-ಪಕ್ಷಿಗಳಲ್ಲಿ ಕೆಲವು ಪುಲ್ಲಿಂಗ ಅಥವಾ ಸ್ತ್ರೀಲಿಂಗ ರೂಪಗಳಲ್ಲಿಯೂ ಕಂಡುಬರುತ್ತವೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ನಿತ್ಯ ನಪುಂಸಕ ಲಿಂಗಗಳಿಗೆ ಉದಾಹರಣೆಯಾಗಿವೆ?",
+    "o": [
+      "ನಕ್ಷತ್ರ, ಸೂರ್ಯ, ಚಂದ್ರ, ಜನ",
+      "ವಧು, ಸಿರಿ, ಕನ್ನಿಕೆ, ಕಾವೇರಿ",
+      "ಗುಂಪು, ಸಭೆ, ತಂಡ, ಕೂಸು",
+      "ಬಾಲಕಿ, ವೈದ್ಯೆ, ಗಾಯಕಿ, ಅಧ್ಯಾಪಕಿ"
+    ],
+    "a": 2,
+    "e": "ಕನ್ನಡ ವ್ಯಾಕರಣದಲ್ಲಿ ಸಮೂಹವಾಚಕಗಳು ಮತ್ತು ಕೆಲವು ನಾಮಪದಗಳು ಯಾವಾಗಲೂ ನಪುಂಸಕ ಲಿಂಗದಲ್ಲಿಯೇ ಬಳಕೆಯಾಗುತ್ತವೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಜೋಡಿ ತಪ್ಪಾಗಿದೆ?",
+    "o": [
+      "ಗೌಡತಿ = ಸ್ತ್ರೀಲಿಂಗ",
+      "ಗಂಡಾನೆ = ನಪುಂಸಕ ಲಿಂಗ",
+      "ಮೋಡ = ನಪುಂಸಕಲಿಂಗ",
+      "ಭಯೋತ್ಪಾದಕ = ಪುನ್ನಪುಂಸಕ ಲಿಂಗ"
+    ],
+    "a": 1,
+    "e": "ಗಂಡಾನೆ ಎಂಬುದು ಪುಲ್ಲಿಂಗವನ್ನು ಸೂಚಿಸುವ ಪದವಾಗಿದ್ದು, ನಪುಂಸಕ ಲಿಂಗವಲ್ಲ."
+  },
+  {
+    "q": "ಅರು, ಗಳು, ಅರುಗಳು, ಅಂದಿರು, ಅಂದಿರುಗಳು ಇವು ಈ ಕೆಳಗಿನ ಯಾವುದಕ್ಕೆ ಸಂಬಂಧಿಸಿವೆ?",
+    "o": [
+      "ಏಕವಚನ",
+      "ದ್ವಿವಚನ",
+      "ಬಹುವಚನ",
+      "ನಿತ್ಯ ಏಕವಚನ"
+    ],
+    "a": 2,
+    "e": "ಕನ್ನಡ ವ್ಯಾಕರಣದಲ್ಲಿ ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಂಖ್ಯೆಯನ್ನು ಸೂಚಿಸಲು ನಾಮಪದಗಳಿಗೆ ಈ ಬಹುವಚನ ಪ್ರತ್ಯಯಗಳು ಸೇರುತ್ತವೆ."
+  },
+  {
+    "q": "ಈ ಮುಂದಿನ ಹೇಳಿಕೆಗಳನ್ನು ಗಮನಿಸಿ: ಹೇಳಿಕೆ-I: 'ಗಳು' ಪ್ರತ್ಯಯವು ಪುಲ್ಲಿಂಗ, ಸ್ತ್ರೀಲಿಂಗ, ನಪುಂಸಕ ಲಿಂಗಗಳಲ್ಲಿ ಕೆಲವು ಕಡೆ ಬರುತ್ತದೆ. ಹೇಳಿಕೆ-II: 'ಅರು', 'ಗಳು' ಪ್ರತ್ಯಯಗಳು ಸ್ತ್ರೀಲಿಂಗದ ಬಹುವಚನ ರೂಪದಲ್ಲಿ ಬರುತ್ತವೆ. ತಪ್ಪಾದ ಹೇಳಿಕೆಯನ್ನು ಗುರುತಿಸಿ.",
+    "o": [
+      "ಹೇಳಿಕೆ-I ಮಾತ್ರ ತಪ್ಪು",
+      "ಹೇಳಿಕೆ-I ಮತ್ತು ಹೇಳಿಕೆ-II ಎರಡೂ ತಪ್ಪು",
+      "ಹೇಳಿಕೆ-I ಮತ್ತು ಹೇಳಿಕೆ-II ಎರಡೂ ಸರಿ",
+      "ಹೇಳಿಕೆ-II ಮಾತ್ರ ತಪ್ಪು"
+    ],
+    "a": 3,
+    "e": "'ಗಳು' ಪ್ರತ್ಯಯವು ವಿವಿಧ ಲಿಂಗಗಳಲ್ಲಿ ಬರಬಹುದು, ಆದರೆ 'ಅರು' ಪ್ರತ್ಯಯವು ಸ್ತ್ರೀಲಿಂಗಕ್ಕೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿರದೆ ಸಾಮಾನ್ಯವಾಗಿ ಜನವಾಚಕ ಬಹುವಚನದಲ್ಲಿ ಬಳಕೆಯಾಗುತ್ತದೆ."
+  },
+  {
+    "q": "'ಅಕ್ಕ' ಈ ಪದದ ಬಹುವಚನ ರೂಪ ಯಾವುದು?",
+    "o": [
+      "ಅಕ್ಕಗಳು",
+      "ಅಕ್ಕರು",
+      "ಅಕ್ಕಂದಿರು",
+      "ಅಕ್ಕಯ್ಯಗಳು"
+    ],
+    "a": 2,
+    "e": "ಸಂಬಂಧಸೂಚಕ ಕೆಲವು ಸ್ತ್ರೀಲಿಂಗ ನಾಮಪದಗಳಿಗೆ ಕನ್ನಡದಲ್ಲಿ 'ಅಂದಿರು' ಪ್ರತ್ಯಯ ಸೇರಿ ಬಹುವಚನ ರೂಪವಾಗುತ್ತದೆ."
+  },
+  {
+    "q": "ಗ್ರಹವಾಚಕ ಶಬ್ದಗಳೆಲ್ಲವೂ ಯಾವ ಲಿಂಗಕ್ಕೆ ಸೇರುತ್ತವೆ?",
+    "o": [
+      "ಸ್ತ್ರೀ ನಪುಂಸಕಲಿಂಗಗಳು",
+      "ನಿತ್ಯನಪುಂಸಕಲಿಂಗಗಳು",
+      "ವಾಚ್ಯಲಿಂಗಗಳು",
+      "ಪುನ್ನಪುಂಸಕಲಿಂಗಗಳು"
+    ],
+    "a": 1,
+    "e": "ಕನ್ನಡ ವ್ಯಾಕರಣದ ನಿಯಮದಂತೆ ಖಗೋಳದ ಗ್ರಹಗಳ ಹೆಸರುಗಳು ನಿತ್ಯ ನಪುಂಸಕ ಲಿಂಗವಾಗಿ ಪರಿಗಣಿಸಲ್ಪಡುತ್ತವೆ."
+  },
+  {
+    "q": "ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯಗಳ ಕಾರಕಾರ್ಥಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ ಎಷ್ಟು ಜೋಡಿಗಳು ಸರಿಯಾಗಿ ಹೊಂದಿಕೆ ಆಗಿವೆ? 1. ಕರ್ಮಾರ್ಥ = ಪ್ರಥಮ, 2. ಸಂಪ್ರದಾನ = ಚತುರ್ಥಿ, 3. ಸಂಬಂಧ = ಷಷ್ಠಿ, 4. ಅಪಾದಾನ = ತೃತೀಯಾ.",
+    "o": [
+      "ಒಂದು ಜೋಡಿ",
+      "ಮೂರು ಜೋಡಿ",
+      "ಎರಡು ಜೋಡಿ",
+      "ನಾಲ್ಕು ಜೋಡಿ"
+    ],
+    "a": 2,
+    "e": "ಸಂಪ್ರದಾನಕ್ಕೆ ಚತುರ್ಥಿ ಮತ್ತು ಸಂಬಂಧಕ್ಕೆ ಷಷ್ಠಿ ವಿಭಕ್ತಿ ಸರಿಯಾಗಿದ್ದು, ಕರ್ಮಕ್ಕೆ ದ್ವಿತೀಯಾ ಹಾಗೂ ಅಪಾದಾನಕ್ಕೆ ಪಂಚಮೀ ವಿಭಕ್ತಿ ಸಲ್ಲುತ್ತದೆ."
+  },
+  {
+    "q": "'ಆತನ ದೆಸೆಯಿಂದ ಕೇಡಾಯಿತು' ಮತ್ತು 'ಆತನಿಂದ ಕೇಡಾಯಿತು' ವಾಕ್ಯಗಳಲ್ಲಿ ಯಾವ ವಿಭಕ್ತಿ ಪಲ್ಲಟವಾಗಿದೆ?",
+    "o": [
+      "ಷಷ್ಠಿ ಅರ್ಥದಲ್ಲಿ ಚತುರ್ಥಿ ವಿಭಕ್ತಿ ಪಲ್ಲಟ",
+      "ಪಂಚಮೀ ಅರ್ಥದಲ್ಲಿ ಚತುರ್ಥಿ ವಿಭಕ್ತಿ ಪಲ್ಲಟ",
+      "ಪಂಚಮೀ ಅರ್ಥದಲ್ಲಿ ದ್ವಿತೀಯಾ ವಿಭಕ್ತಿ ಪಲ್ಲಟ",
+      "ಪಂಚಮೀ ಅರ್ಥದಲ್ಲಿ ತೃತೀಯಾ ವಿಭಕ್ತಿ ಪಲ್ಲಟ"
+    ],
+    "a": 3,
+    "e": "ಒಂದು ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯದ ಬದಲಿಗೆ ಅರ್ಥ ಬದಲಾಗದಂತೆ ಮತ್ತೊಂದು ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯವನ್ನು ಬಳಸುವುದೇ ವಿಭಕ್ತಿ ಪಲ್ಲಟವಾಗಿದೆ."
+  },
+  {
+    "q": "'ನಮ್ಮ ಬೋಧಕರು' ಎಂಬುದನ್ನು ವಿಭಕ್ತಿ ಪಲ್ಲಟಗೊಳಿಸಿ ಸರಿಯಾದ ಆಯ್ಕೆಯನ್ನು ಗುರುತಿಸಿ.",
+    "o": [
+      "ನಾವು ಬೋಧಕರು",
+      "ನಮಗೆ ಬೋಧಕರು",
+      "ನೀವು ಬೋಧಕರು",
+      "ಅವರು ಬೋಧಕರು"
+    ],
+    "a": 1,
+    "e": "ಇಲ್ಲಿ ಷಷ್ಠಿ ವಿಭಕ್ತಿ ಅರ್ಥಕ್ಕೆ ಬದಲಾಗಿ ಚತುರ್ಥಿ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ ಬಳಸಿ ಪಲ್ಲಟ ರೂಪವನ್ನು ರಚಿಸಲಾಗಿದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಪದ ಹಿಂದೂಸ್ತಾನಿ ಭಾಷೆಯಿಂದ ಬಂದಿದೆ?",
+    "o": [
+      "ರೈತ",
+      "ಕಂಬ",
+      "ಗುಲಾಮ",
+      "ಕಾಗದ"
+    ],
+    "a": 2,
+    "e": "ಕನ್ನಡ ಭಾಷೆಯ ಶಬ್ದಕೋಶದಲ್ಲಿ ಅನ್ಯದೇಶ್ಯ ಪದಗಳಾಗಿ ಬೇರೆ ಭಾಷೆಗಳಿಂದ ಸೇರ್ಪಡೆಯಾದ ಪದಗಳಲ್ಲಿ ಇದು ಹಿಂದೂಸ್ತಾನಿ ಮೂಲದ ಪದವಾಗಿದೆ."
+  },
+  {
+    "q": "Change into the comparative degree: \"No other metal is as useful as iron.\"",
+    "o": [
+      "Iron is the most useful metal.",
+      "Iron is more useful than any other metal.",
+      "Iron is useful than all metals.",
+      "Iron is as useful as other metals."
+    ],
+    "a": 1,
+    "e": "A positive sentence starting with \"No other\" converts to a comparative degree using \"more\" followed by \"than any other\"."
+  },
+  {
+    "q": "Change into positive degree: \"Delhi is one of the most populated cities in India.\"",
+    "o": [
+      "Delhi is more populated than all cities.",
+      "Delhi is the most populated city.",
+      "Very few cities in India are as populated as Delhi.",
+      "No city is as populated as Delhi."
+    ],
+    "a": 2,
+    "e": "A superlative sentence with \"one of the\" transforms into a positive degree beginning with \"Very few\"."
+  },
+  {
+    "q": "Choose the correct comparative degree: Gold is ____ than silver.",
+    "o": [
+      "Most valuable",
+      "Valuable",
+      "Much valuable",
+      "More valuable"
+    ],
+    "a": 3,
+    "e": "Multisyllabic adjectives like \"valuable\" form their comparative degree with \"more\" before the word \"than\"."
+  },
+  {
+    "q": "Choose the correct positive degree transformation: \"Ramesh is taller than Suresh.\"",
+    "o": [
+      "Suresh is the tallest.",
+      "Suresh is not as tall as Ramesh.",
+      "Ramesh is as tall as Suresh.",
+      "Suresh is taller than Ramesh."
+    ],
+    "a": 1,
+    "e": "Reversing a comparative statement of inequality uses a negative \"as...as\" construction to preserve the exact meaning."
+  },
+  {
+    "q": "Choose the correct superlative degree: \"Very few cities in India are as large as Mumbai.\"",
+    "o": [
+      "Mumbai is larger than all cities in India.",
+      "Mumbai is the largest city in India.",
+      "Mumbai is one of the largest cities in India.",
+      "No city is larger than Mumbai."
+    ],
+    "a": 2,
+    "e": "A positive degree starting with \"Very few\" converts into a superlative form containing \"one of the\"."
+  },
+  {
+    "q": "Choose the correct verb: Each of the students ____ present today.",
+    "o": [
+      "Are",
+      "Is",
+      "Were",
+      "Have"
+    ],
+    "a": 1,
+    "e": "A distributive pronoun like \"Each\" takes a singular verb even when followed by a plural noun phrase."
+  },
+  {
+    "q": "Choose the correct verb: Neither Ravi nor his friends ____ coming to the party.",
+    "o": [
+      "Is",
+      "Was",
+      "Are",
+      "Has"
+    ],
+    "a": 2,
+    "e": "With \"neither...nor\", the verb agrees in number with the subject closest to it, which is plural here."
+  },
+  {
+    "q": "Choose the correct verb: More than one of the candidates ____ disqualified from the examination.",
+    "o": [
+      "Have been",
+      "Has been",
+      "Were",
+      "Are"
+    ],
+    "a": 1,
+    "e": "The expression \"More than one\" grammatically takes a singular verb in standard English usage."
+  },
+  {
+    "q": "Choose the correct verbs: One-third of the students ____ absent, while one-third of the work ____ completed.",
+    "o": [
+      "Is, are",
+      "Are, are",
+      "Is, is",
+      "Are, is"
+    ],
+    "a": 3,
+    "e": "Fractions take a plural verb when referring to countable plural nouns and a singular verb for uncountable nouns."
+  },
+  {
+    "q": "Identify the grammatically correct sentence.",
+    "o": [
+      "The committee has submitted its report.",
+      "The committee have submitted its report.",
+      "The committee are submitted its report.",
+      "The committee were submitted its report."
+    ],
+    "a": 0,
+    "e": "When a collective noun acts as a single unit and is paired with a singular possessive pronoun, it takes a singular verb."
+  },
+  {
+    "q": "Which type of memory is used to store BIOS/UEFI firmware in modern computer systems?",
+    "o": [
+      "SRAM",
+      "DRAM",
+      "Flash Memory",
+      "Cache Memory"
+    ],
+    "a": 2,
+    "e": "Non-volatile rewritable memory allows system firmware to be retained without power and updated when needed."
+  },
+  {
+    "q": "Which register holds the address of the next instruction to be executed?",
+    "o": [
+      "MAR",
+      "Program Counter",
+      "MDR",
+      "Accumulator"
+    ],
+    "a": 1,
+    "e": "During the instruction fetch cycle, this CPU register points to the memory location of the upcoming instruction."
+  },
+  {
+    "q": "Which of the following is volatile memory?",
+    "o": [
+      "EEPROM",
+      "SRAM",
+      "ROM",
+      "Flash Memory"
+    ],
+    "a": 1,
+    "e": "Volatile memory loses its stored data as soon as electrical power is removed from the circuit."
+  },
+  {
+    "q": "What is the primary purpose of POST in a computer?",
+    "o": [
+      "Installing an operating system",
+      "Increasing RAM capacity",
+      "Checking hardware components during startup",
+      "Formatting the hard disk"
+    ],
+    "a": 2,
+    "e": "The power-on self-test runs during booting to verify essential system hardware before loading the operating system."
+  },
+  {
+    "q": "Match the computer hardware components with their functions: 1. SMPS, 2. CPU, 3. CMOS, 4. Heat Sink | A. Stores BIOS settings, B. Converts AC into DC, C. Dissipates heat, D. Executes instructions.",
+    "o": [
+      "1-B, 2-A, 3-C, 4-D",
+      "1-B, 2-D, 3-A, 4-C",
+      "1-C, 2-B, 3-A, 4-C",
+      "1-C, 2-A, 3-B, 4-D"
+    ],
+    "a": 1,
+    "e": "Power supply converts AC to DC, the processor executes instructions, CMOS holds configuration data, and a heat sink removes thermal energy."
+  },
+  {
+    "q": "Match the memory types with their characteristics: 1. SRAM, 2. DRAM, 3. PROM, 4. EEPROM | A. Electrically erasable, B. Requires refreshing, C. Uses flip-flops, D. Programmable only once.",
+    "o": [
+      "1-B, 2-C, 3-A, 4-D",
+      "1-A, 2-D, 3-B, 4-C",
+      "1-C, 2-B, 3-D, 4-A",
+      "1-D, 2-A, 3-C, 4-B"
+    ],
+    "a": 2,
+    "e": "Flip-flops build static RAM, capacitors in dynamic RAM need periodic refresh, one-time programmable ROM is written once, and EEPROM is erased electrically."
+  },
+  {
+    "q": "Which memory technology is commonly used in CPU cache?",
+    "o": [
+      "DRAM",
+      "PROM",
+      "SRAM",
+      "EPROM"
+    ],
+    "a": 2,
+    "e": "High-speed cache levels rely on static random-access memory because it provides fast access without refresh delays."
+  },
+  {
+    "q": "Match the computer ports with their uses: 1. HDMI, 2. RJ-45, 3. SATA, 4. PS/2 | A. Network connectivity, B. Audio and video transmission, C. Keyboard/mouse connection (legacy), D. Storage device connection.",
+    "o": [
+      "1-A, 2-D, 3-C, 4-B",
+      "1-C, 2-B, 3-A, 4-D",
+      "1-B, 2-A, 3-D, 4-C",
+      "1-D, 2-C, 3-B, 4-A"
+    ],
+    "a": 2,
+    "e": "Each interface serves a distinct role: media display output, wired networking, internal drive connections, and older peripheral input."
+  },
+  {
+    "q": "Which of the following is an output device? 1. Keyboard, 2. Monitor, 3. Plotter, 4. Scanner, 5. Speaker.",
+    "o": [
+      "1, 2 and 3 only",
+      "2, 3 and 4 only",
+      "2, 3 and 5 only",
+      "2, 4 and 5 only"
+    ],
+    "a": 2,
+    "e": "Output devices present processed information to the user visually, graphically, or as sound, whereas keyboards and scanners input data."
+  },
+  {
+    "q": "Which of the following are input devices? 1. OCR, 2. OMR, 3. MICR, 4. Projector, 5. Barcode Reader.",
+    "o": [
+      "1, 3 and 4 only",
+      "1, 2, 3 and 5 only",
+      "2, 4 and 5 only",
+      "All of the above"
+    ],
+    "a": 1,
+    "e": "Optical and magnetic readers capture external data into the computer, while a projector displays output onto a screen."
+  },
+  {
+    "q": "Which printer is generally known for producing high-quality text and graphics at high speed?",
+    "o": [
+      "Daisy Wheel Printer",
+      "Dot Matrix Printer",
+      "Laser Printer",
+      "Chain Printer"
+    ],
+    "a": 2,
+    "e": "Electrophotographic laser printing uses a drum and toner to deliver sharp text and graphics rapidly."
+  },
+  {
+    "q": "Which of the following are NOT pointing devices? 1. Scanner, 2. Plotter, 3. Trackball, 4. Joystick, 5. Light Pen.",
+    "o": [
+      "1, 2 and 3 only",
+      "1 and 2 only",
+      "3, 4 and 5 only",
+      "2, 4 and 5 only"
+    ],
+    "a": 1,
+    "e": "Pointing devices control cursor or pointer position on a display, unlike a document digitizer or large-format drawing output device."
+  },
+  {
+    "q": "Which of the following is the correct descending order of memory units?",
+    "o": [
+      "GB > TB > MB > KB > Byte",
+      "KB > MB > GB > TB > Byte",
+      "TB > GB > MB > KB > Byte",
+      "MB > GB > TB > KB > Byte"
+    ],
+    "a": 2,
+    "e": "Memory units scale upward from byte to kilobyte, megabyte, gigabyte, and terabyte, so listing largest to smallest starts with terabyte."
+  },
+  {
+    "q": "A file has a size of 4096 bytes. What is its size in KB?",
+    "o": [
+      "2 KB",
+      "8 KB",
+      "4 KB",
+      "16 KB"
+    ],
+    "a": 2,
+    "e": "In binary storage measurement, 1 kilobyte equals 1024 bytes, so dividing 4096 by 1024 gives the size in kilobytes."
+  },
+  {
+    "q": "Which is the correct order of the computer memory hierarchy from fastest to slowest? 1. Registers, 2. Cache, 3. Main Memory, 4. Secondary Storage.",
+    "o": [
+      "2 -> 1 -> 4 -> 3",
+      "1 -> 2 -> 3 -> 4",
+      "3 -> 2 -> 1 -> 4",
+      "1 -> 3 -> 2 -> 4"
+    ],
+    "a": 1,
+    "e": "Access speed decreases moving outward from internal processor registers and cache to main RAM and persistent storage."
+  },
+  {
+    "q": "Which devices are used for biometric identification? 1. Fingerprint Scanner, 2. Iris Scanner, 3. Retina Scanner, 4. Facial Recognition Camera, 5. Plotter.",
+    "o": [
+      "1, 3 and 5 only",
+      "1, 2, 3 and 4 only",
+      "2, 4 and 5 only",
+      "All of the above"
+    ],
+    "a": 1,
+    "e": "Biometric authentication measures unique physiological or behavioral traits, whereas a plotter is a graphic output device."
+  },
+  {
+    "q": "Which of the following is the correct ascending order of storage capacity?",
+    "o": [
+      "RAM -> Cache -> HDD -> SSD",
+      "Cache -> RAM -> SSD -> HDD",
+      "HDD -> SSD -> RAM -> Cache",
+      "SSD -> HDD -> Cache -> RAM"
+    ],
+    "a": 1,
+    "e": "Storage capacity generally increases from small high-speed CPU cache and system RAM to larger solid-state and hard disk drives."
+  }
+]
