@@ -1,0 +1,464 @@
+[
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಗುಣಸಂಧಿಗೆ ಉದಾಹರಣೆಗಳಾವುವು? 1. ಸುರೇಂದ್ರ 2. ಮಹೋತ್ಸವ 3. ದೃಷ್ಟಿಕೋಣ 4. ಕೌಶಲ್ಯ 5. ಅಧ್ಯಯನ",
+    "o": [
+      "1, 2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "1, 3 ಮತ್ತು 5 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 4 ಮಾತ್ರ",
+      "ಮೇಲಿನ ಎಲ್ಲವೂ"
+    ],
+    "a": 2,
+    "e": "ಸಂಸ್ಕೃತ ಗುಣಸಂಧಿಯಲ್ಲಿ ಪೂರ್ವಪದದ ಕೊನೆಯ ಅ ಅಥವಾ ಆ ಸ್ವರಕ್ಕೆ ಇ ಅಥವಾ ಈ ಪರವಾದರೆ ಏ, ಉ ಅಥವಾ ಊ ಪರವಾದರೆ ಓ, ಮತ್ತು ಋ ಪರವಾದರೆ ಅರ್ ಆದೇಶವಾಗುತ್ತದೆ. ಸುರೇಂದ್ರ (ಸುರ + ಇಂದ್ರ = ಏ) ಮತ್ತು ಮಹೋತ್ಸವ (ಮಹಾ + ಉತ್ಸವ = ಓ) ಗುಣಸಂಧಿಯ ಉದಾಹರಣೆಗಳಾಗಿವೆ; ದೃಷ್ಟಿಕೋಣ ಮತ್ತು ಕೌಶಲ್ಯ ವಿಭಿನ್ನ ನಿಯಮಗಳಿಗೆ ಸೇರುತ್ತವೆ."
+  },
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸವರ್ಣದೀರ್ಘಸಂಧಿಗೆ ಉದಾಹರಣೆಯಲ್ಲ?",
+    "o": [
+      "ಮುರಾರಿ",
+      "ಚಿದಾನಂದ",
+      "ಪ್ರಭೂತ್ತಮ",
+      "ಸುರಾಸುರ"
+    ],
+    "a": 2,
+    "e": "ಸವರ್ಣದೀರ್ಘಸಂಧಿಯಲ್ಲಿ ಸಜಾತಿಯ ಹ್ರಸ್ವ ಅಥವಾ ದೀರ್ಘ ಸ್ವರಗಳು ಸೇರಿ ದೀರ್ಘಸ್ವರವಾಗುತ್ತವೆ. ಮುರಾರಿ (ಮುರ + ಅರಿ), ಸುರಾಸುರ (ಸುರ + ಅಸುರ) ಮತ್ತು ಚಿದಾನಂದ (ಚಿತ್ + ಆನಂದ) ಸವರ್ಣದೀರ್ಘಸಂಧಿಯಾಗಿದ್ದು, ಪ್ರಭೂತ್ತಮದಲ್ಲಿ ಅ + ಉ ಸೇರಿ ಓ ಬರುವುದರಿಂದ ಅದು ಗುಣಸಂಧಿಯಾಗುತ್ತದೆ."
+  },
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಸರಿಯಾದ ಹೇಳಿಕೆ ಯಾವುದು?",
+    "o": [
+      "ಲೋಪಸಂಧಿಯಲ್ಲಿ ಹೊಸ ವರ್ಣ ಸೇರ್ಪಡೆಯಾಗುತ್ತದೆ",
+      "ಆದೇಶಸಂಧಿಯಲ್ಲಿ ಒಂದು ವರ್ಣದ ಬದಲು ಮತ್ತೊಂದು ವರ್ಣ ಬರುತ್ತದೆ",
+      "ಆಗಮಸಂಧಿಯಲ್ಲಿ ವರ್ಣ ಲೋಪವಾಗುತ್ತದೆ",
+      "ಗುಣಸಂಧಿ ಕೇವಲ ವ್ಯಂಜನಗಳ ನಡುವೆ ಇರುತ್ತದೆ"
+    ],
+    "a": 1,
+    "e": "ಕನ್ನಡ ಮತ್ತು ಸಂಸ್ಕೃತ ವ್ಯಾಕರಣದಲ್ಲಿ ಒಂದು ವರ್ಣದ ಸ್ಥಾನದಲ್ಲಿ ಮತ್ತೊಂದು ವರ್ಣ ಬಂದು ಸೇರುವ ಸಂಧಿಕಾರ್ಯವನ್ನು ಆದೇಶಸಂಧಿ ಎನ್ನುತ್ತಾರೆ. ಸ್ವರ ಲೋಪವಾದರೆ ಲೋಪಸಂಧಿ ಮತ್ತು ಹೊಸ ವ್ಯಂಜನ ಬಂದರೆ ಆಗಮಸಂಧಿಯಾಗುತ್ತದೆ."
+  },
+  {
+    "q": "ಕನ್ನಡ ಸಂಧಿಗಳ ಕುರಿತು ಹೇಳಿಕೆಗಳನ್ನು ಪರಿಗಣಿಸಿ: 1. ಲೋಪಸಂಧಿಯಲ್ಲಿ ಒಂದು ವರ್ಣ ಲೋಪವಾಗುತ್ತದೆ. 2. ಆಗಮಸಂಧಿಯಲ್ಲಿ ಹೊಸ ವರ್ಣ ಸೇರ್ಪಡೆಯಾಗುತ್ತದೆ. 3. ಆದೇಶಸಂಧಿಯಲ್ಲಿ ಒಂದು ವರ್ಣದ ಸ್ಥಾನದಲ್ಲಿ ಮತ್ತೊಂದು ವರ್ಣ ಬರುತ್ತದೆ. 4. ಎಲ್ಲಾ ಸಂಧಿಯಲ್ಲಿ ಕಡ್ಡಾಯವಾಗಿ ಹೊಸ ವರ್ಣ ಸೇರ್ಪಡೆಯಾಗುತ್ತದೆ.",
+    "o": [
+      "1 ಮತ್ತು 4 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "2, 3 ಮತ್ತು 4 ಮಾತ್ರ",
+      "ಮೇಲಿನ ಎಲ್ಲವೂ"
+    ],
+    "a": 1,
+    "e": "ಕನ್ನಡ ಸಂಧಿಗಳಲ್ಲಿ ಲೋಪಸಂಧಿಯಲ್ಲಿ ಸ್ವರ ಲೋಪವಾಗುತ್ತದೆ, ಆಗಮಸಂಧಿಯಲ್ಲಿ ಯಕಾರ ಅಥವಾ ವಕಾರ ಹೊಸದಾಗಿ ಬರುತ್ತದೆ, ಮತ್ತು ಆದೇಶಸಂಧಿಯಲ್ಲಿ ಒಂದು ಅಕ್ಷರದ ಬದಲು ಇನ್ನೊಂದು ಅಕ್ಷರ ಬರುತ್ತದೆ. ಎಲ್ಲಾ ಸಂಧಿಗಳಲ್ಲೂ ಹೊಸ ವರ್ಣ ಸೇರ್ಪಡೆಯಾಗುವುದಿಲ್ಲ."
+  },
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ದ್ವಿರುಕ್ತಿಯ ಉದಾಹರಣೆಗಳನ್ನು ಗುರುತಿಸಿ: 1. ಮನೆಮನೆ 2. ದಿನದಿನ 3. ಅಕ್ಕಪಕ್ಕ 4. ಬೇಗಬೇಗ",
+    "o": [
+      "2, 3 ಮತ್ತು 4 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 4 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "ಮೇಲಿನ ಎಲ್ಲವೂ"
+    ],
+    "a": 1,
+    "e": "ಒಂದೇ ಪದ ಅಥವಾ ಅರ್ಥಪೂರ್ಣ ಪದವು ಪುನರಾವರ್ತನೆಯಾದರೆ ಅದನ್ನು ದ್ವಿರುಕ್ತಿ ಎನ್ನುತ್ತಾರೆ. ಮನೆಮನೆ, ದಿನದಿನ ಮತ್ತು ಬೇಗಬೇಗ ಒಂದೇ ಪದದ ಪುನರಾವರ್ತನೆಗಳಾಗಿದ್ದು, ಅಕ್ಕಪಕ್ಕ ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳ ಜೋಡಿನುಡಿಯಾಗಿದೆ."
+  },
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳಿಂದ ರೂಪುಗೊಂಡ ಜೋಡಿನುಡಿಗಳನ್ನು ಗುರುತಿಸಿ: 1. ಸುಖದುಃಖ 2. ಸಿಹಿಕಹಿ 3. ಹಗಲಿರುಳು 4. ಅಕ್ಕಪಕ್ಕ",
+    "o": [
+      "1 ಮತ್ತು 4 ಮಾತ್ರ",
+      "2 ಮತ್ತು 4 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "ಮೇಲಿನ ಎಲ್ಲವೂ"
+    ],
+    "a": 3,
+    "e": "ಎರಡು ವಿಭಿನ್ನ ಅಥವಾ ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳು ಜೋಡಿಯಾಗಿ ಸೇರಿ ಬರುವ ಪದಗಳನ್ನು ಜೋಡಿನುಡಿ ಎನ್ನುತ್ತಾರೆ. ಸುಖ-ದುಃಖ, ಸಿಹಿ-ಕಹಿ, ಹಗಲು-ಇರುಳು ಮತ್ತು ಅಕ್ಕ-ಪಕ್ಕ ಇವೆಲ್ಲವೂ ವಿರುದ್ಧಾರ್ಥಕ ಜೋಡಿನುಡಿಗಳಾಗಿವೆ."
+  },
+  {
+    "q": "ಪ್ರತಿಧ್ವನಿ ಪದದ ಪ್ರಮುಖ ಲಕ್ಷಣ ಯಾವುದು?",
+    "o": [
+      "ಎರಡು ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳು ಸೇರುವುದು",
+      "ಮೊದಲ ಪದದ ಧ್ವನಿಯನ್ನು ಅನುಕರಿಸಿ ಬದಲಾದ ಎರಡನೇ ಪದ ಬರುವುದು",
+      "ಒಂದೇ ಪದ ಎರಡು ಬಾರಿ ಬರುವುದು",
+      "ಎರಡು ಸಮಾನಾರ್ಥಕ ಪದಗಳು ಸೇರುವುದು"
+    ],
+    "a": 1,
+    "e": "ಪ್ರತಿಧ್ವನಿ ಪದಗಳಲ್ಲಿ ಮೊದಲ ಪದದ ಧ್ವನಿಯ ಅನುಕರಣೆಯಾಗಿ ಎರಡನೇ ಪದ ರೂಪುಗೊಳ್ಳುತ್ತದೆ ಮತ್ತು ಸಾಮಾನ್ಯವಾಗಿ ಎರಡನೇ ಭಾಗಕ್ಕೆ ಸ್ವತಂತ್ರ ಅರ್ಥವಿರುವುದಿಲ್ಲ."
+  },
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಪ್ರತಿಧ್ವನಿಯಲ್ಲದ ಪದ ಯಾವುದು?",
+    "o": [
+      "ಹಬ್ಬ-ಗಿಬ್ಬ",
+      "ಕಾಫಿ-ಗೀಫಿ",
+      "ಹಿಗ್ಗು-ಕುಗ್ಗು",
+      "ಪುಸ್ತಕ-ಗಿಸ್ತಕ"
+    ],
+    "a": 2,
+    "e": "ಪ್ರತಿಧ್ವನಿ ಪದಗಳಲ್ಲಿ ಎರಡನೇ ಪದವು ಮೊದಲ ಪದದ ಧ್ವನಿಯನ್ನು ಅನುಕರಿಸಿ ಬರುತ್ತದೆ. ಹಿಗ್ಗು ಮತ್ತು ಕುಗ್ಗು ಪರಸ್ಪರ ವಿರುದ್ಧ ಅರ್ಥವಿರುವ ಪದಗಳಾಗಿರುವುದರಿಂದ ಅದು ಜೋಡಿನುಡಿಯಾಗಿದೆ."
+  },
+  {
+    "q": "'ಅವರು ಹಗಲಿರುಳು ಪರಿಶ್ರಮಿಸಿದರು' — ಇಲ್ಲಿ 'ಹಗಲಿರುಳು' ಯಾವ ಪ್ರಕಾರಕ್ಕೆ ಸೇರಿದೆ?",
+    "o": [
+      "ದ್ವಿರುಕ್ತಿ",
+      "ಪ್ರತಿಧ್ವನಿ",
+      "ಅನುಕರಣಾವ್ಯಯ",
+      "ಜೋಡಿನುಡಿ"
+    ],
+    "a": 3,
+    "e": "ಹಗಲು ಮತ್ತು ಇರುಳು ಎಂಬ ಎರಡು ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳು ಸೇರಿ ರೂಪುಗೊಂಡಿರುವುದರಿಂದ ಇದು ಜೋಡಿನುಡಿ ಪ್ರಕಾರಕ್ಕೆ ಸೇರಿದೆ."
+  },
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಜೋಡಿನುಡಿಯಲ್ಲ?",
+    "o": [
+      "ರಕ್ತಮಾಂಸ",
+      "ತುತ್ತತುದಿ",
+      "ಮೈಕೈ",
+      "ಕ್ಷಾಮ-ಡಾಮರ"
+    ],
+    "a": 1,
+    "e": "ಜೋಡಿನುಡಿಯು ಎರಡು ವಿಭಿನ್ನ ಪದಗಳ ಸಂಯೋಗವಾಗಿದೆ. ತುತ್ತತುದಿ ಎಂಬುದು ಒಂದೇ ಪದದ ಪುನರಾವರ್ತನೆಯಿಂದಾದ ದ್ವಿರುಕ್ತಿಯಾಗಿದೆ."
+  },
+  {
+    "q": "ಗೇಟ್-ಬಾಗಿಲು, ಕ್ಯಾಚ್-ಹಿಡಿ, ಕಿಕ್-ಒದಿ — ಇವೆಲ್ಲವೂ ಯಾವ ಪ್ರಕಾರಕ್ಕೆ ಸೇರುತ್ತವೆ?",
+    "o": [
+      "ಭಿನ್ನ ಭಾಷೆ ದ್ವಿರುಕ್ತಿ ಪದಗಳು",
+      "ಭಿನ್ನ ಭಾಷೆ ಜೋಡಿನುಡಿಗಳು",
+      "ಭಿನ್ನ ಭಾಷೆ ಪ್ರತಿಧ್ವನಿಗಳು",
+      "ಮೇಲಿನ ಯಾವುದು ಅಲ್ಲ"
+    ],
+    "a": 1,
+    "e": "ಎರಡು ಭಿನ್ನ ಭಾಷೆಗಳ ಅರ್ಥಪೂರ್ಣ ಪದಗಳು ಜೋಡಿಯಾಗಿ ಸೇರಿ ಬಂದಾಗ ಅವುಗಳನ್ನು ಭಿನ್ನ ಭಾಷೆ ಜೋಡಿನುಡಿಗಳು ಎನ್ನುತ್ತಾರೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ವಿಲಕ್ಷಣವಾದದ್ದನ್ನು ಗುರುತಿಸಿ.",
+    "o": [
+      "ಯಣ್ ಸಂಧಿ",
+      "ಶ್ಚುತ್ವ ಸಂಧಿ",
+      "ವೃದ್ಧಿ ಸಂಧಿ",
+      "ಸವರ್ಣದೀರ್ಘ ಸಂಧಿ"
+    ],
+    "a": 1,
+    "e": "ಸವರ್ಣದೀರ್ಘ ಸಂಧಿ, ಗುಣ ಸಂಧಿ, ವೃದ್ಧಿ ಸಂಧಿ ಮತ್ತು ಯಣ್ ಸಂಧಿ ಇವು ಸಂಸ್ಕೃತದ ಸ್ವರ ಸಂಧಿಗಳಾಗಿವೆ; ಶ್ಚುತ್ವ ಸಂಧಿಯು ವ್ಯಂಜನ ಸಂಧಿಯಾಗಿದೆ."
+  },
+  {
+    "q": "ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಇತಿಹಾಸಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಪರಿಗಣಿಸಿ: A. Ada Lovelace ಅವರನ್ನು father of computer programming ಎನ್ನುವರು. B. FORTRAN ಮೊದಲ high-level programming language. C. ALGOL ಅನ್ನು mother of all programming languages ಎನ್ನುವರು. D. Mnemonics assembly language ನಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ.",
+    "o": [
+      "A ಮತ್ತು B ಸರಿ",
+      "A, B, C, D ಸರಿ",
+      "A, B, C ಸರಿ",
+      "A, C, D ಸರಿ"
+    ],
+    "a": 1,
+    "e": "Ada Lovelace ಮೊದಲ ಅಲ್ಗಾರಿದಮ್ ಬರೆದವರಾಗಿ ಗುರುತಿಸಲ್ಪಟ್ಟಿದ್ದಾರೆ, FORTRAN ಆರಂಭಿಕ ಉನ್ನತ ಮಟ್ಟದ ಭಾಷೆಯಾಗಿದೆ, ALGOL ಅನೇಕ ಆಧುನಿಕ ಭಾಷೆಗಳಿಗೆ ಪ್ರೇರಣೆಯಾಗಿದೆ, ಮತ್ತು assembly language ನಲ್ಲಿ mnemonics ಬಳಸಲಾಗುತ್ತದೆ."
+  },
+  {
+    "q": "Match the programming language with its developer: C, C++, Java, and Python.",
+    "o": [
+      "C: Bjarne Stroustrup, C++: Dennis Ritchie, Java: Guido van Rossum, Python: James Gosling",
+      "C: Dennis Ritchie, C++: Bjarne Stroustrup, Java: James Gosling, Python: Guido van Rossum",
+      "C: James Gosling, C++: Guido van Rossum, Java: Dennis Ritchie, Python: Bjarne Stroustrup",
+      "C: Dennis Ritchie, C++: James Gosling, Java: Bjarne Stroustrup, Python: Guido van Rossum"
+    ],
+    "a": 1,
+    "e": "Each programming language has a distinct creator: C was developed by Dennis Ritchie, C++ by Bjarne Stroustrup, Java by James Gosling, and Python by Guido van Rossum."
+  },
+  {
+    "q": "Match the programming languages with their primary application: FORTRAN, COBOL, SQL, and JavaScript.",
+    "o": [
+      "FORTRAN: Business applications, COBOL: Scientific computing, SQL: Web development, JavaScript: Database queries",
+      "FORTRAN: Database queries, COBOL: Web development, SQL: Business applications, JavaScript: Scientific computing",
+      "FORTRAN: Scientific computing, COBOL: Business applications, SQL: Database queries, JavaScript: Web development",
+      "FORTRAN: Web development, COBOL: Database queries, SQL: Scientific computing, JavaScript: Business applications"
+    ],
+    "a": 2,
+    "e": "FORTRAN is widely used for scientific and numerical computing, COBOL for business data processing, SQL for querying databases, and JavaScript for interactive web development."
+  },
+  {
+    "q": "Which of the following translators converts an entire high-level language program into machine code before execution? / ಈ ಕೆಳಗಿನ ಯಾವ ಅನುವಾದಕರು ಕಾರ್ಯಗತಗೊಳಿಸುವ ಮೊದಲು ಸಂಪೂರ್ಣ ಉನ್ನತ ಮಟ್ಟದ ಭಾಷಾ ಪ್ರೋಗ್ರಾಂ ಅನ್ನು ಯಂತ್ರ ಸಂಕೇತವಾಗಿ ಪರಿವರ್ತಿಸುತ್ತಾರೆ?",
+    "o": [
+      "Assembler",
+      "Compiler",
+      "Interpreter",
+      "Loader"
+    ],
+    "a": 1,
+    "e": "A compiler scans and translates the complete high-level source program into machine code or object code before execution begins."
+  },
+  {
+    "q": "Which of the following translates and executes source code statement by statement? / ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಮೂಲ ಕೋಡ್ ಹೇಳಿಕೆಯನ್ನು ಹೇಳಿಕೆಯಿಂದ ಅನುವಾದಿಸುತ್ತದೆ ಮತ್ತು ಕಾರ್ಯಗತಗೊಳಿಸುತ್ತದೆ?",
+    "o": [
+      "Compiler",
+      "Linker",
+      "Interpreter",
+      "Assembler"
+    ],
+    "a": 2,
+    "e": "An interpreter reads, translates, and executes a program line by line or statement by statement during runtime."
+  },
+  {
+    "q": "Match the language or markup type with its paradigm: C, C++, Java, and HTML.",
+    "o": [
+      "C: Object-oriented, C++: Procedural, Java: Markup language, HTML: Object-oriented and procedural",
+      "C: Object-oriented and procedural, C++: Procedural, Java: Object-oriented, HTML: Markup language",
+      "C: Procedural, C++: Object-oriented and procedural, Java: Object-oriented, HTML: Markup language",
+      "C: Markup language, C++: Object-oriented, Java: Procedural, HTML: Object-oriented and procedural"
+    ],
+    "a": 2,
+    "e": "C follows a procedural paradigm, C++ supports both procedural and object-oriented programming, Java is class-based object-oriented, and HTML is a markup language."
+  },
+  {
+    "q": "Which translator uses mnemonic codes such as ADD, SUB and MOV? / ಯಾವ ಅನುವಾದಕರು ADD, SUB ಮತ್ತು MOV ನಂತಹ ಜ್ಞಾಪಕ ಸಂಕೇತಗಳನ್ನು ಬಳಸುತ್ತಾರೆ?",
+    "o": [
+      "Assembler",
+      "Compiler",
+      "Interpreter",
+      "Linker"
+    ],
+    "a": 0,
+    "e": "Assembly language uses short symbolic mnemonics like ADD, SUB, and MOV, and an assembler translates them into machine instructions."
+  },
+  {
+    "q": "A program written in assembly language is called: / (ಅಸೆಂಬ್ಲಿ ಭಾಷೆಯಲ್ಲಿ ಬರೆಯಲಾದ ಪ್ರೋಗ್ರಾಂ ಅನ್ನು ಹೀಗೆ ಕರೆಯಲಾಗುತ್ತದೆ)",
+    "o": [
+      "Object program",
+      "Source program",
+      "Executable program",
+      "Binary program"
+    ],
+    "a": 1,
+    "e": "Any program written by a programmer in a high-level or assembly language prior to translation is referred to as a source program."
+  },
+  {
+    "q": "Which error occurs when a program executes but produces an incorrect result? / (ಒಂದು ಪ್ರೋಗ್ರಾಂ ಕಾರ್ಯಗತಗೊಂಡರೂ ತಪ್ಪಾದ ಫಲಿತಾಂಶವನ್ನು ನೀಡಿದಾಗ ಯಾವ ದೋಷ ಸಂಭವಿಸುತ್ತದೆ)",
+    "o": [
+      "Syntax error",
+      "Runtime error",
+      "Linking error",
+      "Logical error"
+    ],
+    "a": 3,
+    "e": "A logical error happens when the syntax is valid and the code runs, but flawed logic or an incorrect formula yields the wrong output."
+  },
+  {
+    "q": "Match the system tool with its primary role: JIT compiler, Linker, Loader, and Debugger.",
+    "o": [
+      "JIT compiler: Compiles code during execution, Linker: Combines object files, Loader: Loads program into memory, Debugger: Finds and helps fix program errors",
+      "JIT compiler: Loads program into memory, Linker: Finds and helps fix program errors, Loader: Combines object files, Debugger: Compiles code during execution",
+      "JIT compiler: Combines object files, Linker: Compiles code during execution, Loader: Finds and helps fix program errors, Debugger: Loads program into memory",
+      "JIT compiler: Compiles code during execution, Linker: Loads program into memory, Loader: Finds and helps fix program errors, Debugger: Combines object files"
+    ],
+    "a": 0,
+    "e": "A JIT compiler translates code at runtime, a linker merges object modules into an executable, a loader places the executable in main memory, and a debugger aids in locating defects."
+  },
+  {
+    "q": "Which of the following errors is generally detected during compilation? / ಸಂಕಲನದ ಸಮಯದಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವ ದೋಷಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಪತ್ತೆಯಾಗುತ್ತವೆ?",
+    "o": [
+      "Logical error",
+      "Syntax error",
+      "Runtime error",
+      "Execution error"
+    ],
+    "a": 1,
+    "e": "Compilers check source code against language grammar rules during compilation and report syntax errors before generating machine code."
+  },
+  {
+    "q": "What is the primary function of a loader? / ಲೋಡರ್ ನ ಪ್ರಾಥಮಿಕ ಕಾರ್ಯವೇನು?",
+    "o": [
+      "Translate source code",
+      "Load executable programs into main memory",
+      "Combine source programs",
+      "Detect syntax errors"
+    ],
+    "a": 1,
+    "e": "A loader brings an executable program from secondary storage into main memory (RAM) and prepares it for CPU execution."
+  },
+  {
+    "q": "The loader places the executable program into: / (ಲೋಡರ್ ಕಾರ್ಯಗತಗೊಳಿಸಬಹುದಾದ ಪ್ರೋಗ್ರಾಂ ಅನ್ನು ಇದರಲ್ಲಿ ಇರಿಸುತ್ತದೆ)",
+    "o": [
+      "ROM only",
+      "Hard disk only",
+      "Main memory",
+      "Cache only"
+    ],
+    "a": 2,
+    "e": "Programs being executed by the CPU reside in main memory, where the loader places the executable image."
+  },
+  {
+    "q": "Which of the following is NOT system software? / (ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್ ಅಲ್ಲ)",
+    "o": [
+      "Device driver",
+      "Database management application",
+      "Operating system",
+      "Language translator"
+    ],
+    "a": 1,
+    "e": "Operating systems, device drivers, and language translators manage hardware and core system tasks, whereas database management applications are application software."
+  },
+  {
+    "q": "Software permanently stored in ROM or flash memory is generally called: / (ROM ಅಥವಾ ಫ್ಲಾಶ್ ಮೆಮೊರಿಯಲ್ಲಿ ಶಾಶ್ವತವಾಗಿ ಸಂಗ್ರಹವಾಗಿರುವ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ಹೀಗೆ ಕರೆಯಲಾಗುತ್ತದೆ)",
+    "o": [
+      "Shareware",
+      "Freeware",
+      "Firmware",
+      "Middleware"
+    ],
+    "a": 2,
+    "e": "Firmware is low-level software stored in non-volatile memory such as ROM or flash memory to control hardware devices."
+  },
+  {
+    "q": "Which of the following is NOT a utility program? / (ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಯುಟಿಲಿಟಿ ಪ್ರೋಗ್ರಾಂ ಅಲ್ಲ)",
+    "o": [
+      "Disk cleanup tool",
+      "Presentation software",
+      "Antivirus",
+      "Disk/file compression tool"
+    ],
+    "a": 1,
+    "e": "Utility programs help maintain, optimize, or secure a computer system, whereas presentation software is an end-user productivity application."
+  },
+  {
+    "q": "Software whose use, modification and distribution are controlled by its owner is called? / ಬಳಕೆ, ಮಾರ್ಪಾಡು ಮತ್ತು ವಿತರಣೆಯನ್ನು ಅದರ ಮಾಲೀಕರು ನಿಯಂತ್ರಿಸುವ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಹೀಗೆ ಕರೆಯಲಾಗುತ್ತದೆ",
+    "o": [
+      "Open-source software",
+      "Proprietary software",
+      "Public-domain software",
+      "Free software"
+    ],
+    "a": 1,
+    "e": "Proprietary software remains under the exclusive legal control and licensing terms of its owner or publisher."
+  },
+  {
+    "q": "Which of the following are primary functions of an operating system? 1. Memory management 2. Process management 3. Program compilation 4. File management",
+    "o": [
+      "1, 3 and 4",
+      "1, 2 and 4",
+      "2, 3 and 4",
+      "1, 2 and 3"
+    ],
+    "a": 1,
+    "e": "An operating system manages system memory, schedules and controls processes, and organizes files and storage, while program compilation is performed by a compiler."
+  },
+  {
+    "q": "Which of the following is NOT an operating system?",
+    "o": [
+      "Solaris",
+      "Ubuntu",
+      "Fedora",
+      "Oracle"
+    ],
+    "a": 3,
+    "e": "Ubuntu, Solaris, and Fedora are operating systems, whereas Oracle is widely known as a relational database management system (and software company)."
+  },
+  {
+    "q": "Which of the following is an example of an open-source operating system? / ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಓಪನ್ ಸೋರ್ಸ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್‌ಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
+    "o": [
+      "Windows 11, Linux, macOS",
+      "Linux, FreeDOS, Ubuntu",
+      "macOS, Ubuntu, iOS",
+      "iOS, Linux, Windows"
+    ],
+    "a": 1,
+    "e": "Linux, FreeDOS, and Ubuntu distribute source code under open-source licenses, whereas Windows, macOS, and iOS are primarily proprietary systems."
+  },
+  {
+    "q": "Which of the following are language translators? 1. Compiler 2. Interpreter 3. Assembler 4. Linker 5. Loader",
+    "o": [
+      "1, 2, 3 and 4 only",
+      "1, 2 and 3 only",
+      "2, 3 and 5 only",
+      "All five"
+    ],
+    "a": 1,
+    "e": "Compilers, interpreters, and assemblers translate source code into lower-level or machine instructions, whereas linkers and loaders combine and load binaries."
+  },
+  {
+    "q": "Assertion (A): Shareware Software ಅನ್ನು ಆರಂಭದಲ್ಲಿ Purchase ಮಾಡದೆ ಬಳಸಲು ಅವಕಾಶ ಇರಬಹುದು. Reason (R): Shareware Software ಅನ್ನು ಖರೀದಿಸುವ ಮೊದಲು Evaluate ಮಾಡಲು ಅವಕಾಶ ನೀಡಲಾಗುತ್ತದೆ.",
+    "o": [
+      "A ಮತ್ತು R ಎರಡೂ ತಪ್ಪು",
+      "A ಮತ್ತು R ಎರಡೂ ಸರಿ; ಆದರೆ R ಸರಿಯಾದ ವಿವರಣೆಯಲ್ಲ",
+      "A ಮತ್ತು R ಎರಡೂ ಸರಿ; R ಸರಿಯಾದ ವಿವರಣೆ",
+      "A ಸರಿ, R ತಪ್ಪು"
+    ],
+    "a": 2,
+    "e": "Shareware is distributed on a try-before-you-buy basis so users can evaluate the software before purchasing a full license, which directly explains why initial use is permitted."
+  },
+  {
+    "q": "In a flowchart, which symbol is used for Decision Making?",
+    "o": [
+      "Rectangle",
+      "Parallelogram",
+      "Circle",
+      "Diamond"
+    ],
+    "a": 3,
+    "e": "A diamond shape represents a decision or conditional branch point in a flowchart where flow splits based on a condition."
+  },
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಸರಿಯಾಗಿ ಹೊಂದಿಕೆಯಾಗಿರುವ ಜೋಡಿಗಳನ್ನು ಗುರುತಿಸಿ: 1. ERP - Enterprise Resource Planning 2. MS-DOS - Microsoft Disk Operating System 3. SQL - Structured Query Language",
+    "o": [
+      "1 ಮತ್ತು 2 ಮಾತ್ರ",
+      "2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "ಮೇಲಿನ ಎಲ್ಲವೂ"
+    ],
+    "a": 2,
+    "e": "ERP stands for Enterprise Resource Planning, MS-DOS stands for Microsoft Disk Operating System, and SQL stands for Structured Query Language."
+  },
+  {
+    "q": "By next December, she _____ her research project.",
+    "o": [
+      "completed",
+      "has completed",
+      "will have completed",
+      "will be completed"
+    ],
+    "a": 2,
+    "e": "The phrase 'By next December' indicates an action that will be finished before a specific future deadline, requiring the future perfect tense ('will have completed')."
+  },
+  {
+    "q": "If he had studied harder, he _____ the examination.",
+    "o": [
+      "will pass",
+      "would have passed",
+      "would pass",
+      "had passed"
+    ],
+    "a": 1,
+    "e": "This is a third conditional sentence describing an unreal past situation ('had studied'), so the result clause takes 'would have + past participle' ('would have passed')."
+  },
+  {
+    "q": "Which sentence is grammatically correct?",
+    "o": [
+      "I have visited Mysuru last week.",
+      "I visited Mysuru last week.",
+      "I had visited Mysuru tomorrow.",
+      "I am visiting Mysuru yesterday."
+    ],
+    "a": 1,
+    "e": "A completed action at a definite past time such as 'last week' uses the simple past tense ('visited'), not present perfect or past tense with 'tomorrow'."
+  },
+  {
+    "q": "Identify the Present Perfect Continuous Tense.",
+    "o": [
+      "She has written a letter.",
+      "She has been writing a letter for an hour.",
+      "She had been writing a letter.",
+      "She will have written a letter."
+    ],
+    "a": 1,
+    "e": "The present perfect continuous tense uses 'has/have been + verb-ing' to show an action that began in the past and continues into the present."
+  },
+  {
+    "q": "Choose the correct Future Perfect sentence.",
+    "o": [
+      "I will complete the task by Monday.",
+      "I have completed the task tomorrow.",
+      "I will have completed the task by Monday.",
+      "I will be completed the task by Monday."
+    ],
+    "a": 2,
+    "e": "The future perfect tense is formed with 'will have + past participle' to express completion prior to a future point in time such as 'by Monday'."
+  },
+  {
+    "q": "Identify the correct sequence of tenses.",
+    "o": [
+      "When I reached home, my mother has cooked dinner.",
+      "When I reached home, my mother had already cooked dinner.",
+      "When I had reached home, my mother had cooked dinner.",
+      "When I reached home yesterday, my mother cooked dinner."
+    ],
+    "a": 1,
+    "e": "When one past event ('reached home') occurs after an earlier completed past action, the earlier action uses the past perfect ('had already cooked')."
+  }
+]
