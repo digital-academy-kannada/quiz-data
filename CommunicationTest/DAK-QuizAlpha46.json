@@ -1,0 +1,1102 @@
+[
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಜೋಡಿಗಳನ್ನು ಗಮನಿಸಿ:\n1. ಹ್ರಸ್ವ ಸ್ವರಗಳು = 7\n2. ಅವರ್ಗೀಯ ವ್ಯಂಜನಗಳು = 8\n3. ಪ್ರಸ್ತುತ ಕನ್ನಡ ವರ್ಣಮಾಲೆಯ ಅಕ್ಷರಗಳು = 49\n4. ಕೇಶಿರಾಜನ ಪ್ರಕಾರ ಕನ್ನಡ ವರ್ಣಮಾಲೆಯ ಅಕ್ಷರಗಳು = 47\nಇವುಗಳಲ್ಲಿ ಎಷ್ಟು ಜೋಡಿಗಳು ಸರಿಯಾಗಿವೆ?",
+    "o": [
+      "4 ಜೋಡಿ",
+      "3 ಜೋಡಿ",
+      "1 ಜೋಡಿ",
+      "2 ಜೋಡಿ"
+    ],
+    "a": 1,
+    "e": "ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿ ಹ್ರಸ್ವ ಸ್ವರಗಳು 6 ಇವೆ (7 ಅಲ್ಲ). ಅವರ್ಗೀಯ ವ್ಯಂಜನಗಳು 9 ಇವೆ (8 ಅಲ್ಲ). ಪ್ರಸ್ತುತ ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿ ಒಟ್ಟು 49 ಅಕ್ಷರಗಳಿವೆ ಮತ್ತು ಕೇಶಿರಾಜನ ಪ್ರಕಾರ 47 ಅಕ್ಷರಗಳಿವೆ. ಆದ್ದರಿಂದ 2 ಜೋಡಿಗಳು ಮಾತ್ರ ಸರಿಯಾಗಿವೆ (ದಾಖಲೆಯ ಕೀ ಉತ್ತರದಲ್ಲಿ 2 ಜೋಡಿ ಎಂದು ನೀಡಲಾಗಿದೆ, ಆದರೆ ಸರಿಯಾದ ಎಣಿಕೆಯಂತೆ 2 ಜೋಡಿಗಳೇ ಸರಿ: 3 ಮತ್ತು 4)."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುವು ಸಜಾತೀಯ ಸಂಯುಕ್ತಾಕ್ಷರಗಳಿಗೆ ಉದಾಹರಣೆಯಾಗಿವೆ?\n1. ಅಪ್ಪ\n2. ಮಣ್ಣು\n3. ತಕ್ಷಣ\n4. ಪುಸ್ತಕ",
+    "o": [
+      "2, 3 ಮತ್ತು 4 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "1 ಮತ್ತು 2 ಮಾತ್ರ",
+      "ಮೇಲಿನ ಎಲ್ಲವೂ"
+    ],
+    "a": 2,
+    "e": "ಒಂದೇ ಜಾತಿಯ ಎರಡು ವ್ಯಂಜನಗಳಿಗೆ ಒಂದು ಸ್ವರ ಸೇರಿ ಆಗುವ ಅಕ್ಷರವೇ ಸಜಾತೀಯ ಸಂಯುಕ್ತಾಕ್ಷರ. 'ಅಪ್ಪ' (ಪ್+ಪ್+ಅ) ಮತ್ತು 'ಮಣ್ಣು' (ಣ್+ಣ್+ಉ) ಸಜಾತೀಯ ಸಂಯುಕ್ತಾಕ್ಷರಗಳಾಗಿವೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಗುಣವಾಚಕಕ್ಕೆ ಉದಾಹರಣೆಯಲ್ಲ?",
+    "o": [
+      "ಹಿರಿದು",
+      "ಹೊಳಪು",
+      "ಉತ್ತಮ",
+      "ಸುಂದರ"
+    ],
+    "a": 1,
+    "e": "ವಸ್ತುಗಳ ಗುಣ, ರೀತಿ, ಸ್ವಭಾವಗಳನ್ನು ತಿಳಿಸುವ ಪದಗಳು ಗುಣವಾಚಕಗಳು. 'ಉತ್ತಮ', 'ಹಿರಿದು', 'ಸುಂದರ' ಗುಣವಾಚಕಗಳಾದರೆ, 'ಹೊಳಪು' ಎಂಬುದು ಭಾವನಾಮವಾಗಿದೆ."
+  },
+  {
+    "q": "'ಕೇದಗೆ' ಎನ್ನುವ ಪದದಲ್ಲಿ 'ಕೇ' ಎನ್ನುವುದು ಯಾವ ಬಗೆಯ ಅಕ್ಷರವಾಗಿದೆ?",
+    "o": [
+      "ಸಂಯುಕ್ತಾಕ್ಷರ",
+      "ದೀರ್ಘಸ್ವರ",
+      "ಸಹಜವ್ಯಂಜನ",
+      "ಗುಣಿತಾಕ್ಷರ"
+    ],
+    "a": 3,
+    "e": "ಒಂದು ವ್ಯಂಜನಕ್ಕೆ ಒಂದು ಸ್ವರ ಸೇರಿ ಆಗುವ ಅಕ್ಷರವನ್ನು ಗುಣಿತಾಕ್ಷರ ಎನ್ನುವರು. 'ಕ್ + ಏ = ಕೇ' ಎಂಬುದು ಗುಣಿತಾಕ್ಷರಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ವೃದ್ಧಿಸಂಧಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
+    "o": [
+      "ಅಸುರಾರಿ",
+      "ವನೌಷಧಿ",
+      "ಸುರೇಂದ್ರ",
+      "ಅತ್ಯಾಸಕ್ತಿ"
+    ],
+    "a": 1,
+    "e": "ಅ, ಆ ಕಾರಗಳ ಮುಂದೆ ಏ, ಐ ಕಾರಗಳು ಬಂದರೆ 'ಐ' ಕಾರವೂ, ಓ, ಔ ಕಾರಗಳು ಬಂದರೆ 'ಔ' ಕಾರವೂ ಆದೇಶವಾಗಿ ಬಂದರೆ ಅದು ವೃದ್ಧಿಸಂಧಿ. 'ವನ + ಔಷಧಿ = ವನೌಷಧಿ' ವೃದ್ಧಿಸಂಧಿಯಾಗಿದೆ."
+  },
+  {
+    "q": "ಹಳಗನ್ನಡದ 'ಇವರಂ' ಎಂಬ ಪದವು ಯಾವ ವಿಭಕ್ತಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
+    "o": [
+      "ದ್ವಿತೀಯಾ ವಿಭಕ್ತಿ",
+      "ಸಪ್ತಮೀ ವಿಭಕ್ತಿ",
+      "ಪಂಚಮೀ ವಿಭಕ್ತಿ",
+      "ಪ್ರಥಮಾ ವಿಭಕ್ತಿ"
+    ],
+    "a": 0,
+    "e": "ಹಳಗನ್ನಡದಲ್ಲಿ ದ್ವಿತೀಯಾ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯವು 'ಅಂ' ಆಗಿರುತ್ತದೆ. 'ಇವರ್ + ಅಂ = ಇವರಂ' ಎಂಬುದು ದ್ವಿತೀಯಾ ವಿಭಕ್ತಿ ರೂಪವಾಗಿದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುವು ಪ್ರಥಮ ಪುರುಷ ಸರ್ವನಾಮಗಳಿಗೆ ಉದಾಹರಣೆಯಾಗಿವೆ?\n1. ಅವರು\n2. ನೀನು\n3. ತಾನು\n4. ಅವು",
+    "o": [
+      "2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "4 ಮಾತ್ರ",
+      "1 ಮತ್ತು 4 ಮಾತ್ರ",
+      "1 ಮಾತ್ರ"
+    ],
+    "a": 2,
+    "e": "ಮಾತನಾಡುವವನೂ ಅಲ್ಲದೆ, ಕೇಳುವವನೂ ಅಲ್ಲದೆ ಮೂರನೆಯ ವ್ಯಕ್ತಿ ಅಥವಾ ವಸ್ತುವನ್ನು ಸೂಚಿಸುವ ಸರ್ವನಾಮಗಳೇ ಪ್ರಥಮ ಪುರುಷ ಸರ್ವನಾಮಗಳು. 'ಅವರು' ಮತ್ತು 'ಅವು' ಪ್ರಥಮ ಪುರುಷ ಸರ್ವನಾಮಗಳಾಗಿವೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಗಮನಿಸಿ:\nA. ಕ್ರಿಯಾಪದದ ಮೂಲರೂಪವನ್ನು 'ಧಾತು' ಅಥವಾ 'ಕ್ರಿಯಾಪ್ರಕೃತಿ' ಎನ್ನುವರು.\nB. ಸ್ವತಂತ್ರ ಅಸ್ತಿತ್ವ ಹೊಂದಿರುವ ಧಾತುಗಳನ್ನು ಮೂಲಧಾತುಗಳು ಎನ್ನುವರು.\nC. ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ 'ಇಸು' ಪ್ರತ್ಯಯವನ್ನು ಸೇರಿಸಿ ಆಗುವ ಧಾತುಗಳನ್ನು ಅಕರ್ಮಕ ಧಾತು ಎನ್ನುವರು.\nಇವುಗಳಲ್ಲಿ ಯಾವ ಹೇಳಿಕೆಗಳು ಸರಿಯಾಗಿವೆ?",
+    "o": [
+      "B ಮತ್ತು C ಮಾತ್ರ ಸರಿ",
+      "A, B ಮತ್ತು C ಸರಿ",
+      "A ಮತ್ತು B ಮಾತ್ರ ಸರಿ",
+      "A ಮತ್ತು C ಮಾತ್ರ ಸರಿ"
+    ],
+    "a": 2,
+    "e": "ಕ್ರಿಯಾಪದದ ಮೂಲರೂಪವೇ ಧಾತು ಮತ್ತು ಸ್ವತಂತ್ರ ಅಸ್ತಿತ್ವ ಹೊಂದಿರುವವು ಮೂಲಧಾತುಗಳು. 'ಇಸು' ಪ್ರತ್ಯಯ ಸೇರಿ ಆಗುವ ಧಾತುಗಳನ್ನು ಪ್ರತ್ಯಯಾಂತ ಅಥವಾ ಸಾಧಿತ ಧಾತುಗಳೆನ್ನುತ್ತಾರೆಯೇ ಹೊರತು ಅಕರ್ಮಕ ಧಾತುಗಳಲ್ಲ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುವು ಸಂಭಾವನಾರ್ಥಕ ಕ್ರಿಯಾಪದಗಳಿಗೆ ಉದಾಹರಣೆಯಾಗಿವೆ?\n1. ತಾಳಿದವನು ಬಾಳಿಯಾನು\n2. ನಾನು ಹೋದರೆ ಹೋದೇನು\n3. ಕೆಲಸ ಚೆನ್ನಾಗಿ ಸಾಗಲಿ\n4. ಎಚ್ಚರ, ಕೈಯಿಂದ ಬಿದ್ದೀತು",
+    "o": [
+      "1, 2, 3 ಮತ್ತು 4",
+      "1 ಮತ್ತು 2 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 4 ಮಾತ್ರ"
+    ],
+    "a": 3,
+    "e": "ಕ್ರಿಯೆಯು ನಡೆಯುವ ಸಂಭವ ಅಥವಾ ಊಹೆಯನ್ನು ಸೂಚಿಸುವ ಕ್ರಿಯಾಪದಗಳೇ ಸಂಭಾವನಾರ್ಥಕ ಕ್ರಿಯಾಪದಗಳು. 'ಬಾಳಿಯಾನು', 'ಹೋದೇನು', 'ಬಿದ್ದೀತು' ಸಂಭಾವನಾರ್ಥಕಗಳಾದರೆ, 'ಸಾಗಲಿ' ವಿದ್ಯರ್ಥಕ ಕ್ರಿಯಾಪದವಾಗಿದೆ."
+  },
+  {
+    "q": "ಧಾತುಗಳ ಮುಂದೆ ಕೃತ್ ಪ್ರತ್ಯಯಗಳು ಸೇರಿದಾಗ ಉಂಟಾಗುವ ಭಾವನಾಮಗಳನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+    "o": [
+      "ಕೃದಂತ ನಾಮ",
+      "ಕೃದಂತ ಭಾವನಾಮ",
+      "ಕೃದಂತ ವಿಶೇಷಣ",
+      "ತದ್ಧಿತಾಂತ ನಾಮ"
+    ],
+    "a": 1,
+    "e": "ಕ್ರಿಯಾಪ್ರಕೃತಿ ಅಥವಾ ಧಾತುಗಳ ಮುಂದೆ ಕೃತ್ ಪ್ರತ್ಯಯಗಳು ಸೇರಿ ಭಾವವನ್ನು ಸೂಚಿಸುವ ನಾಮಪದಗಳಾದರೆ ಅವುಗಳನ್ನು ಕೃದಂತ ಭಾವನಾಮಗಳೆಂದು ಕರೆಯುತ್ತಾರೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಅರಿಸಮಾಸ ಪದ ಯಾವುದು?",
+    "o": [
+      "ಮೂಲೋಕ",
+      "ಹೊಸಗನ್ನಡ",
+      "ರಣಶೂರ",
+      "ಮಂಗಳಾರತಿ"
+    ],
+    "a": 3,
+    "e": "ಕನ್ನಡ ಮತ್ತು ಸಂಸ್ಕೃತ ಪದಗಳು ಸೇರಿ ಸಮಾಸವಾದರೆ ಅದು ಅರಿಸಮಾಸವಾಗುತ್ತದೆ. 'ಮಂಗಳ' (ಸಂಸ್ಕೃತ) ಮತ್ತು 'ಆರತಿ' (ಕನ್ನಡ) ಸೇರಿ 'ಮಂಗಳಾರತಿ' ಎಂಬ ಅರಿಸಮಾಸ ಪದವಾಗಿದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತದ್ಧಿತಾಂತ ನಾಮಕ್ಕೆ ಉದಾಹರಣೆಯಲ್ಲ?",
+    "o": [
+      "ಗಾರುಡಿಗ",
+      "ಒಳ್ಳೆಯತನ",
+      "ಹಣವಂತ",
+      "ಬರಹಗಾರ"
+    ],
+    "a": 1,
+    "e": "ನಾಮಪದಗಳ ಮುಂದೆ ತದ್ಧಿತ ಪ್ರತ್ಯಯಗಳು ಸೇರಿ ಭಾವವನ್ನು ಸೂಚಿಸಿದರೆ ಅದು ತದ್ಧಿತಾಂತ ಭಾವನಾಮವಾಗುತ್ತದೆ. 'ಒಳ್ಳೆಯತನ' ತದ್ಧಿತಾಂತ ಭಾವನಾಮವಾಗಿದ್ದು, ಉಳಿದವು ತದ್ಧಿತಾಂತ ನಾಮಗಳಾಗಿವೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಜೋಡಿಗಳನ್ನು ಗಮನಿಸಿ:\n1. ಹಣದಾಸೆ = ಲೋಪಸಂಧಿ\n2. ಚಂದ್ರೋದಯ = ಗುಣಸಂಧಿ\n3. ಎಳವಳ್ಳಿ = ಆಗಮ ಸಂಧಿ\n4. ಅತ್ಯುನ್ನತ = ವೃದ್ಧಿ ಸಂಧಿ\nಇವುಗಳಲ್ಲಿ ಎಷ್ಟು ಜೋಡಿಗಳು ತಪ್ಪಾಗಿ ಹೊಂದಿಕೆಯಾಗಿವೆ?",
+    "o": [
+      "ಮೂರು ಜೋಡಿ",
+      "ಎರಡು ಜೋಡಿ",
+      "ಒಂದು ಜೋಡಿ",
+      "ನಾಲ್ಕು ಜೋಡಿ"
+    ],
+    "a": 1,
+    "e": "'ಎಳವಳ್ಳಿ' (ಎಳ + ಬಳ್ಳಿ) ಆದೇಶ ಸಂಧಿಯಾಗಿದೆ (ಆಗಮ ಸಂಧಿಯಲ್ಲ) ಮತ್ತು 'ಅತ್ಯುನ್ನತ' (ಅತಿ + ಉನ್ನತ) ಯಣ್ ಸಂಧಿಯಾಗಿದೆ (ವೃದ್ಧಿ ಸಂಧಿಯಲ್ಲ). ಹೀಗಾಗಿ 2 ಜೋಡಿಗಳು ತಪ್ಪಾಗಿವೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಜೋಡಿಗಳನ್ನು ಗಮನಿಸಿ:\n1. ಕಾಡುಹಂದಿ = ಕರ್ಮಧಾರೆಯ ಸಮಾಸ\n2. ಮುಂಗಾಲು = ಅಂಶಿ ಸಮಾಸ\n3. ದಶದಿಕ್ಕುಗಳು = ದ್ವಂದ್ವ ಸಮಾಸ\n4. ಪದ್ಮನಾಭ = ಗಮಕ ಸಮಾಸ\nಇವುಗಳಲ್ಲಿ ಎಷ್ಟು ಜೋಡಿಗಳು ಸರಿಯಾಗಿ ಹೊಂದಿಕೆಯಾಗಿವೆ?",
+    "o": [
+      "ಮೂರು ಜೋಡಿ",
+      "ನಾಲ್ಕು ಜೋಡಿ",
+      "ಎರಡು ಜೋಡಿ",
+      "ಒಂದು ಜೋಡಿ"
+    ],
+    "a": 2,
+    "e": "'ಕಾಡುಹಂದಿ' (ಕಾಡಿನಲ್ಲಿರುವ ಹಂದಿ) ತತ್ಪುರುಷ ಸಮಾಸ, 'ದಶದಿಕ್ಕುಗಳು' ದ್ವಿಗು ಸಮಾಸ, 'ಪದ್ಮನಾಭ' ಬಹುವ್ರೀಹಿ ಸಮಾಸ. 'ಮುಂಗಾಲು' (ಕಾಲಿನ ಮುಂಭಾಗ) ಮಾತ್ರ ಅಂಶಿ ಸಮಾಸವಾಗಿ ಸರಿಯಾಗಿದೆ; ಆದ್ದರಿಂದ 1 ಜೋಡಿ ಮಾತ್ರ ಸರಿ."
+  },
+  {
+    "q": "ಎರಡು ನಾಮಪದಗಳು ಸೇರಿ ಸಮಾಸವಾದಾಗ ಉತ್ತರಪದದ ಅರ್ಥವು ಪ್ರಧಾನವಾಗಿ ಉಳ್ಳ ಸಮಾಸಕ್ಕೆ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+    "o": [
+      "ಕ್ರಿಯಾ ಸಮಾಸ",
+      "ಅಂಶಿ ಸಮಾಸ",
+      "ತತ್ಪುರುಷ ಸಮಾಸ",
+      "ಗಮಕ ಸಮಾಸ"
+    ],
+    "a": 2,
+    "e": "ಪೂರ್ವಪದವು ನಾಮಪದವಾಗಿದ್ದು ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯದಿಂದ ಕೂಡಿದ್ದು, ಉತ್ತರಪದದ ಅರ್ಥವು ಪ್ರಧಾನವಾಗಿರುವ ಸಮಾಸವನ್ನು ತತ್ಪುರುಷ ಸಮಾಸ ಎನ್ನುತ್ತಾರೆ."
+  },
+  {
+    "q": "'ಬೆಳೆದ ಹೊಲ ಬಿಸಿಲಲ್ಲಿ ಮಲಗಿರುವುದು' - ಈ ವಾಕ್ಯದಲ್ಲಿ 'ಮಲಗಿರುವುದು' ಎಂಬುದು ಯಾವ ಬಗೆಯ ಪದವಾಗಿದೆ?",
+    "o": [
+      "ಮೂಲಧಾತು ಕ್ರಿಯಾಪದ",
+      "ಸಕರ್ಮಕ ಕ್ರಿಯಾಪದ",
+      "ಅಕರ್ಮಕ ಕ್ರಿಯಾಪದ",
+      "ನಾಮಪದ"
+    ],
+    "a": 2,
+    "e": "ಕರ್ಮಪದದ ಅಪೇಕ್ಷೆಯಿಲ್ಲದೆ ಪೂರ್ಣ ಅರ್ಥವನ್ನು ಕೊಡುವ ಕ್ರಿಯಾಪದಗಳು ಅಕರ್ಮಕ ಕ್ರಿಯಾಪದಗಳು. 'ಮಲಗು' ಧಾತುವಿಗೆ ಕರ್ಮಪದದ ಅಗತ್ಯವಿಲ್ಲದ ಕಾರಣ ಇದು ಅಕರ್ಮಕ ಕ್ರಿಯಾಪದವಾಗಿದೆ."
+  },
+  {
+    "q": "'ಗಾಣಿಗ' ಎಂಬುದು ಯಾವ ಬಗೆಯ ನಾಮಪದವಾಗಿದೆ?",
+    "o": [
+      "ಅಂಕಿತನಾಮ",
+      "ಅನ್ವರ್ಥನಾಮ",
+      "ರೂಢನಾಮ",
+      "ಸರ್ವನಾಮ"
+    ],
+    "a": 1,
+    "e": "ರೂಪ, ಗುಣ, ಸ್ವಭಾವ ಅಥವಾ ವೃತ್ತಿಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಇಟ್ಟ ಹೆಸರುಗಳನ್ನು ಅನ್ವರ್ಥನಾಮ ಎನ್ನುತ್ತಾರೆ. ಎಣ್ಣೆ ಗಾಣದ ವೃತ್ತಿ ಮಾಡುವವರಿಗೆ 'ಗಾಣಿಗ' ಎನ್ನುವುದರಿಂದ ಇದು ಅನ್ವರ್ಥನಾಮವಾಗಿದೆ."
+  },
+  {
+    "q": "'ಮುಂಜೆರಗು' ಪದವನ್ನು ಬಿಡಿಸಿ ಬರೆದಾಗ ಸರಿಯಾದ ರೂಪ ಯಾವುದು?",
+    "o": [
+      "ಮುಂದೆ + ಜೆರಗು",
+      "ಮುನ್ + ಸೆರಗು",
+      "ಮುಂ + ಜೆರಗು",
+      "ಮುಂದೆ + ಸೆರಗು"
+    ],
+    "a": 1,
+    "e": "'ಮುನ್ + ಸೆರಗು = ಮುಂಜೆರಗು' ಎಂಬುದು ಆದೇಶ ಸಂಧಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ. ಇಲ್ಲಿ ಉತ್ತರಪದದ ಆದಿಯ 'ಸ್' ಕಾರಕ್ಕೆ 'ಜ್' ಕಾರ ಆದೇಶವಾಗಿ ಬರುತ್ತದೆ."
+  },
+  {
+    "q": "'ನಾನು ಪೊರಕೆಯಿಂದ ಗುಡಿಸುತ್ತೇನೆ' ಈ ವಾಕ್ಯವನ್ನು 'ನಾನು ಪೊರಕೆಯಲ್ಲಿ ಗುಡಿಸುತ್ತೇನೆ' ಎಂದು ಬದಲಿಸಿದಾಗ ನಡೆಯುವ ವಿಭಕ್ತಿ ಪಲ್ಲಟ ಯಾವುದು?",
+    "o": [
+      "ಚತುರ್ಥೀ ವಿಭಕ್ತಿ, ಷಷ್ಠೀ ವಿಭಕ್ತಿಯಾಗಿದೆ",
+      "ತೃತೀಯಾ ವಿಭಕ್ತಿ, ಸಪ್ತಮೀ ವಿಭಕ್ತಿಯಾಗಿದೆ",
+      "ದ್ವಿತೀಯಾ ವಿಭಕ್ತಿ, ಚತುರ್ಥೀ ವಿಭಕ್ತಿಯಾಗಿದೆ",
+      "ಪ್ರಥಮಾ ವಿಭಕ್ತಿ, ದ್ವಿತೀಯಾ ವಿಭಕ್ತಿಯಾಗಿದೆ"
+    ],
+    "a": 1,
+    "e": "'ಪೊರಕೆಯಿಂದ' ಎಂಬಲ್ಲಿ ತೃತೀಯಾ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ (ಇಂದ) ಇದ್ದು, 'ಪೊರಕೆಯಲ್ಲಿ' ಎಂದು ಬದಲಾದಾಗ ಸಪ್ತಮೀ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ (ಅಲ್ಲಿ) ಬಳಕೆಯಾಗಿದೆ. ಆದ್ದರಿಂದ ತೃತೀಯಾ ವಿಭಕ್ತಿ ಸಪ್ತಮೀ ವಿಭಕ್ತಿಯಾಗಿ ಪಲ್ಲಟಗೊಂಡಿದೆ."
+  },
+  {
+    "q": "'ಕರಡಿಯ ಕುಣಿತ ನೋಡಿ ಮಕ್ಕಳೆಲ್ಲರೂ ನಕ್ಕರು.' ಈ ವಾಕ್ಯದಲ್ಲಿ 'ಕುಣಿತ' ಎನ್ನುವುದು ಯಾವ ಪದವಾಗಿದೆ?",
+    "o": [
+      "ತದ್ಧಿತಾಂತ ಭಾವನಾಮ",
+      "ತದ್ಧಿತಾಂತ ನಾಮ",
+      "ಕೃದಂತ ನಾಮ",
+      "ಕೃದಂತ ಭಾವನಾಮ"
+    ],
+    "a": 3,
+    "e": "'ಕುಣಿ' ಎಂಬ ಧಾತುವಿಗೆ 'ತ' ಎಂಬ ಕೃತ್ ಪ್ರತ್ಯಯ ಸೇರಿ 'ಕುಣಿತ' ಎಂಬ ಭಾವನಾಮವಾಗಿರುವುದರಿಂದ ಇದು ಕೃದಂತ ಭಾವನಾಮವಾಗಿದೆ."
+  },
+  {
+    "q": "'ಆಸ್ಪತ್ರೆಯಲ್ಲಿಯ ರೋಗಿಗಳಿಗೆ ಹಣ್ಣನ್ನು ನೀಡಲಾಯಿತು.' ಈ ವಾಕ್ಯದಲ್ಲಿ ಕರ್ತೃಪದ ಯಾವುದು?",
+    "o": [
+      "ರೋಗಿಗಳು",
+      "ಯಾವುದೂ ಅಲ್ಲ",
+      "ಹಣ್ಣು",
+      "ಆಸ್ಪತ್ರೆ"
+    ],
+    "a": 1,
+    "e": "ಇದು ಕರ್ಮಣಿ ಪ್ರಯೋಗದ ವಾಕ್ಯವಾಗಿದ್ದು, ಇಲ್ಲಿ ಹಣ್ಣನ್ನು ನೀಡಿದ ಕರ್ತೃ ಯಾರು ಎಂಬುದು ಉಲ್ಲೇಖವಾಗಿಲ್ಲ. 'ಹಣ್ಣು' ಕರ್ಮಪದವಾಗಿದ್ದು, 'ರೋಗಿಗಳು' ಸಂಪ್ರದಾನ ಕಾರಕವಾಗಿದೆ."
+  },
+  {
+    "q": "ಅರ್ಥಕ್ಕನುಗುಣವಾಗಿ ವಾಕ್ಯವನ್ನು ಸ್ವಲ್ಪ ನಿಲ್ಲಿಸಬೇಕಾದಾಗ, ಸಂಬೋಧನೆ ಮಾಡುವ ಶಬ್ದದ ಮುಂದೆ ಮತ್ತು ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ನಾಮಪದಗಳಿದ್ದಾಗ ಅವುಗಳ ಮುಂದೆ ಬಳಸುವ ಲೇಖನ ಚಿಹ್ನೆ ಯಾವುದು?",
+    "o": [
+      "ಭಾವಸೂಚಕ (!)",
+      "ಅರ್ಧ ವಿರಾಮ (;)",
+      "ಪೂರ್ಣ ವಿರಾಮ (.)",
+      "ಅಲ್ಪ ವಿರಾಮ (,)"
+    ],
+    "a": 3,
+    "e": "ವಾಕ್ಯದಲ್ಲಿ ಅಲ್ಪಕಾಲ ನಿಲ್ಲಿಸಬೇಕಾದಾಗ, ಸಂಬೋಧನಾ ಪದಗಳ ಮುಂದೆ ಹಾಗೂ ಅನೇಕ ನಾಮಪದಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡುವಾಗ ಅವುಗಳ ನಡುವೆ ಅಲ್ಪ ವಿರಾಮ (,) ಚಿಹ್ನೆಯನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+  },
+  {
+    "q": "'ಮನೆಗಿನೆ', 'ಸದ್ದುಗಿದ್ದು', 'ಹೊಲಗಿಲ' ಇವೆಲ್ಲವೂ ಯಾವುದಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿವೆ?",
+    "o": [
+      "ಪ್ರತಿಧ್ವನಿ ಶಬ್ದಗಳು",
+      "ದ್ವಿರುಕ್ತಿಗಳು",
+      "ಜೋಡಿನುಡಿಗಳು",
+      "ನಾನಾರ್ಥಗಳು"
+    ],
+    "a": 0,
+    "e": "ಒಂದು ಅರ್ಥಪೂರ್ಣ ಪದದ ಜೊತೆಗೆ ಅದೇ ಧ್ವನಿಯನ್ನು ಅನುಕರಿಸುವ ಆದರೆ ಪ್ರತ್ಯೇಕ ಅರ್ಥವಿಲ್ಲದ ಪದ ಸೇರಿ ಬಂದರೆ ಅವುಗಳನ್ನು ಪ್ರತಿಧ್ವನಿ ಶಬ್ದಗಳು ಎನ್ನುತ್ತಾರೆ."
+  },
+  {
+    "q": "ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಪದದ ಸರಿಯಾದ ಕಾಗುಣಿತ ರೂಪವನ್ನು ಗುರುತಿಸಿ: 'ಪ್ರಾಯಶ್ಚಿತ್ತ'",
+    "o": [
+      "ಪ್ರಾಯಚ್ಛಿತ್ತ",
+      "ಪ್ರಾಯಚ್ಚಿತ್ತ",
+      "ಪ್ರಾಯಶ್ಚಿತ್ತ",
+      "ಪ್ರಾಯಶಿಚಿತ್ತ"
+    ],
+    "a": 2,
+    "e": "ಸಂಸ್ಕೃತದಿಂದ ಬಂದ ಈ ಪದದ ಶುದ್ಧ ರೂಪ 'ಪ್ರಾಯಶ್ಚಿತ್ತ' (ಪ್ರಾಯಃ + ಚಿತ್ತ = ಪ್ರಾಯಶ್ಚಿತ್ತ) ಆಗಿದ್ದು, ಇದರಲ್ಲಿ ಯಾವುದೇ ಕಾಗುಣಿತ ದೋಷವಿಲ್ಲ."
+  },
+  {
+    "q": "ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ನಾಲ್ಕು ಪದಗಳಲ್ಲಿ ಅಚ್ಚ ಕನ್ನಡ ಪದವನ್ನು ಗುರುತಿಸಿ.",
+    "o": [
+      "ಕಛೇರಿ",
+      "ಬ್ರಹ್ಮ",
+      "ಮೇಷ್ಟ್ರು",
+      "ಊರು"
+    ],
+    "a": 3,
+    "e": "'ಬ್ರಹ್ಮ' ಸಂಸ್ಕೃತ ಪದ, 'ಕಛೇರಿ' ಹಿಂದಿ/ಉರ್ದು ಮೂಲದ ಪದ ಮತ್ತು 'ಮೇಷ್ಟ್ರು' ಇಂಗ್ಲಿಷ್ ಮೂಲದ ಪದವಾಗಿದೆ. 'ಊರು' ಎಂಬುದು ಅಚ್ಚ ಕನ್ನಡದ ದೇಶೀಯ ಪದವಾಗಿದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಕಂಠ್ಯ ವರ್ಣ ಯಾವುದು?",
+    "o": [
+      "ಅ",
+      "ಪ",
+      "ಸ",
+      "ಷ"
+    ],
+    "a": 0,
+    "e": "ಕಂಠದ ಸಹಾಯದಿಂದ ಉಚ್ಚರಿಸಲ್ಪಡುವ ಅಕ್ಷರಗಳೇ ಕಂಠ್ಯ ವರ್ಣಗಳು. 'ಅ, ಆ, ಕ, ಖ, ಗ, ಘ, ಙ, ಹ' ಇವು ಕಂಠ್ಯ ವರ್ಣಗಳಾಗಿವೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಜೋಡುನುಡಿ ಪದವನ್ನು ಗುರುತಿಸಿ.",
+    "o": [
+      "ಬೇಗಬೇಗ",
+      "ಚುಟುಚುಟು",
+      "ತುತ್ತತುದಿ",
+      "ಮಕ್ಕಳುಮರಿ"
+    ],
+    "a": 3,
+    "e": "ಎರಡು ಬೇರೆ ಬೇರೆ ಅರ್ಥಪೂರ್ಣ ಪದಗಳು ಜೊತೆಯಾಗಿ ಸೇರಿ ಒಂದು ವಿಶೇಷ ಅರ್ಥವನ್ನು ಕೊಟ್ಟರೆ ಅದು ಜೋಡುನುಡಿ. 'ಮಕ್ಕಳು' ಮತ್ತು 'ಮರಿ' ಸೇರಿ 'ಮಕ್ಕಳುಮರಿ' ಜೋಡುನುಡಿಯಾಗಿದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಗುಂಪಿಗೆ ಸೇರದ ವಿಭಿನ್ನ ಪದವನ್ನು ಗುರುತಿಸಿ.",
+    "o": [
+      "ಕಣಕಣ",
+      "ನಟ್ಟ ನಡುವೆ",
+      "ಗುಡುಗು ಮಿಂಚು",
+      "ನರನರಳಿ"
+    ],
+    "a": 2,
+    "e": "'ನರನರಳಿ', 'ಕಣಕಣ', 'ನಟ್ಟ ನಡುವೆ' ಇವು ಒಂದೇ ಪದದ ಪುನರಾವರ್ತನೆಯಾದ ದ್ವಿರುಕ್ತಿಗಳಾಗಿವೆ. ಆದರೆ 'ಗುಡುಗು ಮಿಂಚು' ಎಂಬುದು ಎರಡು ಬೇರೆ ಪದಗಳ ಜೋಡುನುಡಿಯಾಗಿದೆ."
+  },
+  {
+    "q": "'ವ್ಯಾಪಾರಿ' ಪದದ ತದ್ಭವ ರೂಪ ಯಾವುದು?",
+    "o": [
+      "ವರ್ತಕ",
+      "ಬೇಹಾರಿ",
+      "ವ್ಯವಹಾರಿಕ",
+      "ವ್ಯಾಪಾರಸ್ಥ"
+    ],
+    "a": 1,
+    "e": "ಸಂಸ್ಕೃತದ 'ವ್ಯಾಪಾರಿ' ಎಂಬ ತತ್ಸಮ ಪದವು ಕನ್ನಡಕ್ಕೆ ಬರುವಾಗ ಬದಲಾವಣೆ ಹೊಂದಿ 'ಬೇಹಾರಿ' ಎಂಬ ತದ್ಭವ ರೂಪವನ್ನು ಪಡೆಯುತ್ತದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಜೋಡಿ ತಪ್ಪಾಗಿ ಹೊಂದಿಕೆಯಾಗಿದೆ?",
+    "o": [
+      "ಪರ್ವತ = ಅನ್ವರ್ಥನಾಮ",
+      "ಚಲವಾದಿ = ಬಹುವ್ರೀಹಿ ಸಮಾಸ",
+      "ಮಾಡಿಸು = ಲೋಪ ಸಂಧಿ",
+      "ಮನೇತಾವ = ಸಪ್ತಮೀ ವಿಭಕ್ತಿ"
+    ],
+    "a": 0,
+    "e": "'ಪರ್ವತ' ಎಂಬುದು ರೂಢಿಯಿಂದ ಬಂದ ಹೆಸರಾದ್ದರಿಂದ ಅದು ರೂಢನಾಮವಾಗಿದೆ (ಅನ್ವರ್ಥನಾಮವಲ್ಲ). ಉಳಿದ ಮೂರು ವ್ಯಾಕರಣಾಂಶಗಳು ಸರಿಯಾಗಿವೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ವಿಭಿನ್ನವಾದ ಅಕ್ಷರವನ್ನು ಗುರುತಿಸಿ.",
+    "o": [
+      "ಝ",
+      "ಙ",
+      "ಯ",
+      "ಢ"
+    ],
+    "a": 2,
+    "e": "'ಢ', 'ಙ', 'ಝ' ಇವು ವರ್ಗೀಯ ವ್ಯಂಜನಗಳಾಗಿವೆ. ಆದರೆ 'ಯ' ಎಂಬುದು ಅವರ್ಗೀಯ ವ್ಯಂಜನವಾಗಿರುವುದರಿಂದ ಗುಂಪಿಗೆ ಸೇರದ ಅಕ್ಷರವಾಗಿದೆ."
+  },
+  {
+    "q": "'ವಿಮರ್ಶಕ' ಎಂಬುದು ಯಾವ ಲಿಂಗವಾಚಕ ಪದವಾಗಿದೆ?",
+    "o": [
+      "ಸ್ತ್ರೀಲಿಂಗ",
+      "ನಪುಂಸಕ ಲಿಂಗ",
+      "ಪುಲ್ಲಿಂಗ",
+      "ಪುಂಸ್ತ್ರೀಲಿಂಗ"
+    ],
+    "a": 2,
+    "e": "ಪುರುಷರನ್ನು ಸೂಚಿಸುವ ನಾಮಪದಗಳು ಪುಲ್ಲಿಂಗ ವಾಚಕಗಳಾಗಿರುತ್ತವೆ. 'ವಿಮರ್ಶಕ' ಎಂಬುದು ಪುಲ್ಲಿಂಗ ವಾಚಕ ಪದವಾಗಿದೆ (ಇದರ ಸ್ತ್ರೀಲಿಂಗ ರೂಪ 'ವಿಮರ್ಶಕಿ')."
+  },
+  {
+    "q": "'ಎಲ್ಲ ಗಂಡಸರನ್ನು ಊಟಕ್ಕೆ ಕರೆಯಿರಿ' - ಈ ವಾಕ್ಯದಲ್ಲಿರುವ ವಿಶೇಷಾಧೀನ ಲಿಂಗದ ಪದ ಯಾವುದು?",
+    "o": [
+      "ಊಟಕ್ಕೆ",
+      "ಕರೆಯಿರಿ",
+      "ಗಂಡಸರನ್ನು",
+      "ಎಲ್ಲ"
+    ],
+    "a": 3,
+    "e": "ತನ್ನ ಮುಂದೆ ಬರುವ ನಾಮಪದದ ಲಿಂಗವನ್ನು ಅವಲಂಬಿಸಿ ಲಿಂಗ ನಿರ್ಧಾರವಾಗುವ ಪದಗಳೇ ವಿಶೇಷಾಧೀನ ಲಿಂಗಗಳು. ಇಲ್ಲಿ 'ಎಲ್ಲ' ಎಂಬುದು ವಿಶೇಷಾಧೀನ ಲಿಂಗ ಪದವಾಗಿದೆ."
+  },
+  {
+    "q": "ಸ್ವರಾಕ್ಷರಗಳ ಆಶ್ರಯವಿಲ್ಲದೆ ಉಚ್ಚರಿಸಲಾಗದ ವರ್ಣಗಳನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+    "o": [
+      "ಯೋಗವಾಹಗಳು",
+      "ಸ್ವರಾಶ್ರಯ ವರ್ಣಗಳು",
+      "ಉಚ್ಚಾರಣಾ ವರ್ಣಗಳು",
+      "ಅನುನಾಸಿಕಗಳು"
+    ],
+    "a": 0,
+    "e": "ಅನುಸ್ವಾರ (ಂ) ಮತ್ತು ವಿಸರ್ಗ (ಃ) ಗಳಿಗೆ ಸ್ವತಂತ್ರ ಉಚ್ಚಾರಣೆಯಿಲ್ಲ; ಅವು ಸ್ವರಗಳ ಆಶ್ರಯದೊಂದಿಗೆ ಉಚ್ಚರಿಸಲ್ಪಡುವುದರಿಂದ ಅವುಗಳನ್ನು ಯೋಗವಾಹಗಳು ಎನ್ನುತ್ತಾರೆ."
+  },
+  {
+    "q": "'ಕಂಗೆಡು' ಎನ್ನುವ ಸಮಾಸ ಪದದ ವಿಗ್ರಹವಾಕ್ಯ ಯಾವುದು?",
+    "o": [
+      "ಕಣ್ಣಲ್ಲಿ + ಕೆಡು",
+      "ಕಣ್ಣು + ಕೆಡು",
+      "ಕಣ್ಣಿನಿಂದ + ಕೆಡು",
+      "ಕಣ್ + ಕಡು"
+    ],
+    "a": 2,
+    "e": "'ಕಣ್ಣಿನಿಂದ + ಕೆಡು = ಕಂಗೆಡು' ಎಂಬುದು ತೃತೀಯಾ ತತ್ಪುರುಷ ಸಮಾಸವಾಗಿದೆ. ಇಲ್ಲಿ ಪೂರ್ವಪದದ ತೃತೀಯಾ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ ಲೋಪವಾಗಿ ಸಮಾಸವಾಗಿದೆ."
+  },
+  {
+    "q": "He is ____ European scholar who has written ____ unique book on Indian history.",
+    "o": [
+      "the, an",
+      "a, an",
+      "an, an",
+      "a, a"
+    ],
+    "a": 3,
+    "e": "Both 'European' and 'unique' begin with a consonant sound (/j/, like 'you'), even though they start with vowel letters. Therefore, the indefinite article 'a' is used before both words."
+  },
+  {
+    "q": "____ Ganga is considered ____ sacred river.",
+    "o": [
+      "No article, a",
+      "A, the",
+      "The, the",
+      "The, a"
+    ],
+    "a": 3,
+    "e": "The definite article 'The' is used before the names of major rivers like the Ganga, while the indefinite article 'a' is used before a singular countable noun phrase like 'sacred river'."
+  },
+  {
+    "q": "____ rich should help ____ poor.",
+    "o": [
+      "The, no article",
+      "No article, the",
+      "The, the",
+      "A, a"
+    ],
+    "a": 2,
+    "e": "When adjectives like 'rich' and 'poor' are used as plural nouns to represent an entire class of people, they are preceded by the definite article 'the'."
+  },
+  {
+    "q": "He goes to ____ school every day, but his father went to ____ school to meet the principal.",
+    "o": [
+      "the, the",
+      "a, the",
+      "the, no article",
+      "No article, the"
+    ],
+    "a": 3,
+    "e": "No article is used before institutions like 'school' when visited for their primary purpose (studying). 'The' is used when visited for a secondary or specific purpose (meeting the principal)."
+  },
+  {
+    "q": "Choose the sentence with correct article usage.",
+    "o": [
+      "He became the president of India in 2017.",
+      "She was elected a president of the club.",
+      "She was appointed a secretary of the board.",
+      "He is an honest politician."
+    ],
+    "a": 3,
+    "e": "Zero article is normally used after verbs like 'become', 'elect', and 'appoint' before unique official titles. In 'He is an honest politician', 'an' is correctly used before the silent 'h' in 'honest'."
+  },
+  {
+    "q": "Nobody has informed the manager about the incident, ____?",
+    "o": [
+      "hasn't he?",
+      "have they?",
+      "has he?",
+      "haven't they?"
+    ],
+    "a": 1,
+    "e": "'Nobody' is a negative indefinite pronoun, so it requires a positive question tag. Indefinite pronouns referring to people take the plural pronoun 'they' in tags, making 'have they?' correct."
+  },
+  {
+    "q": "I am supposed to attend the meeting, ____?",
+    "o": [
+      "amn't I?",
+      "don't I?",
+      "aren't I?",
+      "am I?"
+    ],
+    "a": 2,
+    "e": "In standard English grammar, the negative question tag for a positive statement starting with 'I am' is 'aren't I?'."
+  },
+  {
+    "q": "Let's not waste any more time, ____?",
+    "o": [
+      "will you?",
+      "won't we?",
+      "do we?",
+      "shall we?"
+    ],
+    "a": 3,
+    "e": "Imperative sentences starting with 'Let's' (whether positive or negative) always take 'shall we?' as the standard question tag."
+  },
+  {
+    "q": "Hardly anyone understood the instructions, ____?",
+    "o": [
+      "hadn't they?",
+      "did they?",
+      "didn't they?",
+      "did he?"
+    ],
+    "a": 1,
+    "e": "Words like 'hardly' give the clause a negative meaning, requiring a positive tag. Since the verb is in the simple past tense ('understood') and the subject is 'anyone', the tag is 'did they?'."
+  },
+  {
+    "q": "You'd better consult a specialist, ____?",
+    "o": [
+      "didn't you?",
+      "shouldn't you?",
+      "wouldn't you?",
+      "hadn't you?"
+    ],
+    "a": 3,
+    "e": "The contraction 'You'd better' stands for 'You had better'. Therefore, the auxiliary verb 'had' is repeated in the negative question tag as 'hadn't you?'."
+  },
+  {
+    "q": "The more you practice, ____ you become.",
+    "o": [
+      "the more confident",
+      "more confident",
+      "most confident",
+      "the most confident"
+    ],
+    "a": 0,
+    "e": "Double comparative structures follow the parallel pattern 'The + comparative..., the + comparative...' to show proportional increase or decrease."
+  },
+  {
+    "q": "She is senior ____ all the other officers in the department.",
+    "o": [
+      "from",
+      "with",
+      "to",
+      "than"
+    ],
+    "a": 2,
+    "e": "Latin comparative adjectives ending in '-ior' (such as senior, junior, superior, inferior, prior) take the preposition 'to' instead of 'than'."
+  },
+  {
+    "q": "The situation is becoming ____ complicated every day.",
+    "o": [
+      "much and much",
+      "more and more",
+      "much more and more",
+      "most and most"
+    ],
+    "a": 1,
+    "e": "To express gradual or continuous increase in degree, the double comparative structure 'more and more' is used before multi-syllable adjectives like 'complicated'."
+  },
+  {
+    "q": "He is ____ of the two brothers.",
+    "o": [
+      "most tall",
+      "the taller",
+      "the tallest",
+      "taller"
+    ],
+    "a": 1,
+    "e": "When comparing exactly two entities using the structure '...of the two...', the comparative degree preceded by the definite article 'the' ('the taller') is used."
+  },
+  {
+    "q": "The climate of Bengaluru is ____ than that of Delhi during summer.",
+    "o": [
+      "most pleasant",
+      "pleasant",
+      "the most pleasant",
+      "more pleasant"
+    ],
+    "a": 3,
+    "e": "The presence of 'than' indicates a comparison between two climates, requiring the comparative degree 'more pleasant'."
+  },
+  {
+    "q": "Neither the principal nor the teachers ____ willing to postpone the examination.",
+    "o": [
+      "was",
+      "is",
+      "has",
+      "are"
+    ],
+    "a": 3,
+    "e": "When two subjects are joined by 'neither...nor', the verb agrees with the subject closer to it. Since 'teachers' is plural, the plural verb 'are' is required."
+  },
+  {
+    "q": "The captain, along with his teammates, ____ selected for the tournament.",
+    "o": [
+      "have been",
+      "has been",
+      "are",
+      "were"
+    ],
+    "a": 1,
+    "e": "When a singular subject ('The captain') is joined to other nouns by parenthetical phrases like 'along with', the verb agrees with the main singular subject ('has been')."
+  },
+  {
+    "q": "One of the students who ____ selected for the scholarship is my cousin.",
+    "o": [
+      "was",
+      "has",
+      "is",
+      "were"
+    ],
+    "a": 3,
+    "e": "In the construction 'One of the + plural noun + who...', the relative pronoun 'who' refers to the plural noun 'students', so it takes a plural verb ('were')."
+  },
+  {
+    "q": "Identify the grammatically correct sentence among the following options.",
+    "o": [
+      "The furnitures are expensive.",
+      "The informations are accurate.",
+      "The luggage is heavy.",
+      "The equipments are modern."
+    ],
+    "a": 2,
+    "e": "Uncountable nouns like 'luggage', 'furniture', 'information', and 'equipment' do not take plural '-s' endings and always take singular verbs."
+  },
+  {
+    "q": "The introduction of new policies, along with several administrative reforms, ____ expected to improve efficiency.",
+    "o": [
+      "are",
+      "is",
+      "have",
+      "were"
+    ],
+    "a": 1,
+    "e": "The true subject of the sentence is the singular noun 'The introduction'. Phrases introduced by 'along with' do not change the number of the subject, so 'is' is correct."
+  },
+  {
+    "q": "Choose the correct synonym of the given word: Hazardous",
+    "o": [
+      "Satisfy",
+      "Risky",
+      "Cheat",
+      "Protect"
+    ],
+    "a": 1,
+    "e": "'Hazardous' means dangerous or involving risk, making 'Risky' the closest synonym."
+  },
+  {
+    "q": "Select the most appropriate meaning of the idiom: 'The alpha and the omega'",
+    "o": [
+      "very costly items",
+      "a nice act",
+      "assorted items",
+      "the beginning and the end"
+    ],
+    "a": 3,
+    "e": "Alpha and Omega are the first and last letters of the Greek alphabet; idiomatically, the phrase means the beginning and the end, or the entirety of something."
+  },
+  {
+    "q": "Choose the sentence that conveys the meaning most correctly and naturally.",
+    "o": [
+      "I went yesterday to the bank to collect the passbook.",
+      "Yesterday to collect the passbook I went to the bank.",
+      "To collect the passbook yesterday, I went to the bank.",
+      "I went to the bank yesterday to collect the passbook."
+    ],
+    "a": 3,
+    "e": "Standard English word order places the adverb of place ('to the bank') before the adverb of time ('yesterday'), followed by the adverbial clause of purpose ('to collect the passbook')."
+  },
+  {
+    "q": "Select the most appropriate meaning of the idiom: 'Black sheep'",
+    "o": [
+      "a dark shiny object",
+      "a costly item",
+      "an unworthy person",
+      "a funny man"
+    ],
+    "a": 2,
+    "e": "A 'black sheep' refers to a disreputable, unworthy, or disgraceful member of a family or group."
+  },
+  {
+    "q": "Select the one-word substitute for the phrase: 'A hater of learning and knowledge'",
+    "o": [
+      "Misogynist",
+      "Bibliophile",
+      "Misanthropist",
+      "Misologist"
+    ],
+    "a": 3,
+    "e": "A misologist is a hater of reasoning, learning, or knowledge. By contrast, a bibliophile loves books, a misanthropist hates humankind, and a misogynist hates women."
+  },
+  {
+    "q": "Choose the misspelt word.",
+    "o": [
+      "Inconvenience",
+      "Fortunate",
+      "Guarentee",
+      "Declaration"
+    ],
+    "a": 2,
+    "e": "'Guarentee' is misspelt; the correct spelling is 'Guarantee'."
+  },
+  {
+    "q": "Choose the misspelt word.",
+    "o": [
+      "Legalize",
+      "Legibel",
+      "Legislature",
+      "Legitimate"
+    ],
+    "a": 1,
+    "e": "'Legibel' is misspelt; the correct spelling is 'Legible'."
+  },
+  {
+    "q": "Select the most appropriate phrasal verb to fill in the blank:\nThe company's profits were low and they were forced to ____ staff.",
+    "o": [
+      "lie on",
+      "lisp off",
+      "lay on",
+      "lay off"
+    ],
+    "a": 3,
+    "e": "To 'lay off' means to dismiss employees temporarily or permanently due to a lack of work or financial constraints."
+  },
+  {
+    "q": "Which of the following antonym pairs is wrongly matched?",
+    "o": [
+      "Concur = Disagree",
+      "Hostile = Friendly",
+      "Rigid = Rude",
+      "Authentic = Fake"
+    ],
+    "a": 2,
+    "e": "'Rigid' means stiff, inflexible, or strict; its antonym is 'flexible' or 'pliable', not 'rude'."
+  },
+  {
+    "q": "Select the most appropriate antonym of the word: Rebellion",
+    "o": [
+      "Allotment",
+      "Uprising",
+      "Loyalty",
+      "Sedition"
+    ],
+    "a": 2,
+    "e": "'Rebellion' refers to open resistance or defiance against authority, so its direct antonym is 'Loyalty' (allegiance and faithfulness)."
+  },
+  {
+    "q": "Fill in the blank with the correct tense form:\nMy mother ____ up early in the morning.",
+    "o": [
+      "will be",
+      "get",
+      "gets",
+      "shall be"
+    ],
+    "a": 2,
+    "e": "Habitual or daily routines take the simple present tense. With a third-person singular subject ('My mother'), the verb takes '-s' ('gets')."
+  },
+  {
+    "q": "Fill in the blank with the correct tense form:\nI ____ a letter when he came to my house.",
+    "o": [
+      "wrote",
+      "am writing",
+      "will write",
+      "was writing"
+    ],
+    "a": 3,
+    "e": "When an ongoing past action is interrupted by a shorter past event ('when he came'), the ongoing action is expressed in the past continuous tense ('was writing')."
+  },
+  {
+    "q": "Fill in the blank with the correct preposition:\nDiscretionary orders passed by statutory tribunals remain amenable ____ writ jurisdiction.",
+    "o": [
+      "for",
+      "with",
+      "to",
+      "of"
+    ],
+    "a": 2,
+    "e": "The adjective 'amenable' (meaning open, responsive, or subject to) is followed by the preposition 'to'."
+  },
+  {
+    "q": "Fill in the blank with the correct preposition:\nThe committee comprises ____ ten senior members.",
+    "o": [
+      "By",
+      "No preposition",
+      "Of",
+      "With"
+    ],
+    "a": 1,
+    "e": "In active voice, the transitive verb 'comprises' means 'consists of' and is followed directly by its object without the preposition 'of'."
+  },
+  {
+    "q": "Fill in the blank with the correct preposition:\nThe government imposed a ban ____ single-use plastic bags.",
+    "o": [
+      "For",
+      "To",
+      "Against",
+      "On"
+    ],
+    "a": 3,
+    "e": "The noun 'ban' is standardly followed by the preposition 'on' when specifying the prohibited item or activity."
+  },
+  {
+    "q": "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಂನ ಯಾವ ಘಟಕವು ಹಾರ್ಡ್‌ವೇರ್ ಸಂಪನ್ಮೂಲಗಳನ್ನು ನೇರವಾಗಿ ನಿರ್ವಹಿಸುತ್ತದೆ?",
+    "o": [
+      "Compiler (ಕಂಪೈಲರ್)",
+      "Kernel (ಕರ್ನಲ್)",
+      "Loader (ಲೋಡರ್)",
+      "Shell (ಶೆಲ್)"
+    ],
+    "a": 1,
+    "e": "ಕರ್ನಲ್ (Kernel) ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಂನ ಕೇಂದ್ರ ಭಾಗವಾಗಿದ್ದು, CPU, ಮೆಮೊರಿ ಮತ್ತು ಇನ್‌ಪುಟ್/ಔಟ್‌ಪುಟ್ ಹಾರ್ಡ್‌ವೇರ್ ಸಂಪನ್ಮೂಲಗಳನ್ನು ನೇರವಾಗಿ ನಿರ್ವಹಿಸುತ್ತದೆ."
+  },
+  {
+    "q": "Which of the following correctly matches the operating systems Windows, Android, iOS, and Solaris with their respective developers?",
+    "o": [
+      "Windows - Microsoft, Android - Apple, iOS - Google, Solaris - Sun Microsystems",
+      "Windows - Google, Android - Microsoft, iOS - Sun Microsystems, Solaris - Apple",
+      "Windows - Microsoft, Android - Google, iOS - Sun Microsystems, Solaris - Apple",
+      "Windows - Microsoft, Android - Google, iOS - Apple, Solaris - Sun Microsystems"
+    ],
+    "a": 3,
+    "e": "Windows was developed by Microsoft, Android by Google (Android Inc.), iOS by Apple, and Solaris by Sun Microsystems."
+  },
+  {
+    "q": "Which of the following correctly matches the file systems NTFS, APFS, ext4, and ISO 9660 with their primary platforms?",
+    "o": [
+      "NTFS - Apple, APFS - Windows, ext4 - Optical discs, ISO 9660 - Linux",
+      "NTFS - Optical discs, APFS - Linux, ext4 - Windows, ISO 9660 - Apple",
+      "NTFS - Windows, APFS - Apple, ext4 - Linux, ISO 9660 - Optical discs",
+      "NTFS - Linux, APFS - Optical discs, ext4 - Apple, ISO 9660 - Windows"
+    ],
+    "a": 2,
+    "e": "NTFS is the primary file system for Windows, APFS for Apple macOS/iOS, ext4 for Linux, and ISO 9660 for CD-ROM/optical disc media."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುವು ಕಾರ್ಯಾಚರಣಾ ವ್ಯವಸ್ಥೆಗಳ (Operating Systems) ಉದಾಹರಣೆಗಳಾಗಿವೆ?\n1. Ubuntu\n2. Fedora\n3. Oracle Database\n4. FreeBSD\n5. MS-DOS",
+    "o": [
+      "2, 3 ಮತ್ತು 5 ಮಾತ್ರ",
+      "ಎಲ್ಲಾ ಐದು",
+      "1, 2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "1, 2, 4 ಮತ್ತು 5 ಮಾತ್ರ"
+    ],
+    "a": 3,
+    "e": "Ubuntu, Fedora, FreeBSD ಮತ್ತು MS-DOS ಕಾರ್ಯಾಚರಣಾ ವ್ಯವಸ್ಥೆಗಳಾಗಿವೆ (Operating Systems). ಆದರೆ Oracle Database ಎಂಬುದು ಡೇಟಾಬೇಸ್ ನಿರ್ವಹಣಾ ವ್ಯವಸ್ಥೆಯಾಗಿದೆ (RDBMS)."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವ ಜೋಡಿ ತಪ್ಪಾಗಿ ಹೊಂದಿಕೆಯಾಗಿದೆ?",
+    "o": [
+      "Ubuntu - Linux distribution",
+      "iOS - Apple operating system",
+      "Android - Mobile operating system",
+      "Fedora - Microsoft operating system"
+    ],
+    "a": 3,
+    "e": "Fedora ಎಂಬುದು Linux ಆಧಾರಿತ ಕಾರ್ಯಾಚರಣಾ ವ್ಯವಸ್ಥೆಯಾಗಿದೆಯೇ ಹೊರತು Microsoft ಸಂಸ್ಥೆಯ ಕಾರ್ಯಾಚರಣಾ ವ್ಯವಸ್ಥೆಯಲ್ಲ."
+  },
+  {
+    "q": "CPU ಅನ್ನು ಒಂದೇ ಇಂಟಿಗ್ರೇಟೆಡ್ ಸರ್ಕ್ಯೂಟ್ ಚಿಪ್‌ನಲ್ಲಿ ಇರಿಸಲು ಯಾವ ತಂತ್ರಜ್ಞಾನವು ಸಾಧ್ಯವಾಗಿಸಿತು?",
+    "o": [
+      "Electromechanical relay technology",
+      "Vacuum tube technology",
+      "Microprocessor technology",
+      "Magnetic drum technology"
+    ],
+    "a": 2,
+    "e": "ಮೈಕ್ರೋಪ್ರೊಸೆಸರ್ (Microprocessor) ತಂತ್ರಜ್ಞಾನವು ನಾಲ್ಕನೇ ತಲೆಮಾರಿನ ಕಂಪ್ಯೂಟರ್‌ಗಳಲ್ಲಿ ಇಡೀ CPU ಅನ್ನು ಒಂದೇ ಸಿಲಿಕಾನ್ ಇಂಟಿಗ್ರೇಟೆಡ್ ಸರ್ಕ್ಯೂಟ್ ಚಿಪ್‌ನಲ್ಲಿ ಅಳವಡಿಸಲು ಸಾಧ್ಯವಾಗಿಸಿತು."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವ ಜೋಡಿ ತಪ್ಪಾಗಿದೆ?",
+    "o": [
+      "SSI = Small Scale Integration",
+      "MSI = Multi Scale Integration",
+      "LSI = Large Scale Integration",
+      "VLSI = Very Large Scale Integration"
+    ],
+    "a": 1,
+    "e": "MSI ನ ವಿಸ್ತೃತ ರೂಪ Medium Scale Integration ಆಗಿದೆ; Multi Scale Integration ಎಂಬುದು ತಪ್ಪಾದ ವಿಸ್ತರಣೆಯಾಗಿದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುವು ಮೂರನೇ ತಲೆಮಾರಿನ ಕಂಪ್ಯೂಟರ್‌ಗಳ ವಿಶಿಷ್ಟ ಬೆಳವಣಿಗೆಗಳಾಗಿವೆ?\n1. Integrated circuits\n2. More advanced operating systems\n3. Multiprogramming\n4. Time-sharing systems\n5. Vacuum tubes as the main switching devices",
+    "o": [
+      "2, 3 ಮತ್ತು 5 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 5 ಮಾತ್ರ",
+      "ಎಲ್ಲಾ ಐದು",
+      "1, 2, 3 ಮತ್ತು 4 ಮಾತ್ರ"
+    ],
+    "a": 3,
+    "e": "ಮೂರನೇ ತಲೆಮಾರಿನ ಕಂಪ್ಯೂಟರ್‌ಗಳಲ್ಲಿ ಇಂಟಿಗ್ರೇಟೆಡ್ ಸರ್ಕ್ಯೂಟ್‌ಗಳು (IC), ಮಲ್ಟಿಪ್ರೋಗ್ರಾಮಿಂಗ್ ಮತ್ತು ಟೈಮ್-ಶೇರಿಂಗ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಂಗಳು ಬಳಕೆಗೆ ಬಂದವು. ವ್ಯಾಕ್ಯೂಮ್ ಟ್ಯೂಬ್‌ಗಳನ್ನು ಮೊದಲ ತಲೆಮಾರಿನ ಕಂಪ್ಯೂಟರ್‌ಗಳಲ್ಲಿ ಬಳಸಲಾಗುತ್ತಿತ್ತು."
+  },
+  {
+    "q": "Which of the following is an example of an impact printer?",
+    "o": [
+      "Thermal printer",
+      "Daisy wheel printer",
+      "Inkjet printer",
+      "Laser printer"
+    ],
+    "a": 1,
+    "e": "A daisy wheel printer is an impact printer that strikes an inked ribbon against paper using a rotating wheel of characters, whereas laser, inkjet, and thermal printers are non-impact printers."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಪ್ರಾಥಮಿಕವಾಗಿ ಇನ್‌ಪುಟ್ ಸಾಧನವಲ್ಲ?",
+    "o": [
+      "Light pen",
+      "Touchpad",
+      "Trackball",
+      "Plotter"
+    ],
+    "a": 3,
+    "e": "Plotter ಎಂಬುದು ವೆಕ್ಟರ್ ಗ್ರಾಫಿಕ್ಸ್ ಮತ್ತು ಎಂಜಿನಿಯರಿಂಗ್ ನಕ್ಷೆಗಳನ್ನು ಮುದ್ರಿಸಲು ಬಳಸುವ ಔಟ್‌ಪುಟ್ ಸಾಧನವಾಗಿದೆ. ಉಳಿದ ಮೂರು ಇನ್‌ಪುಟ್ ಸಾಧನಗಳಾಗಿವೆ."
+  },
+  {
+    "q": "Which of the following correctly matches John Backus, Niklaus Wirth, Dennis Ritchie, and Rasmus Lerdorf with the programming languages they created?",
+    "o": [
+      "John Backus - Pascal, Niklaus Wirth - FORTRAN, Dennis Ritchie - C, Rasmus Lerdorf - PHP",
+      "John Backus - PHP, Niklaus Wirth - C, Dennis Ritchie - Pascal, Rasmus Lerdorf - FORTRAN",
+      "John Backus - FORTRAN, Niklaus Wirth - Pascal, Dennis Ritchie - C, Rasmus Lerdorf - PHP",
+      "John Backus - FORTRAN, Niklaus Wirth - PHP, Dennis Ritchie - C, Rasmus Lerdorf - Pascal"
+    ],
+    "a": 2,
+    "e": "John Backus led the team that created FORTRAN, Niklaus Wirth designed Pascal, Dennis Ritchie developed C, and Rasmus Lerdorf created PHP."
+  },
+  {
+    "q": "ಕೆಳಗಿನ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳನ್ನು ಅವುಗಳ ಆರಂಭಿಕ ಅಭಿವೃದ್ಧಿ ಅಥವಾ ಪರಿಚಯದ ಕಾಲಾನುಕ್ರಮದಲ್ಲಿ (ಹಳೆಯದರಿಂದ ಹೊಸದಕ್ಕೆ) ಜೋಡಿಸಿ:\n1. Python\n2. FORTRAN\n3. C\n4. Java",
+    "o": [
+      "2 - 3 - 4 - 1",
+      "2 - 3 - 1 - 4",
+      "2 - 1 - 3 - 4",
+      "3 - 2 - 4 - 1"
+    ],
+    "a": 1,
+    "e": "ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳ ಪರಿಚಯದ ವರ್ಷಗಳು: FORTRAN (1957), C (1972), Python (1991), ಮತ್ತು Java (1995). ಆದ್ದರಿಂದ 2 - 3 - 1 - 4 ಸರಿಯಾದ ಕ್ರಮವಾಗಿದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುವು ಸರಿಯಾಗಿ ಹೊಂದಿಕೆಯಾಗಿವೆ?\n1. Edgar F. Codd - Relational database model\n2. Claude Shannon - Information theory\n3. Douglas Engelbart - Computer mouse\n4. Grace Hopper - Compiler development\n5. John McCarthy - COBOL language",
+    "o": [
+      "1, 3 ಮತ್ತು 5 ಮಾತ್ರ",
+      "2, 4 ಮತ್ತು 5 ಮಾತ್ರ",
+      "ಎಲ್ಲಾ ಐದು",
+      "1, 2, 3 ಮತ್ತು 4 ಮಾತ್ರ"
+    ],
+    "a": 3,
+    "e": "Edgar F. Codd ರಿಲೇಶನಲ್ ಡೇಟಾಬೇಸ್ ಮಾದರಿಯನ್ನು, Claude Shannon ಮಾಹಿತಿ ಸಿದ್ಧಾಂತವನ್ನು, Douglas Engelbart ಕಂಪ್ಯೂಟರ್ ಮೌಸ್ ಅನ್ನು ಹಾಗೂ Grace Hopper ಕಂಪೈಲರ್ ಅನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿದರು. John McCarthy ಅವರು LISP ಭಾಷೆಯನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿದರು (COBOL ಅಲ್ಲ)."
+  },
+  {
+    "q": "ಇಂಟಿಗ್ರೇಟೆಡ್-ಸರ್ಕ್ಯೂಟ್ (IC) ತಂತ್ರಜ್ಞಾನದ ಕೆಳಗಿನ ಹಂತಗಳನ್ನು ಏಕೀಕರಣದ ಏರಿಕೆಯ ಕ್ರಮದಲ್ಲಿ (ಕಡಿಮೆಯಿಂದ ಹೆಚ್ಚಿಗೆ) ಜೋಡಿಸಿ:\n1. VLSI\n2. SSI\n3. LSI\n4. MSI",
+    "o": [
+      "4 - 2 - 1 - 3",
+      "1 - 3 - 4 - 2",
+      "2 - 4 - 3 - 1",
+      "2 - 3 - 4 - 1"
+    ],
+    "a": 2,
+    "e": "ಚಿಪ್‌ನಲ್ಲಿರುವ ಟ್ರಾನ್ಸಿಸ್ಟರ್‌ಗಳ ಸಂಖ್ಯೆಯ ಏರಿಕೆಯ ಕ್ರಮ: SSI (Small Scale), MSI (Medium Scale), LSI (Large Scale), ಮತ್ತು VLSI (Very Large Scale)."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್ (System Software) ಅಲ್ಲ?",
+    "o": [
+      "Operating system",
+      "Adobe Photoshop",
+      "Device driver",
+      "Compiler"
+    ],
+    "a": 1,
+    "e": "Adobe Photoshop ಎಂಬುದು ಚಿತ್ರಗಳನ್ನು ಸಂಪಾದಿಸಲು ಬಳಸುವ ಅಪ್ಲಿಕೇಶನ್ ಸಾಫ್ಟ್‌ವೇರ್ (Application Software) ಆಗಿದೆ. ಉಳಿದ ಮೂರು ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್‌ಗಳಾಗಿವೆ."
+  },
+  {
+    "q": "ಯಾವ ಘಟಕವು ಸಾಮಾನ್ಯವಾಗಿ ಪ್ರತ್ಯೇಕವಾಗಿ ಸಂಕಲಿಸಿದ ಆಬ್ಜೆಕ್ಟ್ ಮಾಡ್ಯೂಲ್‌ಗಳ (Object Modules) ನಡುವಿನ ಉಲ್ಲೇಖಗಳನ್ನು ಪರಿಹರಿಸಿ ಒಂದೇ ಕಾರ್ಯಗತಗೊಳಿಸಬಹುದಾದ ಫೈಲ್ ರಚಿಸುತ್ತದೆ?",
+    "o": [
+      "Scanner",
+      "Linker",
+      "Interpreter",
+      "Assembler"
+    ],
+    "a": 1,
+    "e": "Linker ಎಂಬ ಸಿಸ್ಟಮ್ ಪ್ರೋಗ್ರಾಂ ಪ್ರತ್ಯೇಕವಾಗಿ ಕಂಪೈಲ್ ಮಾಡಲಾದ ಆಬ್ಜೆಕ್ಟ್ ಮಾಡ್ಯೂಲ್‌ಗಳು ಮತ್ತು ಲೈಬ್ರರಿಗಳನ್ನು ಒಟ್ಟುಗೂಡಿಸಿ ಒಂದೇ ಎಕ್ಸಿಕ್ಯೂಟಬಲ್ ಫೈಲ್ ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಕಂಪ್ಯೂಟರ್ ಪ್ರವರ್ತಕರನ್ನು ಅವರ ಜನ್ಮ ವರ್ಷಗಳ ಪ್ರಕಾರ (ಹಿಂದಿನಿಂದ ಇಂದಿಗೆ) ಜೋಡಿಸಿ:\n1. Alan Turing\n2. Charles Babbage\n3. Ada Lovelace\n4. John von Neumann",
+    "o": [
+      "3 - 2 - 1 - 4",
+      "2 - 3 - 4 - 1",
+      "4 - 1 - 2 - 3",
+      "2 - 4 - 3 - 1"
+    ],
+    "a": 1,
+    "e": "ಇವರ ಜನ್ಮ ವರ್ಷಗಳು: Charles Babbage (1791), Ada Lovelace (1815), John von Neumann (1903), ಮತ್ತು Alan Turing (1912). ಆದ್ದರಿಂದ 2 - 3 - 4 - 1 ಸರಿಯಾದ ಕ್ರಮವಾಗಿದೆ."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಸಂಯೋಜನೆಯು ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳನ್ನು ಮಾತ್ರ ಒಳಗೊಂಡಿದೆ?",
+    "o": [
+      "HTML, CSS, XML, JSON",
+      "GCC, Python, Java, Linker",
+      "Python, Java, C++, Pascal",
+      "Windows, Linux, Java, Python"
+    ],
+    "a": 2,
+    "e": "Python, Java, C++ ಮತ್ತು Pascal ಇವೆಲ್ಲವೂ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳಾಗಿವೆ. HTML/XML ಮಾರ್ಕಪ್ ಭಾಷೆಗಳಾದರೆ, Windows/Linux ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಂಗಳಾಗಿವೆ ಮತ್ತು GCC ಕಂಪೈಲರ್ ಆಗಿದೆ."
+  },
+  {
+    "q": "ಯಾವ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯು ಲಾಜಿಕ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್‌ನೊಂದಿಗೆ (Logic Programming) ಬಲವಾಗಿ ಸಂಬಂಧ ಹೊಂದಿದೆ?",
+    "o": [
+      "C",
+      "FORTRAN",
+      "BASIC",
+      "Prolog"
+    ],
+    "a": 3,
+    "e": "Prolog (Programming in Logic) ಎಂಬುದು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮತ್ತು ಕಂಪ್ಯೂಟೇಶನಲ್ ಲಿಂಗ್ವಿಸ್ಟಿಕ್ಸ್‌ನಲ್ಲಿ ಬಳಸಲಾಗುವ ಪ್ರಮುಖ ಲಾಜಿಕ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದೆ."
+  },
+  {
+    "q": "ಕಂಪ್ಯೂಟರ್ ಪ್ರೋಗ್ರಾಂಗಳಲ್ಲಿ ಬಳಸುವ ಫ್ಲೋಚಾರ್ಟ್ (Flowchart) ಚಿಹ್ನೆಗಳಾದ Oval, Rectangle, Diamond ಮತ್ತು Parallelogram ಗಳ ಸರಿಯಾದ ಕಾರ್ಯಗಳು ಯಾವುವು?",
+    "o": [
+      "Oval - Input/Output, Rectangle - Decision, Diamond - Processing, Parallelogram - Start/End",
+      "Oval - Start/End, Rectangle - Processing, Diamond - Decision, Parallelogram - Input/Output",
+      "Oval - Decision, Rectangle - Start/End, Diamond - Input/Output, Parallelogram - Processing",
+      "Oval - Processing, Rectangle - Input/Output, Diamond - Start/End, Parallelogram - Decision"
+    ],
+    "a": 1,
+    "e": "ಫ್ಲೋಚಾರ್ಟ್‌ನಲ್ಲಿ Oval (ಅಂಡಾಕಾರ) ಆರಂಭ/ಅಂತ್ಯವನ್ನು, Rectangle (ಆಯತ) ಪ್ರಕ್ರಿಯೆಯನ್ನು, Diamond (ವಜ್ರಾಕೃತಿ) ನಿರ್ಧಾರವನ್ನು ಮತ್ತು Parallelogram (ಸಮಾಂತರ ಚತುರ್ಭುಜ) ಇನ್‌ಪುಟ್/ಔಟ್‌ಪುಟ್ ಅನ್ನು ಸೂಚಿಸುತ್ತದೆ."
+  },
+  {
+    "q": "Which of the following memories is volatile?",
+    "o": [
+      "Flash memory",
+      "EEPROM",
+      "ROM",
+      "SRAM"
+    ],
+    "a": 3,
+    "e": "SRAM (Static Random Access Memory) is volatile memory, meaning it loses its stored data when power is turned off. ROM, EEPROM, and Flash memory are non-volatile."
+  },
+  {
+    "q": "ಆಧುನಿಕ ವೈಯಕ್ತಿಕ ಕಂಪ್ಯೂಟರ್‌ಗಳಲ್ಲಿ ಯಾವ ಮೆಮೊರಿಯನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ಮುಖ್ಯ ಕಾರ್ಯನಿರತ ಮೆಮೊರಿಯಾಗಿ (Main Working Memory) ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "EPROM",
+      "Magnetic tape",
+      "DRAM",
+      "PROM"
+    ],
+    "a": 2,
+    "e": "DRAM (Dynamic Random Access Memory) ಅನ್ನು ಹೆಚ್ಚಿನ ಶೇಖರಣಾ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಕಡಿಮೆ ವೆಚ್ಚದ ಕಾರಣದಿಂದ ಆಧುನಿಕ ಕಂಪ್ಯೂಟರ್‌ಗಳ ಮುಖ್ಯ ಮೆಮೊರಿಯಾಗಿ (RAM) ಬಳಸಲಾಗುತ್ತದೆ."
+  },
+  {
+    "q": "Which pair is incorrectly matched?",
+    "o": [
+      "L2 cache = Cache memory",
+      "L1 cache = Generally very fast",
+      "ROM = Always volatile",
+      "L3 cache = Often shared among CPU cores"
+    ],
+    "a": 2,
+    "e": "ROM (Read-Only Memory) is non-volatile memory that retains data even without power, so stating that it is 'Always volatile' is incorrect."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ತಪ್ಪಾದ ಜೋಡಿಯನ್ನು ಗುರುತಿಸಿ.",
+    "o": [
+      "DVD - Optical storage",
+      "SRAM - Magnetic tape storage",
+      "HDD - Magnetic storage",
+      "SSD - Flash storage"
+    ],
+    "a": 1,
+    "e": "SRAM ಎಂಬುದು ಸೆಮಿಕಂಡಕ್ಟರ್ ಆಧಾರಿತ ವೊಲಟೈಲ್ ಪ್ರಾಥಮಿಕ ಮೆಮೊರಿಯಾಗಿದೆಯೇ ಹೊರತು ಮ್ಯಾಗ್ನೆಟಿಕ್ ಟೇಪ್ ಸ್ಟೋರೇಜ್ ಅಲ್ಲ."
+  },
+  {
+    "q": "Which of the following correctly matches Supercomputer, Mainframe, Embedded computer, and Workstation with their primary applications?",
+    "o": [
+      "Supercomputer - Banking transaction processing, Mainframe - Climate modeling, Embedded computer - CAD design, Workstation - Appliance control",
+      "Supercomputer - Appliance control, Mainframe - CAD design, Embedded computer - Climate modeling, Workstation - Banking transactions",
+      "Supercomputer - Climate modeling, Mainframe - Banking transaction processing, Embedded computer - Appliance control, Workstation - CAD and engineering design",
+      "Supercomputer - CAD design, Mainframe - Appliance control, Embedded computer - Banking transactions, Workstation - Climate modeling"
+    ],
+    "a": 2,
+    "e": "Supercomputers handle complex scientific simulations like climate modeling, mainframes process high-volume banking transactions, embedded computers control appliances, and workstations are used for CAD and engineering."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುವು ಮದರ್‌ಬೋರ್ಡಿನ (Motherboard) ಘಟಕಗಳಾಗಿವೆ?\n1. CMOS\n2. I/O Ports\n3. Bus\n4. SMPS",
+    "o": [
+      "1, 2 ಮತ್ತು 3 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 4 ಮಾತ್ರ",
+      "2, 3 ಮತ್ತು 4 ಮಾತ್ರ",
+      "1 ಮತ್ತು 4 ಮಾತ್ರ"
+    ],
+    "a": 0,
+    "e": "CMOS ಬ್ಯಾಟರಿ/ಚಿಪ್, I/O ಪೋರ್ಟ್‌ಗಳು ಮತ್ತು ಡೇಟಾ ಬಸ್‌ಗಳು ಮದರ್‌ಬೋರ್ಡಿನ ಭಾಗಗಳಾಗಿವೆ. SMPS (Switched-Mode Power Supply) ಎಂಬುದು ಕಂಪ್ಯೂಟರ್ ಕ್ಯಾಬಿನೆಟ್‌ನಲ್ಲಿ ಪ್ರತ್ಯೇಕವಾಗಿರುವ ವಿದ್ಯುತ್ ಪೂರೈಕೆ ಘಟಕವಾಗಿದೆ."
+  },
+  {
+    "q": "What is Firmware?",
+    "o": [
+      "Application software",
+      "Software permanently programmed into hardware/ROM",
+      "Operating system",
+      "Software installed temporarily by the user"
+    ],
+    "a": 1,
+    "e": "Firmware is low-level control software permanently stored in non-volatile memory such as ROM, PROM, or Flash memory on a hardware device."
+  },
+  {
+    "q": "What does DDR RAM stand for?",
+    "o": [
+      "Double Data Read Access Memory",
+      "Dynamic Data Rate RAM",
+      "Dual Data Rate Random Access Memory",
+      "Direct Data Read Random Access Memory"
+    ],
+    "a": 2,
+    "e": "DDR RAM stands for Double Data Rate (or Dual Data Rate in standard test keys) Random Access Memory, which transfers data on both the rising and falling edges of the clock signal."
+  },
+  {
+    "q": "FORTRAN ಮತ್ತು COBOL ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳನ್ನು ಕಂಪ್ಯೂಟರ್‌ಗಳ ಯಾವ ಪೀಳಿಗೆಯಲ್ಲಿ ಅಭಿವೃದ್ಧಿಪಡಿಸಲಾಯಿತು?",
+    "o": [
+      "ಮೂರನೇ ಪೀಳಿಗೆ (Third generation)",
+      "ಎರಡನೇ ಪೀಳಿಗೆ (Second generation)",
+      "ಮೊದಲನೇ ಪೀಳಿಗೆ (First generation)",
+      "ನಾಲ್ಕನೇ ಪೀಳಿಗೆ (Fourth generation)"
+    ],
+    "a": 1,
+    "e": "FORTRAN ಮತ್ತು COBOL ನಂತಹ ಉನ್ನತ ಮಟ್ಟದ (High-level) ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳು ಎರಡನೇ ಪೀಳಿಗೆಯ (Second generation - ಟ್ರಾನ್ಸಿಸ್ಟರ್ ಆಧಾರಿತ) ಕಂಪ್ಯೂಟರ್‌ಗಳ ಕಾಲದಲ್ಲಿ ಅಭಿವೃದ್ಧಿಗೊಂಡವು."
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುವು Low-level ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳಿಗೆ ಉದಾಹರಣೆಯಲ್ಲ?\n1. Python\n2. C++\n3. Assembly language\n4. Java",
+    "o": [
+      "1 ಮತ್ತು 3 ಮಾತ್ರ",
+      "1 ಮತ್ತು 2 ಮಾತ್ರ",
+      "1, 2 ಮತ್ತು 4 ಮಾತ್ರ",
+      "1 ಮತ್ತು 4 ಮಾತ್ರ"
+    ],
+    "a": 2,
+    "e": "Assembly language ಒಂದು low-level ಭಾಷೆಯಾಗಿದೆ. ಆದರೆ Python, C++ ಮತ್ತು Java ಇವೆಲ್ಲವೂ high-level ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳಾಗಿರುವುದರಿಂದ low-level ಭಾಷೆಗಳಲ್ಲ."
+  }
+]
