@@ -2,89 +2,89 @@
   {
     "q": "ಇವುಗಳಲ್ಲಿ ಒಂದು ವೃದ್ಧಿ ಸಂಧಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ:",
     "o": [
+      "ವನೌಷಧಿ",
       "ಸುರೇಂದ್ರ",
       "ಅಸುರಾರಿ",
-      "ವನೌಷಧಿ",
       "ಅತ್ಯಾಸಕ್ತಿ"
     ],
-    "a": 2,
+    "a": 0,
     "e": "ಅ ಅಥವಾ ಆ ಸ್ವರಗಳ ಮುಂದೆ ಏ, ಐ, ಓ ಅಥವಾ ಔ ಸ್ವರಗಳು ಬಂದಾಗ ಕ್ರಮವಾಗಿ ಐ ಅಥವಾ ಔ ಆದೇಶವಾಗುವ ಸಂಧಿ ನಿಯಮಕ್ಕೆ ಇದು ಅನ್ವಯಿಸುತ್ತದೆ."
   },
   {
     "q": "ಹಳಗನ್ನಡದ 'ಇವರಂ' ಈ ಪದ ಯಾವ ವಿಭಕ್ತಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
     "o": [
       "ಸಪ್ತಮಿ",
-      "ದ್ವಿತೀಯಾ",
       "ಪ್ರಥಮಾ",
-      "ಪಂಚಮಿ"
+      "ಪಂಚಮಿ",
+      "ದ್ವಿತೀಯಾ"
     ],
-    "a": 1,
+    "a": 3,
     "e": "ಹಳಗನ್ನಡದಲ್ಲಿ ಕರ್ಮಪದದೊಂದಿಗೆ 'ಅಂ' ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ ಸೇರಿ ರೂಪುಗೊಳ್ಳುವ ನಾಮಪದ ಈ ವಿಭಕ್ತಿಯನ್ನು ಸೂಚಿಸುತ್ತದೆ."
   },
   {
     "q": "ಧಾತುಗಳ ಮುಂದೆ ಕೃತ್ ಪ್ರತ್ಯಯಗಳು ಸೇರಿದಾಗ ಉಂಟಾಗುವ ಭಾವನಾಮಗಳೇನು?",
     "o": [
       "ಕೃದಂತ ನಾಮ",
-      "ಕೃದಂತ ಭಾವನಾಮ",
       "ತದ್ದಿತಾಂತ ನಾಮ",
+      "ಕೃದಂತ ಭಾವನಾಮ",
       "ಕೃದಂತ ವಿಶೇಷಣ"
     ],
-    "a": 1,
+    "a": 2,
     "e": "ಕ್ರಿಯಾಧಾತುವಿನ ಮುಂದೆ ಕೃತ್ ಪ್ರತ್ಯಯ ಸೇರಿ ಕ್ರಿಯೆಯ ಭಾವವನ್ನು ವ್ಯಕ್ತಪಡಿಸುವ ನಾಮಪದವನ್ನು ಹೀಗೆ ಕರೆಯುತ್ತಾರೆ."
   },
   {
     "q": "ಇವುಗಳಲ್ಲಿ ಅರಿಸಮಾಸ ಪದ ಯಾವುದು?",
     "o": [
       "ರಣಶೂರ",
-      "ಮೂಲೋಕ",
+      "ಮಂಗಳಾರತಿ",
       "ಹೊಸಗನ್ನಡ",
-      "ಮಂಗಳಾರತಿ"
+      "ಮೂಲೋಕ"
     ],
-    "a": 3,
+    "a": 1,
     "e": "ಕನ್ನಡ ಪದ ಮತ್ತು ಸಂಸ್ಕೃತ ಪದಗಳು ಸೇರಿ ರೂಪುಗೊಳ್ಳುವ ಸಮಾಸವನ್ನು ಅರಿಸಮಾಸ ಎಂದು ಕನ್ನಡ ವ್ಯಾಕರಣದಲ್ಲಿ ಗುರುತಿಸಲಾಗುತ್ತದೆ."
   },
   {
     "q": "ಮುಂಜೆರಗು ಪದವನ್ನು ಬಿಡಿಸಿ ಬರೆಯಿರಿ.",
     "o": [
       "ಮುಂ + ಜೆರಗು",
-      "ಮುಂದೆ + ಸೆರಗು",
       "ಮುನ್ + ಸೆರಗು",
-      "ಮುಂದೆ + ಜೆರಗು"
+      "ಮುಂದೆ + ಜೆರಗು",
+      "ಮುಂದೆ + ಸೆರಗು"
     ],
-    "a": 1,
+    "a": 3,
     "e": "ಮೂಲಪದಗಳಾದ 'ಮುಂದೆ' ಮತ್ತು 'ಸೆರಗು' ಸೇರುವಾಗ ಪೂರ್ವಪದದ ಅಂತ್ಯದ ಸ್ವರ ಲೋಪವಾಗಿ ಆದೇಶ ಸಂಧಿಯಿಂದ ಈ ರೂಪ ಬರುತ್ತದೆ."
   },
   {
     "q": "ಕರಡಿಯ ಕುಣಿತ ನೋಡಿ ಮಕ್ಕಳೆಲ್ಲರೂ ನಕ್ಕರು. ಇಲ್ಲಿ 'ಕುಣಿತ' ಎನ್ನುವುದು ಯಾವ ಪದ?",
     "o": [
-      "ತದ್ಧಿತಾಂತ ನಾಮ",
       "ಕೃದಂತ ಭಾವನಾಮ",
+      "ತದ್ಧಿತಾಂತ ನಾಮ",
       "ತದ್ಧಿತಾಂತ ಭಾವನಾಮ",
       "ಕೃದಂತ ನಾಮ"
     ],
-    "a": 1,
+    "a": 0,
     "e": "'ಕುಣಿ' ಎಂಬ ಧಾತುವಿಗೆ 'ಅತ' ಕೃತ್ ಪ್ರತ್ಯಯ ಸೇರಿ ಕುಣಿಯುವ ಕ್ರಿಯೆಯ ಭಾವವನ್ನು ಸೂಚಿಸುವ ಪದವಿದು."
   },
   {
     "q": "ಮನೆಗಿನ್ನೆ, ಸದ್ದುಗಿದ್ದು, ಹೊಲಗಿಲ ಇವೆಲ್ಲವೂ ಯಾವುದಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿವೆ?",
     "o": [
       "ಪ್ರತಿಧ್ವನಿ ಶಬ್ದಗಳು",
-      "ಜೋಡಿನುಡಿಗಳು",
       "ದ್ವಿರುಕ್ತಿಗಳು",
+      "ಜೋಡಿನುಡಿಗಳು",
       "ನಾನರ್ಥಗಳು"
     ],
-    "a": 1,
+    "a": 2,
     "e": "ಸಮಾನಾರ್ಥಕ ಅಥವಾ ಸಂಬಂಧಿತ ಅರ್ಥವುಳ್ಳ ಎರಡು ಪದಗಳು ಜೊತೆಯಾಗಿ ಬಳಕೆಯಾಗುವ ಪದರಚನೆಯನ್ನು ಹೀಗೆ ಕರೆಯುತ್ತಾರೆ."
   },
   {
     "q": "ವ್ಯಾಪಾರಿ ಪದದ ತದ್ಭವ ರೂಪ ಯಾವುದು?",
     "o": [
-      "ಬೇಹಾರಿ",
       "ವರ್ತಕ",
+      "ಬೇಹಾರಿ",
       "ವ್ಯವಹಾರಿಕ",
       "ವ್ಯಾಪಾರ"
     ],
-    "a": 0,
+    "a": 1,
     "e": "ಸಂಸ್ಕೃತದ 'ವ್ಯಾಪಾರಿ' ತತ್ಸಮ ಪದವು ಕಾಲಕ್ರಮೇಣ ಕನ್ನಡದ ಧ್ವನಿ ಬದಲಾವಣೆಗೆ ಒಳಗಾಗಿ ತದ್ಭವ ರೂಪವನ್ನು ಪಡೆಯುತ್ತದೆ."
   },
   {
@@ -101,364 +101,364 @@
   {
     "q": "___ Ganga is considered sacred ___ river.",
     "o": [
-      "The, a",
       "A, the",
       "No article, a",
-      "The, the"
+      "The, the",
+      "The, a"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Names of rivers take the definite article 'the', while 'river' as a countable singular noun takes 'a'."
   },
   {
     "q": "The rich should help ___ poor.",
     "o": [
-      "a",
       "the",
+      "a",
       "no article",
       "an"
     ],
-    "a": 1,
+    "a": 0,
     "e": "'The' plus an adjective can refer to a class or group of people as a whole in English grammar."
   },
   {
     "q": "Choose the sentence with correct article usage.",
     "o": [
       "He became the president of India in 2017.",
-      "She was elected a president of the club.",
       "He is an honest politician.",
+      "She was elected a president of the club.",
       "She was appointed a secretary of the board."
     ],
-    "a": 2,
+    "a": 1,
     "e": "'Honest' starts with a silent 'h' and a vowel sound, requiring 'an', whereas unique posts in such contexts omit articles."
   },
   {
     "q": "I am supposed to attend the meeting, ___?",
     "o": [
       "amn't I",
-      "aren't I",
       "am I",
-      "don't I"
+      "don't I",
+      "aren't I"
     ],
-    "a": 1,
+    "a": 3,
     "e": "In standard English tag questions, a positive statement with 'I am' takes 'aren't I?' as its negative tag."
   },
   {
     "q": "Let's not waste any more time, ___?",
     "o": [
-      "shall we",
       "will you",
       "do we",
+      "shall we",
       "won't we"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Imperative sentences starting with 'Let's' or 'Let's not' take 'shall we?' as the standard question tag."
   },
   {
     "q": "Hardly anyone understood the instructions, ___?",
     "o": [
-      "didn't they",
       "did they",
+      "didn't they",
       "did he",
       "hadn't they"
     ],
-    "a": 1,
+    "a": 0,
     "e": "'Hardly' gives the clause a negative sense, so a positive tag with 'did' and plural 'they' for 'anyone' is used."
   },
   {
     "q": "You'd better consult a specialist, ___?",
     "o": [
       "wouldn't you",
-      "hadn't you",
       "didn't you",
+      "hadn't you",
       "shouldn't you"
     ],
-    "a": 1,
+    "a": 2,
     "e": "'You'd better' expands to 'you had better', so the tag question uses the auxiliary 'had' in negative form."
   },
   {
     "q": "She is senior ___ all the other officers in the department.",
     "o": [
       "than",
-      "to",
       "from",
-      "with"
+      "with",
+      "to"
     ],
-    "a": 1,
+    "a": 3,
     "e": "Latin comparatives ending in '-ior', such as senior, junior, superior, and inferior, take 'to' instead of 'than'."
   },
   {
     "q": "Neither the principal nor the teachers ___ willing to postpone the examination.",
     "o": [
-      "is",
       "are",
+      "is",
       "was",
       "has"
     ],
-    "a": 1,
+    "a": 0,
     "e": "With 'neither... nor', the verb agrees in number and person with the subject closer to the verb, which is plural here."
   },
   {
     "q": "The captain, along with his teammates, ___ selected for the tournament.",
     "o": [
       "have been",
-      "has been",
       "are",
+      "has been",
       "were"
     ],
-    "a": 1,
+    "a": 2,
     "e": "Phrases like 'along with' do not change the grammatical number of the singular main subject before them."
   },
   {
     "q": "Choose the correct synonym of the word: Hazardous.",
     "o": [
-      "Cheat",
       "Risky",
+      "Cheat",
       "Protect",
       "Satisfy"
     ],
-    "a": 1,
+    "a": 0,
     "e": "Something hazardous involves potential danger or harm, making a word meaning unsafe or perilous its synonym."
   },
   {
     "q": "Select the most appropriate meaning of the idiom: 'The alpha and the omega'.",
     "o": [
       "A nice act",
-      "The beginning and the end",
       "Assorted items",
-      "Very costly items"
+      "Very costly items",
+      "The beginning and the end"
     ],
-    "a": 1,
+    "a": 3,
     "e": "Alpha and omega are the first and last letters of the Greek alphabet, symbolizing completeness from start to finish."
   },
   {
     "q": "Select the most appropriate meaning of the idiom: 'Black sheep'.",
     "o": [
       "A funny man",
-      "An unworthy person",
       "A dark shiny object",
+      "An unworthy person",
       "A costly item"
     ],
-    "a": 1,
+    "a": 2,
     "e": "This idiom refers to a member of a family or group whose behavior brings disgrace or sets them apart negatively."
   },
   {
     "q": "Select the one-word substitute for: 'A hater of learning and knowledge'.",
     "o": [
-      "Bibliophile",
       "Misologist",
+      "Bibliophile",
       "Misanthropist",
       "Misogynist"
     ],
-    "a": 1,
+    "a": 0,
     "e": "Combining Greek roots for hatred ('miso-') and reason or knowledge ('logos') names someone who dislikes learning."
   },
   {
     "q": "Choose the misspelt word.",
     "o": [
       "Fortunate",
-      "Guarentee",
       "Declaration",
-      "Inconvenience"
+      "Inconvenience",
+      "Guarentee"
     ],
-    "a": 1,
+    "a": 3,
     "e": "Standard English spelling requires 'a' followed by 'r' and 'a' ('guarantee') rather than 'e' after 'r'."
   },
   {
     "q": "Choose the misspelt word.",
     "o": [
-      "Legitimate",
       "Legibel",
+      "Legitimate",
       "Legalize",
       "Legislature"
     ],
-    "a": 1,
+    "a": 0,
     "e": "The adjective meaning readable or clear is spelled with '-ible' at the end rather than '-ibel'."
   },
   {
     "q": "The company's profits were low and they were forced to ___ staff.",
     "o": [
       "lisp off",
-      "lay off",
       "lay on",
+      "lay off",
       "lie on"
     ],
-    "a": 1,
+    "a": 2,
     "e": "In employment contexts, the phrasal verb meaning to dismiss or furlough workers due to lack of work is 'lay off'."
   },
   {
     "q": "Which of the following antonym pairs is wrongly matched?",
     "o": [
       "Authentic - Fake",
-      "Rigid - Rude",
       "Hostile - Friendly",
-      "Concur - Disagree"
+      "Concur - Disagree",
+      "Rigid - Rude"
     ],
-    "a": 1,
+    "a": 3,
     "e": "True antonyms express opposite meanings; 'rigid' means stiff or inflexible, which does not oppose 'rude'."
   },
   {
     "q": "Select the most appropriate antonym of 'Rebellion'.",
     "o": [
-      "Uprising",
       "Loyalty",
+      "Uprising",
       "Sedition",
       "Mutiny"
     ],
-    "a": 1,
+    "a": 0,
     "e": "Rebellion denotes defiance or revolt against authority, whereas allegiance and faithfulness represent the opposite."
   },
   {
     "q": "My mother ___ up early in the morning.",
     "o": [
       "get",
-      "gets",
       "will be",
+      "gets",
       "shall be"
     ],
-    "a": 1,
+    "a": 2,
     "e": "Habitual or daily routines are expressed in the simple present tense, taking a singular verb with a third-person subject."
   },
   {
     "q": "I ___ a letter when he came to my house.",
     "o": [
       "am writing",
-      "was writing",
       "will write",
-      "wrote"
+      "wrote",
+      "was writing"
     ],
-    "a": 1,
+    "a": 3,
     "e": "An ongoing past action interrupted by another past event uses the past continuous tense ('was' + present participle)."
   },
   {
     "q": "Discretionary orders passed by statutory tribunals remain amenable ___ writ jurisdiction.",
     "o": [
-      "for",
       "to",
+      "for",
       "with",
       "of"
     ],
-    "a": 1,
+    "a": 0,
     "e": "In legal and formal English usage, the adjective 'amenable' (meaning open or subject to) pairs with the preposition 'to'."
   },
   {
     "q": "The committee comprises ___ ten senior members.",
     "o": [
       "of",
-      "to",
       "by",
-      "no preposition"
+      "no preposition",
+      "to"
     ],
-    "a": 3,
+    "a": 2,
     "e": "In standard active usage, 'comprise' means 'consist of' and does not take 'of' directly after it."
   },
   {
     "q": "The government imposed a ban ___ single-use plastic bags.",
     "o": [
       "against",
-      "for",
       "on",
+      "for",
       "to"
     ],
-    "a": 2,
+    "a": 1,
     "e": "When used as a noun indicating an official prohibition, 'ban' is standardly followed by the preposition 'on'."
   },
   {
     "q": "Which component of an operating system directly manages hardware resources?",
     "o": [
       "Shell",
-      "Kernel",
       "Compiler",
-      "Loader"
+      "Loader",
+      "Kernel"
     ],
-    "a": 1,
+    "a": 3,
     "e": "This core layer acts as a bridge between applications and hardware, handling CPU, memory, and device access."
   },
   {
     "q": "Match the operating systems: Windows (A), Android (B), iOS (C), Solaris (D) with Microsoft (1), Google (2), Apple (3), Sun Microsystems (4).",
     "o": [
-      "A-1, B-2, C-3, D-4",
       "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
       "A-1, B-3, C-2, D-4",
       "A-4, B-2, C-3, D-1"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Windows comes from Microsoft, Android from Google, iOS from Apple, and Solaris originated with Sun Microsystems."
   },
   {
     "q": "Match the file systems: NTFS (A), APFS (B), ext4 (C), ISO 9660 (D) with Linux (1), Windows (2), Apple (3), Optical discs (4).",
     "o": [
-      "A-3, B-2, C-4, D-1",
       "A-2, B-3, C-1, D-4",
+      "A-3, B-2, C-4, D-1",
       "A-1, B-4, C-3, D-2",
       "A-4, B-1, C-2, D-3"
     ],
-    "a": 1,
+    "a": 0,
     "e": "NTFS belongs to Windows, APFS to Apple, ext4 to Linux, and ISO 9660 is a standard format for optical discs."
   },
   {
     "q": "Which are operating systems: 1. Ubuntu, 2. Fedora, 3. Oracle Database, 4. FreeBSD, 5. MS-DOS?",
     "o": [
       "1, 2 and 3 only",
-      "1, 2, 4 and 5 only",
       "2, 3 and 5 only",
+      "1, 2, 4 and 5 only",
       "All five"
     ],
-    "a": 1,
+    "a": 2,
     "e": "Ubuntu, Fedora, FreeBSD, and MS-DOS manage system resources as operating systems, whereas Oracle Database is database software."
   },
   {
     "q": "Which pair is incorrectly matched?",
     "o": [
+      "iOS - Microsoft OS",
       "Android - Mobile OS",
       "Ubuntu - Linux distribution",
-      "iOS - Microsoft OS",
       "Fedora - Linux distribution"
     ],
-    "a": 2,
+    "a": 0,
     "e": "iOS is developed by Apple for iPhone devices rather than by Microsoft."
   },
   {
     "q": "Which technology made it possible to place the CPU on a single integrated circuit chip?",
     "o": [
       "Vacuum tube technology",
-      "Microprocessor technology",
       "Magnetic drum technology",
-      "Electromechanical relay technology"
+      "Electromechanical relay technology",
+      "Microprocessor technology"
     ],
-    "a": 1,
+    "a": 3,
     "e": "Integrating central processing unit logic onto a single silicon chip defines a microprocessor."
   },
   {
     "q": "Which of the following are characteristic developments of third-generation computers? 1. Integrated circuits, 2. More advanced OS, 3. Multiprogramming, 4. Time-sharing, 5. Vacuum tubes.",
     "o": [
       "1, 2 and 5 only",
-      "1, 2, 3 and 4 only",
       "2, 3 and 5 only",
+      "1, 2, 3 and 4 only",
       "All five"
     ],
-    "a": 1,
+    "a": 2,
     "e": "Third-generation systems used integrated circuits and enabled multiprogramming and time-sharing, while vacuum tubes were first-generation."
   },
   {
     "q": "Which of the following is an example of an impact printer?",
     "o": [
-      "Laser printer",
       "Daisy wheel printer",
+      "Laser printer",
       "Inkjet printer",
       "Thermal printer"
     ],
-    "a": 1,
+    "a": 0,
     "e": "Impact printers strike an inked ribbon against paper mechanically, unlike non-impact laser, inkjet, and thermal printers."
   },
   {
     "q": "Which of the following is NOT primarily an input device?",
     "o": [
       "Trackball",
-      "Plotter",
       "Light pen",
-      "Touchpad"
+      "Touchpad",
+      "Plotter"
     ],
-    "a": 1,
+    "a": 3,
     "e": "A plotter produces hard-copy vector graphics or drawings on paper, making it an output device rather than an input device."
   },
   {
@@ -475,89 +475,89 @@
   {
     "q": "Arrange by initial development (earliest first): 1. Python, 2. FORTRAN, 3. C, 4. Java.",
     "o": [
-      "2-3-1-4",
       "3-2-4-1",
       "2-1-3-4",
+      "2-3-1-4",
       "2-3-4-1"
     ],
-    "a": 0,
+    "a": 2,
     "e": "FORTRAN appeared in the 1950s, C in the early 1970s, Python around 1991, and Java in the mid-1990s."
   },
   {
     "q": "Which of the following is NOT system software?",
     "o": [
       "Device driver",
-      "Adobe Photoshop",
       "Operating system",
-      "Compiler"
+      "Compiler",
+      "Adobe Photoshop"
     ],
-    "a": 1,
+    "a": 3,
     "e": "System software manages hardware and language translation, whereas image-editing software serves end-user creative tasks."
   },
   {
     "q": "Which component resolves references between separately compiled object modules?",
     "o": [
-      "Linker",
       "Assembler",
+      "Linker",
       "Interpreter",
       "Scanner"
     ],
-    "a": 0,
+    "a": 1,
     "e": "This build-time tool combines object files and resolves symbolic addresses and external references into an executable."
   },
   {
     "q": "Which combination contains only programming languages?",
     "o": [
-      "Python, Java, C++, Pascal",
       "Windows, Linux, Java, Python",
       "HTML, CSS, XML, JSON",
+      "Python, Java, C++, Pascal",
       "GCC, Python, Java, Linker"
     ],
-    "a": 0,
+    "a": 2,
     "e": "All four items in this group are general-purpose programming languages rather than markup/data formats, operating systems, or tools."
   },
   {
     "q": "Which programming language is strongly associated with logic programming?",
     "o": [
-      "Prolog",
       "FORTRAN",
       "C",
-      "BASIC"
+      "BASIC",
+      "Prolog"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Programs in this declarative paradigm are expressed using facts and rules in formal logic and queried via logical inference."
   },
   {
     "q": "Match flowchart symbols: Oval (A), Rectangle (B), Diamond (C), Parallelogram (D) with Decision (1), Start/End (2), Input/Output (3), Processing (4).",
     "o": [
-      "A-1, B-2, C-3, D-4",
       "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-3, D-4",
       "A-3, B-1, C-4, D-2",
       "A-4, B-3, C-2, D-1"
     ],
-    "a": 1,
+    "a": 0,
     "e": "Terminals use an oval, operations use a rectangle, branching conditions use a diamond, and data flow uses a parallelogram."
   },
   {
     "q": "Which memory is typically used as the main working memory in modern personal computers?",
     "o": [
-      "DRAM",
       "EPROM",
       "PROM",
+      "DRAM",
       "Magnetic tape"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Dynamic random-access memory provides high-density, cost-effective main system memory that holds active code and data."
   },
   {
     "q": "Which pair is incorrectly matched?",
     "o": [
-      "L1 cache - Very fast",
       "ROM - Always volatile",
+      "L1 cache - Very fast",
       "L2 cache - Cache memory",
       "L3 cache - Often shared across cores"
     ],
-    "a": 1,
+    "a": 0,
     "e": "Read-only memory retains its stored contents when power is turned off, so it is non-volatile rather than volatile."
   },
   {
@@ -585,34 +585,34 @@
   {
     "q": "Which are components of the motherboard? 1. CMOS, 2. I/O Ports, 3. Bus, 4. SMPS.",
     "o": [
-      "Only 1, 2, and 3",
       "Only 1 and 4",
       "Only 2, 3, and 4",
+      "Only 1, 2, and 3",
       "Only 1, 2, and 4"
     ],
-    "a": 0,
+    "a": 2,
     "e": "CMOS settings, I/O ports, and system buses reside on the motherboard, whereas SMPS is a separate power supply unit."
   },
   {
     "q": "What is firmware?",
     "o": [
-      "Software stored in ROM",
       "Operating system",
       "Software installed by user",
-      "Application software"
+      "Application software",
+      "Software stored in ROM"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Firmware is low-level control software embedded in non-volatile memory such as ROM or flash to initialize and run hardware."
   },
   {
     "q": "DDR RAM stands for:",
     "o": [
-      "Dual Data Rate Random Access Memory",
       "Double Data Rate Random Access Memory",
+      "Dual Data Rate Random Access Memory",
       "Direct Data Read Random Access Memory",
       "Double Data Read Access Memory"
     ],
-    "a": 1,
+    "a": 0,
     "e": "DDR transfers data on both rising and falling clock edges, doubling data transfer rate over single-data-rate SDRAM."
   },
   {
@@ -629,12 +629,12 @@
   {
     "q": "Which are NOT low-level programming languages? 1. Python, 2. C++, 3. Assembly language, 4. Java.",
     "o": [
-      "1 and 2",
       "1 and 4",
+      "1 and 2",
       "1 and 3",
       "1, 2, and 4"
     ],
-    "a": 1,
+    "a": 0,
     "e": "Assembly is a low-level language tied closely to machine architecture, whereas high-level languages abstract hardware details."
   }
 ]
