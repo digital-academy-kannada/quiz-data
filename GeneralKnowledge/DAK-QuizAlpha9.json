@@ -1,1102 +1,904 @@
 [
   {
-    "q": "ಮೆನಿಂಜೈಟಿಸ್ ಎನ್ನುವುದು ಮೆದುಳಿನ ಹೊರೆಗಳ ಉರಿಯೂತದಿಂದ ನಿರೂಪಿಸಲ್ಪಟ್ಟ ಒಂದು ಕಾಯಿಲೆಯಾಗಿದ್ದು, ಮೆದುಳು ಮತ್ತು ಬೆನ್ನು ಹುರಿಯ ಮೇಲೆ ಇರುವ ಹೊದಿಕೆಯು ಯಾವುದರಿಂದ ಉಂಟಾಗುತ್ತದೆ?",
+    "q": "ಸಸ್ಯಗಳಿಗೆ ಅಗತ್ಯವಿರುವ ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶಗಳಲ್ಲಿ (Micronutrients) ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸೇರಿಲ್ಲ?",
     "o": [
-      "ವೈರಸ್",
-      "ಪ್ರೊಟೊಜೋವಾ",
-      "ಶಿಲೀಂಧ್ರಗಳು",
-      "ಬ್ಯಾಕ್ಟಿರಿಯಾ"
+      "Manganese",
+      "Molybdenum",
+      "Zinc",
+      "Magnesium"
     ],
     "a": 3,
-    "e": "Meningitis is an inflammation of the membranes surrounding the brain and spinal cord, often caused by bacterial or viral infections."
-  },
-  {
-    "q": "Which among the following is not among Micronutrients required for plants?",
-    "o": [
-      "Molybdenum",
-      "Magnesium",
-      "Manganese",
-      "Zinc"
-    ],
-    "a": 1,
-    "e": "Magnesium is a macronutrient required by plants in larger amounts, unlike micronutrients such as zinc, manganese, and molybdenum."
+    "e": "ಮೆಗ್ನೀಸಿಯಮ್ (Magnesium) ಸಸ್ಯಗಳಿಗೆ ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದಲ್ಲಿ ಬೇಕಾಗುವ ಸ್ಥೂಲ ಪೋಷಕಾಂಶವಾಗಿದೆ (Macronutrient), ಆದರೆ ಸತು, ಮ್ಯಾಂಗನೀಸ್ ಮತ್ತು ಮಾಲಿಬ್ಡಿನಮ್ ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶಗಳಾಗಿವೆ. https://ncert.nic.in/textbook.php"
   },
   {
     "q": "'Dendrochronology' is the study of the age of which of the following?",
     "o": [
-      "Shrubs",
       "Fungi",
+      "Woody Plants",
       "All of the above",
-      "Woody Plants"
+      "Shrubs"
     ],
-    "a": 3,
-    "e": "Dendrochronology is the scientific method of dating tree rings to analyze the age and climatic conditions of woody plants."
+    "a": 1,
+    "e": "Dendrochronology is the scientific method of dating tree rings to analyze the age and growth history of woody plants. https://www.britannica.com/science/dendrochronology"
   },
   {
     "q": "Which of these is/are examples of conservation of linear momentum?",
     "o": [
-      "Explosion of bomb",
-      "All of the above",
       "Recoiling of a gun",
-      "Fight of rockets and jet planes"
+      "Flight of rockets and jet planes",
+      "All of the above",
+      "Explosion of a bomb"
     ],
-    "a": 1,
-    "e": "The conservation of linear momentum applies to bomb explosions, gun recoil, and the propulsion of rockets and jet planes."
+    "a": 2,
+    "e": "Conservation of linear momentum applies to all isolated systems without external forces, including bomb explosions, gun recoil, and rocket propulsion. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "Which of the following laws state that the orbits of the planets are ellipses, with the Sun at one focus of the ellipse?",
+    "q": "Which of the following laws states that the orbits of the planets are ellipses, with the Sun at one focus?",
     "o": [
-      "Kepler's Second law",
-      "Kepler's Third law",
-      "None of the above",
-      "Kepler's First law"
+      "Kepler's Third Law",
+      "Kepler's First Law",
+      "Kepler's Second Law",
+      "None of the above"
     ],
-    "a": 3,
-    "e": "Kepler's first law states that all planets move in elliptical orbits with the Sun located at one focus."
+    "a": 1,
+    "e": "Kepler's First Law (Law of Orbits) states that every planet moves in an elliptical orbit with the Sun situated at one of the two foci. https://ncert.nic.in/textbook.php"
   },
   {
     "q": "Which of the following is the name given to electrons moving at high speed?",
     "o": [
-      "Alpha particles",
       "Beta particles",
-      "Gamma particles",
+      "Alpha particles",
+      "Gamma rays",
       "None of the above"
     ],
-    "a": 1,
-    "e": "Beta particles are high-speed, high-energy electrons or positrons emitted by radioactive nuclei."
+    "a": 0,
+    "e": "Beta particles are high-energy, high-speed electrons or positrons emitted during radioactive beta decay of an atomic nucleus. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "In which of the following colour, rate of photosynthesis is minimum?",
+    "q": "In which of the following colours of light is the rate of photosynthesis minimum?",
     "o": [
       "Red",
-      "Green",
+      "Yellow",
       "Blue",
-      "Yellow"
+      "Green"
     ],
-    "a": 1,
-    "e": "Green light is reflected rather than absorbed by plant pigments, resulting in the minimum rate of photosynthesis."
+    "a": 3,
+    "e": "Chlorophyll reflects green light rather than absorbing it efficiently, causing the rate of photosynthesis to be lowest in green light. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "Which of the following cells are responsible for our skin color?",
+    "q": "Which of the following cells are responsible for human skin colour?",
     "o": [
-      "keratinocytes",
-      "Markel cells",
-      "melanocytes",
-      "Langerhans cells"
+      "Merkel cells",
+      "Langerhans cells",
+      "Keratinocytes",
+      "Melanocytes"
     ],
-    "a": 2,
-    "e": "Melanocytes are specialized cells located in the epidermis that produce melanin, which determines skin and hair color."
+    "a": 3,
+    "e": "Melanocytes located in the epidermis synthesize the pigment melanin, which determines human skin, hair, and eye colour. https://ncert.nic.in/textbook.php"
   },
   {
     "q": "Which of these are the primary sex organs of the female reproductive system?",
     "o": [
-      "fallopian tubes",
-      "ovaries",
-      "uterus",
-      "cervix"
+      "Cervix",
+      "Fallopian tubes",
+      "Ovaries",
+      "Uterus"
     ],
-    "a": 1,
-    "e": "Ovaries are the primary female reproductive organs responsible for producing eggs and female sex hormones."
+    "a": 2,
+    "e": "Ovaries are the primary female sex organs that produce female gametes (ova) and steroid hormones like estrogen and progesterone. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "Rock Salt contains which mineral?",
+    "q": "Rock Salt primarily contains which mineral element?",
     "o": [
-      "Gypsum",
       "Potassium",
       "Sodium",
-      "Magnesium"
+      "Magnesium",
+      "Gypsum"
     ],
-    "a": 2,
-    "e": "Rock salt, or halite, is a mineral form of sodium chloride containing sodium."
+    "a": 1,
+    "e": "Rock salt (halite) is the natural mineral form of sodium chloride (NaCl), which contains sodium as its primary metallic element. https://www.britannica.com/science/halite"
   },
   {
-    "q": "Which among the following diseases is characterized by \"complete loss of memory\"?",
+    "q": "Which among the following conditions is characterized by partial or complete loss of memory?",
     "o": [
+      "Parkinson's disease",
       "Schizophrenia",
       "Amnesia",
-      "Alzheimer's disease",
-      "Parkinson's disease"
+      "Alzheimer's disease"
     ],
-    "a": 1,
-    "e": "Amnesia is a medical condition defined by a significant or complete loss of memory."
+    "a": 2,
+    "e": "Amnesia is a medical condition characterized by significant or total memory loss caused by brain injury, disease, or trauma. https://www.mayoclinic.org/diseases-conditions/amnesia/symptoms-causes/syc-20353360"
   },
   {
-    "q": "Vitamin A, D & C are respectively called as?",
+    "q": "Vitamins A, D, and C are respectively known as:",
     "o": [
-      "Retinol, Calciferol, Ascorbic Acid",
       "Retinol, Ascorbic Acid, Calciferol",
+      "Pyridoxal, Calciferol, Ascorbic Acid",
       "Ascorbic Acid, Pyridoxal, Calciferol",
-      "Pyridoxal, Calciferol, Ascorbic Acid"
+      "Retinol, Calciferol, Ascorbic Acid"
     ],
-    "a": 0,
-    "e": "Vitamin A is Retinol, Vitamin D is Calciferol, and Vitamin C is Ascorbic Acid."
+    "a": 3,
+    "e": "Chemically, Vitamin A is Retinol, Vitamin D is Calciferol, and Vitamin C is Ascorbic Acid. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "Which of the following organelle carries on the process of cell respiration?",
+    "q": "Which of the following cell organelles carries out cellular respiration?",
     "o": [
-      "Endoplasmic reticulum",
       "Golgi body",
+      "Lysosomes",
       "Mitochondria",
-      "Lysosomes"
+      "Endoplasmic reticulum"
     ],
     "a": 2,
-    "e": "Mitochondria are known as the powerhouse of the cell because they generate most of the chemical energy needed for cellular respiration."
+    "e": "Mitochondria are the sites of aerobic cellular respiration, generating cellular energy in the form of ATP. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಬಂಗಾಳದ ಅತ್ಯಂತ ಕ್ರಾಂತಿಕಾರಿ ರಹಸ್ಯ ಸಂಸ್ಥೆ ಯಾವುದು?",
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಬಂಗಾಳದ ಅತ್ಯಂತ ಪ್ರಮುಖ ಕ್ರಾಂತಿಕಾರಿ ರಹಸ್ಯ ಸಂಸ್ಥೆ ಯಾವುದು?",
     "o": [
-      "ಅಭಿನವ ಭಾರತ",
       "ಮಿತ್ರ ಮೇಳ",
-      "ಅನುಶೀಲನ್ ಸಮಿತಿ",
-      "ಗದರ್ ಪಾರ್ಟಿ"
+      "ಗದರ್ ಪಾರ್ಟಿ",
+      "ಅಭಿನವ ಭಾರತ",
+      "ಅನುಶೀಲನ್ ಸಮಿತಿ"
     ],
-    "a": 2,
-    "e": "Anushilan Samiti was one of the prominent secret revolutionary organizations active in Bengal during the freedom struggle."
+    "a": 3,
+    "e": "ಅನುಶೀಲನ್ ಸಮಿತಿಯು ಬಂಗಾಳದಲ್ಲಿ ಸಕ್ರಿಯವಾಗಿದ್ದ ಪ್ರಮುಖ ಕ್ರಾಂತಿಕಾರಿ ರಹಸ್ಯ ಸಂಸ್ಥೆಯಾಗಿದ್ದು, ಬ್ರಿಟಿಷ್ ಆಳ್ವಿಕೆಯನ್ನು ಕೊನೆಗೊಳಿಸಲು ಶ್ರಮಿಸಿತು. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "1886 ರಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವ ಸಂಸ್ಥೆ ಕಾಂಗ್ರೆಸ್‌ನೊಂದಿಗೆ ವಿಲೀನಗೊಂಡಿತು?",
+    "q": "1886 ರಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವ ಸಂಸ್ಥೆ ಭಾರತೀಯ ರಾಷ್ಟ್ರೀಯ ಕಾಂಗ್ರೆಸ್‌ನೊಂದಿಗೆ ವಿಲೀನಗೊಂಡಿತು?",
     "o": [
-      "Indian National Association",
-      "East Indian Association",
+      "Indian League",
       "British Indian Association",
-      "Indian League"
+      "East Indian Association",
+      "Indian National Association"
     ],
-    "a": 0,
-    "e": "The Indian National Association, founded by Surendranath Banerjee, merged with the Indian National Congress in 1886."
+    "a": 3,
+    "e": "ಸುರೇಂದ್ರನಾಥ ಬ್ಯಾನರ್ಜಿ ಸ್ಥಾಪಿಸಿದ ಇಂಡಿಯನ್ ನ್ಯಾಷನಲ್ ಅಸೋಸಿಯೇಷನ್ 1886 ರಲ್ಲಿ ಭಾರತೀಯ ರಾಷ್ಟ್ರೀಯ ಕಾಂಗ್ರೆಸ್‌ನೊಂದಿಗೆ ವಿಲೀನಗೊಂಡಿತು. https://en.wikipedia.org/wiki/Indian_National_Association"
   },
   {
-    "q": "1905 ರಲ್ಲಿ ಬಂಗಾಳದ ವಿಭಜನೆಯ ನಂತರ, ಬಂಗಾಳವು ಬಹಿಷ್ಕಾರ, ಸ್ವದೇಶಿ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಶಿಕ್ಷಣ ಚಳುವಳಿಗಳನ್ನು ಕಂಡಿತು. ಅವುಗಳಲ್ಲಿ ಬಹಿಷ್ಕಾರವು ಯಾವುದರಿಂದ ಪ್ರೇರಿತವಾಗಿದೆ?",
+    "q": "1905 ರ ಬಂಗಾಳ ವಿಭಜನೆಯ ನಂತರ ನಡೆದ ಬಹಿಷ್ಕಾರ ಚಳುವಳಿಯು ಯಾವುದರಿಂದ ಪ್ರೇರಿತವಾಗಿತ್ತು?",
     "o": [
       "ಚೀನಿಯರಿಂದ ಅಮೇರಿಕನ್ ಸರಕುಗಳ ಬಹಿಷ್ಕಾರ",
-      "ಐರಿಶ್ ಜನರಿಂದ ಕೆಲವು ಇಂಗ್ಲಿಷ್ ಲ್ಯಾಂಡ್ ಏಜೆಂಟ್ ಗಳ ಬಹಿಷ್ಕಾರ",
-      "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾದಲ್ಲಿ ಮಹಾತ್ಮ ಗಾಂಧಿಯವರ ಎಲ್ಲಾ ವಿದೇಶಿ ಸರಕುಗಳ ಬಹಿಷ್ಕಾರ",
-      "ಚೀನಾದಲ್ಲಿ ಜಪಾನೀಸ್ ಉತ್ಪನ್ನಗಳ ಬಹಿಷ್ಕಾರ"
+      "ಚೀನಾದಲ್ಲಿ ಜಪಾನೀಸ್ ಉತ್ಪನ್ನಗಳ ಬಹಿಷ್ಕಾರ",
+      "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾದಲ್ಲಿ ಗಾಂಧೀಜಿಯವರ ವಿದೇಶಿ ಸರಕುಗಳ ಬಹಿಷ್ಕಾರ",
+      "ಐರಿಶ್ ಜನರಿಂದ ಇಂಗ್ಲಿಷ್ ಲ್ಯಾಂಡ್ ಏಜೆಂಟ್‌ಗಳ ಬಹಿಷ್ಕಾರ"
     ],
-    "a": 1,
-    "e": "The boycott movement in Bengal drew inspiration from the Irish tactic of boycotting English land agents."
+    "a": 3,
+    "e": "1905 ರ ಸ್ವದೇಶಿ ಮತ್ತು ಬಹಿಷ್ಕಾರ ಚಳುವಳಿಯು ಐರಿಶ್ ಜನರು ಇಂಗ್ಲಿಷ್ ಭೂಮಾಲೀಕರು ಮತ್ತು ಏಜೆಂಟರ ವಿರುದ್ಧ ಬಳಸಿದ ಬಹಿಷ್ಕಾರ ತಂತ್ರದಿಂದ ಪ್ರೇರಿತವಾಗಿತ್ತು. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಎಂಎನ್ ರಾಯ್ ಅವರು ಕಮ್ಯುನಿಸ್ಟ್ ಪಾರ್ಟಿ ಆಫ್ ಇಂಡಿಯಾ (1920) ಅನ್ನು ಎಲ್ಲಿ ಸ್ಥಾಪಿಸಿದರು?",
+    "q": "ಎಂ.ಎನ್. ರಾಯ್ ಅವರು 1920 ರಲ್ಲಿ ಕಮ್ಯುನಿಸ್ಟ್ ಪಾರ್ಟಿ ಆಫ್ ಇಂಡಿಯಾವನ್ನು ಎಲ್ಲಿ ಸ್ಥಾಪಿಸಿದರು?",
     "o": [
       "ಕಲ್ಕತ್ತಾ",
-      "ತಾಸ್ಕೆಂಟ್",
+      "ಲಂಡನ್",
       "ಪೇಶಾವರ್",
-      "ಲಂಡನ್"
+      "ತಾಷ್ಕೆಂಟ್"
     ],
-    "a": 1,
-    "e": "M.N. Roy founded the Communist Party of India in Tashkent in October 1920."
+    "a": 3,
+    "e": "ಎಂ.ಎನ್. ರಾಯ್ ಮತ್ತು ಇತರರು ಅಕ್ಟೋಬರ್ 1920 ರಲ್ಲಿ ಉಜ್ಬೇಕಿಸ್ತಾನದ ತಾಷ್ಕೆಂಟ್‌ನಲ್ಲಿ ಕಮ್ಯುನಿಸ್ಟ್ ಪಾರ್ಟಿ ಆಫ್ ಇಂಡಿಯಾವನ್ನು ಸ್ಥಾಪಿಸಿದರು. https://ncert.nic.in/textbook.php"
   },
   {
     "q": "ಮಹಾತ್ಮ ಗಾಂಧಿಯವರು ಯಾವ ನಾಯಕನನ್ನು 'ದೇಶಭಕ್ತರಲ್ಲಿ ರಾಜಕುಮಾರ' ಎಂದು ಕರೆದರು?",
     "o": [
-      "ನೇತಾಜಿ ಸುಭಾಸ್ ಚಂದ್ರ ಬೋಸ್",
-      "ವಲ್ಲಭಭಾಯಿ ಪಟೇಲ್",
+      "ಭಗತ್ ಸಿಂಗ್",
       "ಜವಾಹರಲಾಲ್ ನೆಹರು",
-      "ಭಗತ್ ಸಿಂಗ್"
-    ],
-    "a": 0,
-    "e": "Mahatma Gandhi affectionately referred Subhas Chandra Bose as the Prince among Patriots."
-  },
-  {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾರು ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ಇಂಡಿಯಾ ಸೊಸೈಟಿಯ ಸ್ಥಾಪಕರು?",
-    "o": [
-      "KM ರಾಯ್",
-      "GK ಗೋಖಲೆ",
-      "MK ಗಾಂಧಿ",
-      "BG ತಿಲಕ್"
-    ],
-    "a": 1,
-    "e": "Gopal Krishna Gokhale founded the Servants of India Society in 1905 to unite and train Indians for service to the country."
-  },
-  {
-    "q": "ಗಾಂಧೀಜಿಯವರ ರಾಜಕೀಯ ಗುರು ಯಾರು?",
-    "o": [
-      "ಎಂ ಜಿ ರಾನಾಡೆ",
-      "ವಿನೋಬಾ ಭಾವೆ",
-      "ದಾದಾಭಾಯಿ ನೌರೋಜಿ",
-      "ಗೋಪಾಲ ಕೃಷ್ಣ ಗೋಖಲೆ"
-    ],
-    "a": 3,
-    "e": "Gopal Krishna Gokhale served as the political mentor and guide to Mahatma Gandhi."
-  },
-  {
-    "q": "ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯನ್ನು ವ್ಯಾಪಾರ ಕಂಪನಿಯಿಂದ ಪ್ರಾದೇಶಿಕ ಶಕ್ತಿಯಾಗಿ ಪರಿವರ್ತಿಸಿದ ವ್ಯಕ್ತಿ ಯಾರು?",
-    "o": [
-      "ಲಾರ್ಡ್ ವಾರನ್ ಹೇಸ್ಟಿಂಗ್ಸ್",
-      "ಲಾರ್ಡ್ ವೆಲ್ಲೆಸ್ಲಿ",
-      "ಲಾರ್ಡ್ ಡಾಲೌಸಿ",
-      "ಲಾರ್ಡ್ ಡ್ರೈವ್"
-    ],
-    "a": 1,
-    "e": "Lord Wellesley expanded the British territorial power in India significantly through the Subsidiary Alliance system."
-  },
-  {
-    "q": "ಯಾವ ಕಾಯಿದೆಯು ಪ್ರಾಂತಗಳಲ್ಲಿ ರಾಜಪ್ರಭುತ್ವವನ್ನು ರದ್ದುಪಡಿಸಿತು ಮತ್ತು ಅದರ ಸ್ಥಾನದಲ್ಲಿ ಪ್ರಾಂತೀಯ ಸ್ವಾಯತ್ತತೆಯನ್ನು ಪರಿಚಯಿಸಿತು?",
-    "o": [
-      "ಭಾರತ ಸರ್ಕಾರದ ಕಾಯಿದೆ, 1935",
-      "ಭಾರತ ಸರ್ಕಾರದ ಕಾಯಿದೆ, 1919",
-      "ಭಾರತೀಯ ಮಂಡಳಿಗಳ ಕಾಯಿದೆ, 1909",
-      "ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ"
-    ],
-    "a": 0,
-    "e": "The Government of India Act of 1935 abolished dyarchy in the provinces and introduced provincial autonomy."
-  },
-  {
-    "q": "ಮೂರನೇ ಆಂಗ್ಲೋ ಮೈಸೂರು ಯುದ್ಧದ ಸಮಯದಲ್ಲಿ, ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಈ ಕೆಳಗಿನ ಯಾವ ಶಕ್ತಿಗಳಿಗೆ ಸಹಾಯವನ್ನು ಕೇಳಿದನು?",
-    "o": [
-      "ಫ್ರೆಂಚ್",
-      "ಡಚ್",
-      "ಪೋರ್ಚುಗೀಸ್",
-      "ಡೇನಿಯರು"
-    ],
-    "a": 0,
-    "e": "Tipu Sultan sought alliances and military assistance from the French to counter the British forces."
-  },
-  {
-    "q": "ಲಾರ್ಡ್ ಡಾಲೌಸಿಯನ್ನು ಯಾವ ವರ್ಷದಲ್ಲಿ ಭಾರತದ ಗವರ್ನರ್ ಜನರಲ್ ಆಗಿ ನೇಮಿಸಲಾಯಿತು?",
-    "o": [
-      "1842",
-      "1850",
-      "1848",
-      "1853"
+      "ನೇತಾಜಿ ಸುಭಾಸ್ ಚಂದ್ರ ಬೋಸ್",
+      "ವಲ್ಲಭಭಾಯಿ ಪಟೇಲ್"
     ],
     "a": 2,
-    "e": "Lord Dalhousie assumed office as the Governor-General of India in the year 1848."
+    "e": "ಮಹಾತ್ಮ ಗಾಂಧಿಯವರು ನೇತಾಜಿ ಸುಭಾಸ್ ಚಂದ್ರ ಬೋಸ್ ಅವರ ದೇಶಪ್ರೇಮವನ್ನು ಶ್ಲಾಘಿಸಿ 'ದೇಶಭಕ್ತರಲ್ಲಿ ರಾಜಕುಮಾರ' ಎಂದು ಕರೆದಿದ್ದರು. https://pib.gov.in/"
   },
   {
-    "q": "ಕೆಳಗಿನ ಯಾವ ಪಕ್ಷವು ಭಾರತದ ವಿಭಜನೆಯ ವಿರುದ್ಧ ಜುಲೈ 1947 ರಂದು 'ಕಪ್ಪು ದಿನ' ಆಚರಿಸಿತು?",
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾರು 'ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ಇಂಡಿಯಾ ಸೊಸೈಟಿ'ಯ ಸ್ಥಾಪಕರು?",
     "o": [
-      "ಭಾರತೀಯ ರಾಷ್ಟ್ರೀಯ ಕಾಂಗ್ರೆಸ್",
-      "ಹಿಂದೂ ಮಹಾಸಭಾ",
-      "ಫಾರ್ವಡ್್ರ ಬ್ಲಾಕ್",
-      "ಕಮ್ಯುನಿಸ್ಟ್ ಪಾರ್ಟಿ ಆಫ್ ಇಂಡಿಯಾ"
-    ],
-    "a": 1,
-    "e": "The Hindu Mahasabha observed a black day against the partition of India in July 1947."
-  },
-  {
-    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಅವಧಿಯಲ್ಲಿ ಬ್ರಿಟಿಷರ ಆಳ್ವಿಕೆಯಲ್ಲಿ ಭಾರತದಲ್ಲಿ ಅತ್ಯಂತ ಭೀಕರ ಕ್ಷಾಮ ಸಂಭವಿಸಿತು?",
-    "o": [
-      "1876-1878",
-      "1860-1861",
-      "1896-1897",
-      "1899-1900"
-    ],
-    "a": 0,
-    "e": "The Great Famine of 1876-1878 affected large parts of India and was one of the most severe famines under British rule."
-  },
-  {
-    "q": "ಜಲಿಯನ್ ವಾಲಾಬಾಗ್ ಹತ್ಯಾಕಾಂಡದ ಕುರಿತು ಕಾಂಗ್ರೆಸ್ ವಿಚಾರಣಾ ಸಮಿತಿಯ ವರದಿಯನ್ನು ರಚಿಸುವ ಕಾರ್ಯವನ್ನು ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾರಿಗೆ ವಹಿಸಲಾಯಿತು?",
-    "o": [
-      "ಮಹಾತ್ಮ ಗಾಂಧಿ",
-      "ಜವಾಹರಲಾಲ್ ನೆಹರು",
-      "ಸಿಆರ್ ದಾಸ್",
-      "ಅಬ್ದುಲ್ ಹಕ್"
-    ],
-    "a": 0,
-    "e": "Mahatma Gandhi was tasked with preparing the Congress inquiry committee report on the Jallianwala Bagh massacre."
-  },
-  {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು \"ದಕ್ಷಿಣದಿಂದ ಉತ್ತರಕ್ಕೆ\" ಭಾರತದ ಸಮುದ್ರ ಬಂದರುಗಳ ಸರಿಯಾದ ಅನುಕ್ರಮವಾಗಿದೆ?",
-    "o": [
-      "ಕೊಚ್ಚಿನ್ - ತಿರುವನಂತಪುರಂ – ಕ್ಯಾಲಿಕಟ್ – ಮಂಗಳೂರು",
-      "ತಿರುವನಂತಪುರಂ – ಕೊಚ್ಚಿನ್ - ಮಂಗಳೂರು – ಕ್ಯಾಲಿಕಟ್",
-      "ತಿರುವನಂತಪುರಂ – ಕ್ಯಾಲಿಕಟ್ - ಮಂಗಳೂರು - ಕೊಚ್ಚಿನ್",
-      "ತಿರುವನಂತಪುರಂ - ಕ್ಯಾಲಿಕಟ್ - ಕೊಚ್ಚಿನ್ - ಮಂಗಳೂರು"
-    ],
-    "a": 1,
-    "e": "Geographically, moving from south to north along the western coast follows Thiruvananthapuram, Kochi, Mangaluru, and Kozhikode (Calicut)."
-  },
-  {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಪಶ್ಚಿಮ ಘಟ್ಟ ನದಿ ಅಲ್ಲ?",
-    "o": [
-      "ಗೋದಾವರಿ ನದಿ",
-      "ಪಾಲಾರ್ ನದಿ",
-      "ಕೃಷ್ಣಾ ನದಿ",
-      "ಕಾವೇರಿ ನದಿ"
-    ],
-    "a": 1,
-    "e": "Palar river originates from the Eastern Ghats, whereas Godavari, Krishna, and Kaveri originate from the Western Ghats."
-  },
-  {
-    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ನದಿ ಅತಿರೇಕದ ಒಳಚರಂಡಿ ವ್ಯವಸ್ಥೆಯ ಉದಾಹರಣೆಯಾಗಿದೆ?",
-    "o": [
-      "ಚಂಬಲ್",
-      "ಸರಸ್ವತಿ",
-      "ಗೋಮತಿ",
-      "ಗೋದಾವರಿ"
-    ],
-    "a": 0,
-    "e": "The Chambal river is well known for its extensive badland topography caused by severe soil erosion and ravines."
-  },
-  {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಭಾರತದ ಅತಿ ದೊಡ್ಡ ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತದೆ?",
-    "o": [
-      "Tropical Moist Deciduous",
-      "Tropical Dry Deciduous",
-      "Tropical Evergreen",
-      "Sub tropical Forest"
-    ],
-    "a": 1,
-    "e": "Tropical dry deciduous forests cover the largest area among forest types across India."
-  },
-  {
-    "q": "ಭಾರತದ ಯಾವ ವಲಯ ಕೌನ್ಸಿಲ್ ಗರಿಷ್ಠ ಸಂಖ್ಯೆಯ ರಾಜ್ಯಗಳನ್ನು ಒಳಗೊಂಡಿದೆ?",
-    "o": [
-      "ದಕ್ಷಿಣ ವಲಯ ಕೌನ್ಸಿಲ್",
-      "ಈಶಾನ್ಯ ವಲಯ ಕೌನ್ಸಿಲ್",
-      "ಪಶ್ಚಿಮ ವಲಯ ಕೌನ್ಸಿಲ್",
-      "ಕೇಂದ್ರ ವಲಯ ಕೌನ್ಸಿಲ್"
+      "KM ರಾಯ್",
+      "BG ತಿಲಕ್",
+      "MK ಗಾಂಧಿ",
+      "GK ಗೋಖಲೆ"
     ],
     "a": 3,
-    "e": "The Central Zonal Council includes multiple large states like Uttar Pradesh, Uttarakhand, Madhya Pradesh, and Chhattisgarh."
+    "e": "ಗೋಪಾಲ ಕೃಷ್ಣ ಗೋಖಲೆ ಅವರು 1905 ರಲ್ಲಿ ಪುಣೆಯಲ್ಲಿ ಭಾರತೀಯರನ್ನು ರಾಷ್ಟ್ರ ಸೇವೆಗೆ ತರಬೇತುಗೊಳಿಸಲು ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ಇಂಡಿಯಾ ಸೊಸೈಟಿಯನ್ನು ಸ್ಥಾಪಿಸಿದರು. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಹಿಲರಿ ಮೆಟ್ಟಿಲು ಎಂದು ಕರೆಯಲ್ಪಡುವ ಲಂಬವಾದ ಬಂಡೆಯ ಮುಖವು ಈ ಕೆಳಗಿನ ಯಾವ ಪರ್ವತ ಶಿಖರದಲ್ಲಿದೆ?",
+    "q": "ಮಹಾತ್ಮ ಗಾಂಧೀಜಿಯವರ ರಾಜಕೀಯ ಗುರು ಯಾರು?",
     "o": [
+      "ವಿನೋಬಾ ಭಾವೆ",
+      "ಗೋಪಾಲ ಕೃಷ್ಣ ಗೋಖಲೆ",
+      "ದಾದಾಭಾಯಿ ನೌರೋಜಿ",
+      "ಎಂ.ಜಿ. ರಾನಾಡೆ"
+    ],
+    "a": 1,
+    "e": "ಗೋಪಾಲ ಕೃಷ್ಣ ಗೋಖಲೆ ಅವರು ಮಹಾತ್ಮ ಗಾಂಧೀಜಿಯವರ ರಾಜಕೀಯ ಗುರು ಮತ್ತು ಮಾರ್ಗದರ್ಶಕರಾಗಿದ್ದರು. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯನ್ನು ವ್ಯಾಪಾರ ಸಂಸ್ಥೆಯಿಂದ ಪ್ರಾದೇಶಿಕ ಸಾಮ್ರಾಜ್ಯಶಾಹಿ ಶಕ್ತಿಯಾಗಿ ಪರಿವರ್ತಿಸಿದವರು ಯಾರು?",
+    "o": [
+      "ಲಾರ್ಡ್ ವಾರನ್ ಹೇಸ್ಟಿಂಗ್ಸ್",
+      "ಲಾರ್ಡ್ ಡಾಲ್ಹೌಸಿ",
+      "ಲಾರ್ಡ್ ವೆಲ್ಲೆಸ್ಲಿ",
+      "ಲಾರ್ಡ್ ಕ್ಲೈವ್"
+    ],
+    "a": 2,
+    "e": "ಲಾರ್ಡ್ ವೆಲ್ಲೆಸ್ಲಿ ಸಹಾಯಕ ಸೈನ್ಯ ಪದ್ಧತಿಯ ಮೂಲಕ ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯನ್ನು ಭಾರತದಲ್ಲಿ ಪ್ರಬಲ ಪ್ರಾದೇಶಿಕ ಶಕ್ತಿಯಾಗಿ ವಿಸ್ತರಿಸಿದರು. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ಯಾವ ಕಾಯಿದೆಯು ಪ್ರಾಂತ್ಯಗಳಲ್ಲಿ ದ್ವಿಪ್ರಭುತ್ವವನ್ನು ರದ್ದುಪಡಿಸಿ ಪ್ರಾಂತೀಯ ಸ್ವಾಯತ್ತತೆಯನ್ನು ಪರಿಚಯಿಸಿತು?",
+    "o": [
+      "ಭಾರತೀಯ ಮಂಡಳಿಗಳ ಕಾಯಿದೆ, 1909",
+      "ಭಾರತ ಸರ್ಕಾರದ ಕಾಯಿದೆ, 1935",
+      "ಭಾರತ ಸರ್ಕಾರದ ಕಾಯಿದೆ, 1919",
+      "ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ"
+    ],
+    "a": 1,
+    "e": "1935 ರ ಭಾರತ ಸರ್ಕಾರದ ಕಾಯಿದೆಯು ಪ್ರಾಂತ್ಯಗಳಲ್ಲಿನ ದ್ವಿಪ್ರಭುತ್ವ ಪದ್ಧತಿಯನ್ನು ರದ್ದುಗೊಳಿಸಿ ಪ್ರಾಂತೀಯ ಸ್ವಾಯತ್ತತೆಯನ್ನು ಜಾರಿಗೆ ತಂದಿತು. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ಮೂರನೇ ಆಂಗ್ಲೋ-ಮೈಸೂರು ಯುದ್ಧದ ಸಮಯದಲ್ಲಿ ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಈ ಕೆಳಗಿನ ಯಾವ ವಿದೇಶಿ ಶಕ್ತಿಯ ಸಹಾಯ ಕೋರಿದನು?",
+    "o": [
+      "ಡೇನಿಯರು",
+      "ಪೋರ್ಚುಗೀಸ್",
+      "ಫ್ರೆಂಚ್",
+      "ಡಚ್"
+    ],
+    "a": 2,
+    "e": "ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯನ್ನು ಎದುರಿಸಲು ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಫ್ರೆಂಚರೊಂದಿಗೆ ಮೈತ್ರಿ ಮತ್ತು ಸೇನಾ ಸಹಾಯವನ್ನು ಕೋರಿದ್ದನು. https://www.drishtiias.com/to-the-points/paper1/anglo-mysore-wars"
+  },
+  {
+    "q": "ಲಾರ್ಡ್ ಡಾಲ್ಹೌಸಿಯನ್ನು ಯಾವ ವರ್ಷದಲ್ಲಿ ಭಾರತದ ಗವರ್ನರ್ ಜನರಲ್ ಆಗಿ ನೇಮಿಸಲಾಯಿತು?",
+    "o": [
+      "1842",
+      "1848",
+      "1853",
+      "1850"
+    ],
+    "a": 1,
+    "e": "ಲಾರ್ಡ್ ಡಾಲ್ಹೌಸಿ 1848 ರಲ್ಲಿ ಭಾರತದ ಗವರ್ನರ್ ಜನರಲ್ ಆಗಿ ಅಧಿಕಾರ ವಹಿಸಿಕೊಂಡು 1856 ರವರೆಗೆ ಸೇವೆ ಸಲ್ಲಿಸಿದರು. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ಕೆಳಗಿನ ಯಾವ ಪಕ್ಷವು ಭಾರತದ ವಿಭಜನೆಯ ವಿರುದ್ಧ ಜುಲೈ 1947 ರಲ್ಲಿ 'ಕಪ್ಪು ದಿನ' ಆಚರಿಸಿತು?",
+    "o": [
+      "ಕಮ್ಯುನಿಸ್ಟ್ ಪಾರ್ಟಿ ಆಫ್ ಇಂಡಿಯಾ",
+      "ಹಿಂದೂ ಮಹಾಸಭಾ",
+      "ಭಾರತೀಯ ರಾಷ್ಟ್ರೀಯ ಕಾಂಗ್ರೆಸ್",
+      "ಫಾರ್ವರ್ಡ್ ಬ್ಲಾಕ್"
+    ],
+    "a": 1,
+    "e": "ಭಾರತದ ವಿಭಜನೆಯನ್ನು ವಿರೋಧಿಸಿ ಹಿಂದೂ ಮಹಾಸಭಾ ಪಕ್ಷವು 3 ಜುಲೈ 1947 ರಂದು ಕಪ್ಪು ದಿನವನ್ನು ಆಚರಿಸಿತು. https://www.gktoday.in/question/which-party-observed-the-black-day-on-july-3-1947"
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಅವಧಿಯಲ್ಲಿ ಬ್ರಿಟಿಷರ ಆಳ್ವಿಕೆಯಲ್ಲಿ ಭಾರತದಲ್ಲಿ ಅತ್ಯಂತ ಭೀಕರ ಮಹಾಕ್ಷಾಮ ಸಂಭವಿಸಿತು?",
+    "o": [
+      "1860-1861",
+      "1899-1900",
+      "1896-1897",
+      "1876-1878"
+    ],
+    "a": 3,
+    "e": "1876-1878 ರ ಮಹಾಕ್ಷಾಮವು ದಕ್ಷಿಣ ಮತ್ತು ಪಶ್ಚಿಮ ಭಾರತದ ವಿಶಾಲ ಪ್ರದೇಶಗಳನ್ನು ಬಾಧಿಸಿದ ಅತ್ಯಂತ ಭೀಕರ ಕ್ಷಾಮವಾಗಿತ್ತು. https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878"
+  },
+  {
+    "q": "ಜಲಿಯನ್ ವಾಲಾಬಾಗ್ ಹತ್ಯಾಕಾಂಡದ ಕುರಿತು ಕಾಂಗ್ರೆಸ್ ವಿಚಾರಣಾ ಸಮಿತಿಯ ವರದಿಯನ್ನು ರಚಿಸುವ ಕಾರ್ಯವನ್ನು ಯಾರಿಗೆ ವಹಿಸಲಾಯಿತು?",
+    "o": [
+      "ಸಿ.ಆರ್. ದಾಸ್",
+      "ಮಹಾತ್ಮ ಗಾಂಧಿ",
+      "ಜವಾಹರಲಾಲ್ ನೆಹರು",
+      "ಅಬ್ದುಲ್ ಹಕ್"
+    ],
+    "a": 1,
+    "e": "ಜಲಿಯನ್ ವಾಲಾಬಾಗ್ ಹತ್ಯಾಕಾಂಡದ ತನಿಖೆಗೆ ನೇಮಕಗೊಂಡ ಕಾಂಗ್ರೆಸ್ ವಿಚಾರಣಾ ಸಮಿತಿಯ ವರದಿಯನ್ನು ಸಿದ್ಧಪಡಿಸುವ ಜವಾಬ್ದಾರಿಯನ್ನು ಮಹಾತ್ಮ ಗಾಂಧಿಯವರಿಗೆ ವಹಿಸಲಾಗಿತ್ತು. https://inc.in/congress-sandesh/tribute/jallianwala-bagh-the-fire-that-lit-the-path-to-freedom"
+  },
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಲ್ಲಿ ಉಗಮವಾಗುವ ನದಿಯಲ್ಲ?",
+    "o": [
+      "ಕೃಷ್ಣಾ ನದಿ",
+      "ಕಾವೇರಿ ನದಿ",
+      "ಪಾಲಾರ್ ನದಿ",
+      "ಗೋದಾವರಿ ನದಿ"
+    ],
+    "a": 2,
+    "e": "ಪಾಲಾರ್ ನದಿಯು ಕರ್ನಾಟಕದ ನಂದಿ ಬೆಟ್ಟಗಳಲ್ಲಿ (ಪೂರ್ವ ಘಟ್ಟಗಳ ಭಾಗ) ಉಗಮವಾಗುತ್ತದೆ, ಆದರೆ ಉಳಿದವು ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಲ್ಲಿ ಉಗಮವಾಗುತ್ತವೆ. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ನದಿಯು ಕಂದರಗಳ (Ravines) ಮತ್ತು ಅತಿರೇಕದ ಮಣ್ಣಿನ ಸವಕಳಿಗೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ?",
+    "o": [
+      "ಗೋದಾವರಿ",
+      "ಸರಸ್ವತಿ",
+      "ಚಂಬಲ್",
+      "ಗೋಮತಿ"
+    ],
+    "a": 2,
+    "e": "ಚಂಬಲ್ ನದಿ ಜಲಾನಯನ ಪ್ರದೇಶವು ತೀವ್ರ ಮಣ್ಣಿನ ಸವಕಳಿಯಿಂದ ಉಂಟಾದ ಆಳವಾದ ಕಂದರಗಳು ಮತ್ತು ಬ್ಯಾಡ್‌ಲ್ಯಾಂಡ್ ಭೂಪ್ರದೇಶಕ್ಕೆ ಪ್ರಸಿದ್ಧವಾಗಿದೆ. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಭಾರತದ ಅತಿ ದೊಡ್ಡ ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು ಹೊಂದಿದೆ?",
+    "o": [
+      "Tropical Evergreen",
+      "Sub-tropical Forest",
+      "Tropical Dry Deciduous",
+      "Tropical Moist Deciduous"
+    ],
+    "a": 2,
+    "e": "ಉಷ್ಣವಲಯದ ಶುಷ್ಕ ಎಲೆ ಉದುರುವ ಕಾಡುಗಳು (Tropical Dry Deciduous) ಭಾರತದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚಿನ ಭೂಪ್ರದೇಶವನ್ನು ಆವರಿಸಿವೆ. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ಹಿಲರಿ ಮೆಟ್ಟಿಲು (Hillary Step) ಎಂದು ಕರೆಯಲ್ಪಡುವ ಲಂಬವಾದ ಬಂಡೆಯ ಭಾಗವು ಯಾವ ಪರ್ವತ ಶಿಖರದಲ್ಲಿದೆ?",
+    "o": [
+      "ನಂದಾ ದೇವಿ",
       "ಕಾಂಚನಜುಂಗಾ",
       "ಮೌಂಟ್ ಎವರೆಸ್ಟ್",
-      "ನಂದಾ ದೇವಿ",
       "K-2"
     ],
-    "a": 1,
-    "e": "The Hillary Step was a nearly vertical rock face located near the summit of Mount Everest on the southeast ridge."
+    "a": 2,
+    "e": "ಹಿಲರಿ ಸ್ಟೆಪ್ ಮೌಂಟ್ ಎವರೆಸ್ಟ್ ಶಿಖರದ ಆಗ್ನೇಯ ದಿಣ್ಣೆಯಲ್ಲಿ ಶಿಖರದ ತುದಿಗೆ ಸ್ವಲ್ಪ ಕೆಳಗಿದ್ದ ಕಡಿದಾದ ಬಂಡೆಯ ಭಾಗವಾಗಿತ್ತು. https://www.britannica.com/place/Mount-Everest"
   },
   {
-    "q": "ಅಂಡಮಾನ್ ಮತ್ತು ನಿಕೋಬಾರ್ ದ್ವೀಪಗಳ ರಾಜಧಾನಿ ಪೋರ್ಟ್ ಬ್ಲರ್ ಅಂಡಮಾನ್ ದ್ವೀಪದ ಕೆಳಗಿನ ಯಾವ ಭಾಗದಲ್ಲಿದೆ?",
+    "q": "ಅಂಡಮಾನ್ ಮತ್ತು ನಿಕೋಬಾರ್ ದ್ವೀಪಗಳ ರಾಜಧಾನಿ ಪೋರ್ಟ್ ಬ್ಲೇರ್ ಅಂಡಮಾನ್ ದ್ವೀಪದ ಯಾವ ಭಾಗದಲ್ಲಿದೆ?",
     "o": [
-      "ದಕ್ಷಿಣ ಅಂಡಮಾನ್",
-      "ಮಧ್ಯ ಅಂಡಮಾನ್",
       "ಉತ್ತರ ಅಂಡಮಾನ್",
-      "ಲಿಟಲ್ ಅಂಡಮಾನ್"
+      "ಲಿಟಲ್ ಅಂಡಮಾನ್",
+      "ದಕ್ಷಿಣ ಅಂಡಮಾನ್",
+      "ಮಧ್ಯ ಅಂಡಮಾನ್"
     ],
-    "a": 0,
-    "e": "Port Blair, the capital of the Andaman and Nicobar Islands, is situated on the South Andaman island."
+    "a": 2,
+    "e": "ಅಂಡಮಾನ್ ಮತ್ತು ನಿಕೋಬಾರ್ ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶದ ರಾಜಧಾನಿಯಾದ ಪೋರ್ಟ್ ಬ್ಲೇರ್ ದಕ್ಷಿಣ ಅಂಡಮಾನ್ ದ್ವೀಪದಲ್ಲಿದೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಅನುಕ್ರಮ ಋತುಗಳಲ್ಲಿ ಒಂದೇ ಪ್ರದೇಶದಲ್ಲಿ ವಿವಿಧ ರೀತಿಯ ಬೆಳೆಗಳ ಸರಣಿಯನ್ನು ಬೆಳೆಯುವ ಅಭ್ಯಾಸವನ್ನು ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
+    "q": "ಅನುಕ್ರಮ ಋತುಗಳಲ್ಲಿ ಒಂದೇ ಭೂಪ್ರದೇಶದಲ್ಲಿ ವಿವಿಧ ಬೆಳೆಗಳನ್ನು ಸರದಿಯಂತೆ ಬೆಳೆಯುವ ಪದ್ಧತಿಯನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
     "o": [
+      "Mixed farming",
       "Crop rotation",
       "Mixed cropping",
-      "Mixed farming",
       "Cover cropping"
     ],
-    "a": 0,
-    "e": "Crop rotation is the practice of growing different types of crops sequentially in the same area to improve soil health."
+    "a": 1,
+    "e": "ಮಣ್ಣಿನ ಫಲವತ್ತತೆಯನ್ನು ಕಾಪಾಡಲು ಒಂದೇ ಜಮೀನಿನಲ್ಲಿ ವಿವಿಧ ಬೆಳೆಗಳನ್ನು ಸರದಿಯಂತೆ ಬೆಳೆಯುವುದನ್ನು ಬೆಳೆ ಪರಿವರ್ತನೆ (Crop rotation) ಎನ್ನುತ್ತಾರೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಚಹಾ ಕೃಷಿಗೆ ಈ ಕೆಳಗಿನ ಯಾವ ಪರಿಸ್ಥಿತಿಗಳು ಅತ್ಯಗತ್ಯ? 1. ಉಷ್ಣವಲಯದ ಮತ್ತು ಉಪೋಷ್ಣವಲಯದ ಹವಾಮಾನ. 2. 150 ಸೆಂ.ಮೀ ನಿಂದ 250 ಸೆಂ.ಮೀ ವರೆಗಿನ ಭಾರೀ ಮಳೆ. 3. ಮಣ್ಣು ಉತ್ತಮ ಪ್ರಮಾಣದ ಸುಣ್ಣವನ್ನು ಹೊಂದಿರಬೇಕು.",
+    "q": "ಚಹಾ ಕೃಷಿಗೆ ಈ ಕೆಳಗಿನ ಯಾವ ಪರಿಸ್ಥಿತಿಗಳು ಅತ್ಯಗತ್ಯ? 1. ಉಷ್ಣವಲಯದ ಹವಾಮಾನ 2. 150-250 ಸೆಂ.ಮೀ ಮಳೆ 3. ಹೆಚ್ಚು ಸುಣ್ಣದ ಮಣ್ಣು.",
     "o": [
-      "1 & 2",
       "2 & 3",
-      "1 & 3",
-      "1, 2 & 3"
-    ],
-    "a": 0,
-    "e": "Tea cultivation requires tropical/subtropical climates and heavy rainfall, but thrives in acidic soils rather than lime-rich soils."
-  },
-  {
-    "q": "Which of the following is the cheapest mode of transport?",
-    "o": [
-      "ಜಲ ಸಾರಿಗೆ",
-      "ರೈಲು ಸಾರಿಗೆ",
-      "ವಾಯು ಸಾರಿಗೆ",
-      "ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ."
-    ],
-    "a": 0,
-    "e": "Water transport is generally considered the cheapest mode of transport for carrying heavy and bulky goods over long distances."
-  },
-  {
-    "q": "ಬೆಳೆಗಳಿಗೆ ಅಗತ್ಯವಿರುವ ಮಣ್ಣಿನೊಂದಿಗೆ ಈ ಕೆಳಗಿನ ಯಾವ ಹೊಂದಾಣಿಕೆಗಳು ಸರಿಯಾಗಿವೆ? 1. ಚಹಾ - ಮೆಕ್ಕಲು ಮಣ್ಣನ್ನು ಹೊಂದಿರುವ ಬೆಟ್ಟದ ಇಳಿಜಾರುಗಳು 2. ಕಾಫಿ - ಚೆನ್ನಾಗಿ ಬರಿದುಹೋದ ಲೋಮಮಿ ಮಣ್ಣು 3. ಅಕ್ಕಿ - ಜೇಡಿಮಣ್ಣಿನ ತಳವಿರುವ ಮೆಕ್ಕಲು ಮಣ್ಣು",
-    "o": [
       "1 & 2",
       "1, 2 & 3",
-      "1, 3 & 4",
-      "1, 2, 3 & 4"
+      "1 & 3"
     ],
     "a": 1,
-    "e": "Tea, coffee, and rice grow well in well-drained hill slopes, loamy soil, and clayey alluvial soils respectively."
+    "e": "ಚಹಾ ಬೆಳೆಗೆ ಉಷ್ಣವಲಯದ ಹವಾಮಾನ ಮತ್ತು 150-250 ಸೆಂ.ಮೀ ಮಳೆ ಅಗತ್ಯವಿದೆ, ಆದರೆ ಸುಣ್ಣದ ಬದಲು ಆಮ್ಲೀಯ ಮತ್ತು ಹ್ಯೂಮಸ್ ಭರಿತ ಮಣ್ಣು ಬೇಕು. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "Which of the following is the cheapest mode of transport for heavy goods?",
+    "o": [
+      "ವಾಯು ಸಾರಿಗೆ",
+      "ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ",
+      "ಜಲ ಸಾರಿಗೆ",
+      "ರೈಲು ಸಾರಿಗೆ"
+    ],
+    "a": 2,
+    "e": "ದೂರದ ಪ್ರದೇಶಗಳಿಗೆ ಭಾರೀ ಮತ್ತು ಬೃಹತ್ ಸರಕುಗಳನ್ನು ಸಾಗಿಸಲು ಜಲ ಸಾರಿಗೆಯು ಅತ್ಯಂತ ಅಗ್ಗದ ಸಾರಿಗೆ ವಿಧಾನವಾಗಿದೆ. https://ncert.nic.in/textbook.php"
   },
   {
     "q": "ಭಾರತದಲ್ಲಿ ಬಂದರುಗಳನ್ನು ಆಧುನೀಕರಿಸುವ ಯೋಜನೆಯನ್ನು ಈ ಕೆಳಗಿನ ಯಾವ ಹೆಸರಿನಿಂದ ಕರೆಯಲಾಗುತ್ತದೆ?",
     "o": [
-      "ವಜ್ರ ಚತುರ್ಭುಜ",
       "ಸ್ವರ್ಣ ಚತುರ್ಭುಜ",
-      "ಭಾರತಮಾಲಾ",
-      "ಸಾಗರಮಾಲಾ"
+      "ವಜ್ರ ಚತುರ್ಭುಜ",
+      "ಸಾಗರಮಾಲಾ",
+      "ಭಾರತಮಾಲಾ"
     ],
-    "a": 3,
-    "e": "The Sagarmala project is a strategic initiative by the Government of India to modernize ports and promote port-led development."
+    "a": 2,
+    "e": "ಸಾಗರಮಾಲಾ ಯೋಜನೆಯು ಭಾರತದ ಬಂದರುಗಳನ್ನು ಆಧುನೀಕರಿಸಲು ಮತ್ತು ಬಂದರು ಆಧಾರಿತ ಅಭಿವೃದ್ಧಿಯನ್ನು ಉತ್ತೇಜಿಸಲು ಕೇಂದ್ರ ಸರ್ಕಾರ ಜಾರಿಗೊಳಿಸಿದ ಯೋಜನೆಯಾಗಿದೆ. https://sagarmala.gov.in/"
   },
   {
-    "q": "ಗೋವಿಂದ ಬಲ್ಲಭ್ ಪಂತ್ ಸಾಗರ್ ಜಲಾಶಯವು ಎಲ್ಲಿದೆ?",
+    "q": "ಗೋವಿಂದ ವಲ್ಲಭ್ ಪಂತ್ ಸಾಗರ್ ಜಲಾಶಯವು ಯಾವ ರಾಜ್ಯದಲ್ಲಿದೆ?",
     "o": [
-      "ಉತ್ತರ ಪ್ರದೇಶ",
       "ಉತ್ತರಾಖಂಡ",
-      "ಜಾರ್ಖಂಡ್",
-      "ಛತ್ತೀಸ್‌ಗಢ"
+      "ಛತ್ತೀಸ್‌ಗಢ",
+      "ಉತ್ತರ ಪ್ರದೇಶ",
+      "ಜಾರ್ಖಂಡ್"
     ],
-    "a": 0,
-    "e": "Govind Ballabh Pant Sagar is India's largest artificial lake, located on the Rihand River in Uttar Pradesh."
+    "a": 2,
+    "e": "ಗೋವಿಂದ ವಲ್ಲಭ್ ಪಂತ್ ಸಾಗರ್ ಜಲಾಶಯವು ಉತ್ತರ ಪ್ರದೇಶದ ಸೋನ್‌ಭದ್ರ ಜಿಲ್ಲೆಯಲ್ಲಿ ರಿಹಾಂದ್ ನದಿಗೆ ನಿರ್ಮಿಸಲಾದ ಭಾರತದ ಅತಿ ದೊಡ್ಡ ಕೃತಕ ಸರೋವರವಾಗಿದೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಮಾನ್ಸೂನ್ ಆಗಮನದ ಸಮಯದಲ್ಲಿ, ಸಾಮಾನ್ಯ ಮಳೆಯು ಇದ್ದಕ್ಕಿದ್ದಂತೆ ಹೆಚ್ಚಾಗುತ್ತದೆ ಮತ್ತು ಹಲವಾರು ದಿನಗಳವರೆಗೆ ನಿರಂತರವಾಗಿ ಮುಂದುವರಿಯುತ್ತದೆ. ಇದನ್ನು ಮಾನ್ಸೂನ್ ನ ಏನು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
+    "q": "ಮಾನ್ಸೂನ್ ಆಗಮನದ ಸಮಯದಲ್ಲಿ ಮಳೆಯು ಇದ್ದಕ್ಕಿದ್ದಂತೆ ಹೆಚ್ಚಾಗಿ ಹಲವಾರು ದಿನಗಳವರೆಗೆ ಮುಂದುವರಿಯುವುದನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
     "o": [
+      "Peak",
       "Hit",
-      "Closure",
       "Burst",
-      "Peak"
+      "Closure"
     ],
     "a": 2,
-    "e": "The sudden onset of heavy rains associated with the arrival of the southwest monsoon in India is known as the monsoon burst."
+    "e": "ನೈಋತ್ಯ ಮಾನ್ಸೂನ್ ಆಗಮನದೊಂದಿಗೆ ಸಾಮಾನ್ಯ ಮಳೆಯು ಹಠಾತ್ತನೆ ತೀವ್ರಗೊಳ್ಳುವುದನ್ನು 'ಮಾನ್ಸೂನ್ ಸ್ಫೋಟ' (Burst of Monsoon) ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಭಾರತೀಯ ಪ್ರಮಾಣಿತ ಸಮಯವನ್ನು ಯಾವ ನಗರದ ಗಡಿಯಾರ ಗೋಪುರದಿಂದ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ?",
+    "q": "ಭಾರತೀಯ ಪ್ರಮಾಣಿತ ಸಮಯವನ್ನು (IST) ಯಾವ ನಗರದ ಗಡಿಯಾರ ಗೋಪುರದ ರೇಖಾಂಶದಿಂದ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ?",
     "o": [
+      "ಹಮೀರ್‌ಪುರ",
+      "ಸಂಬಲ್‌ಪುರ",
       "ರಾಯಪುರ",
-      "ಮಿರ್ಜಾಪುರ",
-      "ಹಮೀ‌ಪುರ",
-      "ಸಂಬಲ್‌ಪುರ"
-    ],
-    "a": 1,
-    "e": "Indian Standard Time (IST) is calculated based on the 82.5 degrees E meridian passing near Mirzapur in Uttar Pradesh."
-  },
-  {
-    "q": "ಭಾರತದಲ್ಲಿ ಉತ್ತರ ಬಯಲು ಪ್ರದೇಶದ ಪಶ್ಚಿಮ ಭಾಗವನ್ನು ಹೇಗೆ ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ?",
-    "o": [
-      "ಗಂಗಾ ಬಯಲು",
-      "ಪಂಜಾಬ್ ಬಯಲು",
-      "ಬ್ರಹ್ಮಪುತ್ರ ಬಯಲು",
-      "ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ"
-    ],
-    "a": 1,
-    "e": "The western part of the northern plains of India is largely referred to as the Punjab plains, formed by the Indus and its tributaries."
-  },
-  {
-    "q": "2011 ರ ಜನಗಣತಿಯ ಪ್ರಕಾರ ಉತ್ತರ ಪ್ರದೇಶದ ನಂತರ ಎರಡನೇ ಅತಿ ಹೆಚ್ಚು ಜನಸಂಖ್ಯೆಯನ್ನು ಹೊಂದಿರುವ ಭಾರತದ ರಾಜ್ಯ ಯಾವುದು?",
-    "o": [
-      "ಬಿಹಾರ",
-      "ಮಹಾರಾಷ್ಟ್ರ",
-      "ಪಶ್ಚಿಮ ಬಂಗಾಳ",
-      "ಮಧ್ಯಪ್ರದೇಶ"
-    ],
-    "a": 1,
-    "e": "According to the 2011 Census, Maharashtra is the second most populous state in India after Uttar Pradesh."
-  },
-  {
-    "q": "ಸಂವಿಧಾನವನ್ನು ರಚಿಸಲು ಸಂವಿಧಾನ ಸಭೆ ಎಷ್ಟು ಸಮಯ ತೆಗೆದುಕೊಂಡಿತು?",
-    "o": [
-      "ಸರಿಸುಮಾರು 1 ವರ್ಷ",
-      "ಸರಿಸುಮಾರು 3 ವರ್ಷಗಳು",
-      "ಸರಿಸುಮಾರು 2 ವರ್ಷಗಳು",
-      "6 ತಿಂಗಳುಗಳು"
-    ],
-    "a": 2,
-    "e": "The Constituent Assembly took approximately 2 years, 11 months, and 18 days to frame the Indian Constitution."
-  },
-  {
-    "q": "ಕೆಳಗಿನ ಯಾವ ದೇಶಗಳ ಮಾದರಿಯಲ್ಲಿ, ಭಾರತದ ಸಂವಿಧಾನದಿಂದ ಭಾರತದಲ್ಲಿ ಸಂಸದೀಯ ವ್ಯವಸ್ಥೆಯನ್ನು ಸ್ಥಾಪಿಸಲಾಯಿತು?",
-    "o": [
-      "ಯುನೈಟೆಡ್ ಸ್ಟೇಟ್ಸ್",
-      "ಆಸ್ಟ್ರೇಲಿಯಾ",
-      "ಕೆನಡಾ",
-      "ಯುನೈಟೆಡ್ ಕಿಂಗ್‌ಡಮ್"
+      "ಮಿರ್ಜಾಪುರ"
     ],
     "a": 3,
-    "e": "The parliamentary system of government in India is largely based on the British Westminster model."
+    "e": "ಭಾರತೀಯ ಪ್ರಮಾಣಿತ ಸಮಯವನ್ನು ಉತ್ತರ ಪ್ರದೇಶದ ಮಿರ್ಜಾಪುರದ ಮೂಲಕ ಹಾದುಹೋಗುವ 82.5 ಡಿಗ್ರಿ ಪೂರ್ವ ರೇಖಾಂಶದಿಂದ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾರು ಲೋಕಪಾಲರ ನೇಮಕಾತಿಗಾಗಿ ಆಯ್ಕೆ ಸಮಿತಿಯ ಸದಸ್ಯರಲ್ಲ?",
+    "q": "ಭಾರತದ ಉತ್ತರ ಬಯಲು ಪ್ರದೇಶದ ಪಶ್ಚಿಮ ಭಾಗವನ್ನು ಹೇಗೆ ಉಲ್ಲೇಖಿಸಲಾಗುತ್ತದೆ?",
     "o": [
-      "ಭಾರತದ ಕಾನೂನು ಆಯೋಗದ ಅಧ್ಯಕ್ಷರು",
-      "ಲೋಕಸಭೆಯ ಸ್ಪೀಕರ್",
-      "ಲೋಕಸಭೆಯ ವಿರೋಧ ಪಕ್ಷದ ನಾಯಕ",
-      "ಪ್ರಧಾನಮಂತ್ರಿ"
+      "ಬ್ರಹ್ಮಪುತ್ರ ಬಯಲು",
+      "ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ",
+      "ಗಂಗಾ ಬಯಲು",
+      "ಪಂಜಾಬ್ ಬಯಲು"
+    ],
+    "a": 3,
+    "e": "ಸಿಂಧೂ ಮತ್ತು ಅದರ ಉಪನದಿಗಳಿಂದ ನಿರ್ಮಾಣವಾದ ಉತ್ತರ ಬಯಲು ಪ್ರದೇಶದ ಪಶ್ಚಿಮ ಭಾಗವನ್ನು ಪಂಜಾಬ್ ಬಯಲು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "2011 ರ ಜನಗಣತಿಯ ಪ್ರಕಾರ ಉತ್ತರ ಪ್ರದೇಶದ ನಂತರ ಎರಡನೇ ಅತಿ ಹೆಚ್ಚು ಜನಸಂಖ್ಯೆ ಹೊಂದಿರುವ ಭಾರತದ ರಾಜ್ಯ ಯಾವುದು?",
+    "o": [
+      "ಪಶ್ಚಿಮ ಬಂಗಾಳ",
+      "ಬಿಹಾರ",
+      "ಮಧ್ಯಪ್ರದೇಶ",
+      "ಮಹಾರಾಷ್ಟ್ರ"
+    ],
+    "a": 3,
+    "e": "2011 ರ ಜನಗಣತಿಯ ಪ್ರಕಾರ ಸುಮಾರು 11.23 ಕೋಟಿ ಜನಸಂಖ್ಯೆಯೊಂದಿಗೆ ಮಹಾರಾಷ್ಟ್ರವು ಉತ್ತರ ಪ್ರದೇಶದ ನಂತರ ಎರಡನೇ ಸ್ಥಾನದಲ್ಲಿದೆ. https://censusindia.gov.in/"
+  },
+  {
+    "q": "ಭಾರತದ ಸಂವಿಧಾನವನ್ನು ರಚಿಸಲು ಸಂವಿಧಾನ ಸಭೆ ಸುಮಾರು ಎಷ್ಟು ಸಮಯ ತೆಗೆದುಕೊಂಡಿತು?",
+    "o": [
+      "ಸರಿಸುಮಾರು 3 ವರ್ಷಗಳು",
+      "6 ತಿಂಗಳುಗಳು",
+      "ಸರಿಸುಮಾರು 1 ವರ್ಷ",
+      "ಸರಿಸುಮಾರು 2 ವರ್ಷಗಳು"
     ],
     "a": 0,
-    "e": "The selection committee for Lokpal includes the Prime Minister, Speaker of Lok Sabha, Leader of Opposition, and Chief Justice of India, but not the Law Commission Chairman."
+    "e": "ಭಾರತದ ಸಂವಿಧಾನವನ್ನು ರಚಿಸಲು ಸಂವಿಧಾನ ಸಭೆಯು 2 ವರ್ಷ, 11 ತಿಂಗಳು ಮತ್ತು 18 ದಿನಗಳನ್ನು (ಸರಿಸುಮಾರು 3 ವರ್ಷಗಳು) ತೆಗೆದುಕೊಂಡಿತು. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಕೆಳಗಿನ ಯಾವ ಹಕ್ಕುಗಳು ರಾಜಕೀಯ ಹಕ್ಕು?",
+    "q": "ಕೆಳಗಿನ ಯಾವ ದೇಶದ ಮಾದರಿಯಲ್ಲಿ ಭಾರತದಲ್ಲಿ ಸಂಸದೀಯ ಸರ್ಕಾರಿ ವ್ಯವಸ್ಥೆಯನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿದೆ?",
     "o": [
-      "ಬದುಕುವ ಹಕ್ಕು",
-      "ಶಿಕ್ಷಣದ ಹಕ್ಕು",
-      "ಮತದಾನದ ಹಕ್ಕು",
-      "ಅಭಿವ್ಯಕ್ತಿ ಸ್ವಾತಂತ್ರ್ಯದ ಹಕ್ಕು"
+      "ಆಸ್ಟ್ರೇಲಿಯಾ",
+      "ಯುನೈಟೆಡ್ ಸ್ಟೇಟ್ಸ್",
+      "ಯುನೈಟೆಡ್ ಕಿಂಗ್‌ಡಮ್",
+      "ಕೆನಡಾ"
     ],
     "a": 2,
-    "e": "The right to vote and contest elections are classic examples of political rights granted to citizens."
+    "e": "ಭಾರತದ ಸಂವಿಧಾನವು ಯುನೈಟೆಡ್ ಕಿಂಗ್‌ಡಮ್‌ನ ವೆಸ್ಟ್‌ಮಿನಿಸ್ಟರ್ ಮಾದರಿಯ ಸಂಸದೀಯ ಸರ್ಕಾರಿ ವ್ಯವಸ್ಥೆಯನ್ನು ಅಳವಡಿಸಿಕೊಂಡಿದೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ವಿಶ್ವದ ಮೊದಲ ಮತ್ತು ಹಳೆಯ ಒಕ್ಕೂಟವಾಗಿದೆ?",
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾರು ಲೋಕಪಾಲರ ನೇಮಕಾತಿ ಆಯ್ಕೆ ಸಮಿತಿಯ ಸದಸ್ಯರಲ್ಲ?",
     "o": [
-      "ಕೆನಡಾ",
-      "USA",
-      "ಜಪಾನ್",
-      "ಭಾರತ"
+      "ಪ್ರಧಾನಮಂತ್ರಿ",
+      "ಲೋಕಸಭೆಯ ವಿರೋಧ ಪಕ್ಷದ ನಾಯಕ",
+      "ಲೋಕಸಭೆಯ ಸ್ಪೀಕರ್",
+      "ಭಾರತದ ಕಾನೂನು ಆಯೋಗದ ಅಧ್ಯಕ್ಷರು"
+    ],
+    "a": 3,
+    "e": "ಲೋಕಪಾಲ ಆಯ್ಕೆ ಸಮಿತಿಯಲ್ಲಿ ಪ್ರಧಾನಮಂತ್ರಿ, ಲೋಕಸಭಾ ಸ್ಪೀಕರ್, ವಿರೋಧ ಪಕ್ಷದ ನಾಯಕ, ಮುಖ್ಯ ನ್ಯಾಯಮೂರ್ತಿ ಮತ್ತು ಒಬ್ಬ ಗಣ್ಯ ನ್ಯಾಯಶಾಸ್ತ್ರಜ್ಞರಿರುತ್ತಾರೆ. https://lokpal.gov.in/"
+  },
+  {
+    "q": "ಕೆಳಗಿನ ಯಾವ ಹಕ್ಕು ರಾಜಕೀಯ ಹಕ್ಕಾಗಿದೆ?",
+    "o": [
+      "ಅಭಿವ್ಯಕ್ತಿ ಸ್ವಾತಂತ್ರ್ಯದ ಹಕ್ಕು",
+      "ಮತದಾನದ ಹಕ್ಕು",
+      "ಶಿಕ್ಷಣದ ಹಕ್ಕು",
+      "ಬದುಕುವ ಹಕ್ಕು"
     ],
     "a": 1,
-    "e": "The United States is widely recognized as the oldest modern federal union established under a written constitution."
+    "e": "ಮತದಾನದ ಹಕ್ಕು ಮತ್ತು ಚುನಾವಣೆಯಲ್ಲಿ ಸ್ಪರ್ಧಿಸುವ ಹಕ್ಕುಗಳು ನಾಗರಿಕರ ಪ್ರಮುಖ ರಾಜಕೀಯ ಹಕ್ಕುಗಳಾಗಿವೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಪ್ರಧಾನ ಮಂತ್ರಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆಗಳು ಸರಿಯಾಗಿವೆ? 1. ರಾಷ್ಟ್ರಪತಿಗಳಿಂದ ಮಂತ್ರಿಗಳಾಗಿ ನೇಮಕಗೊಳ್ಳಬಹುದಾದ ವ್ಯಕ್ತಿಗಳನ್ನು ಅವರು ಶಿಫಾರಸು ಮಾಡುತ್ತಾರೆ. 2. ಅವರು ಮಂತ್ರಿಗಳ ಪರಿಷತ್ತಿನ ಸಭೆಯ ಅಧ್ಯಕ್ಷತೆ ವವಹಿಸುತ್ತಾರೆ. 3. ಅವರು ಅಧಿಕಾರಕ್ಕೆ ರಾಜೀನಾಮೆ ನೀಡುವ ಮೂಲಕ ಮಂತ್ರಿ ಮಂಡಳಿಯ ಕುಸಿತವನ್ನು ತರಬಹುದು.",
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ವಿಶ್ವದ ಮೊದಲ ಮತ್ತು ಅತ್ಯಂತ ಹಳೆಯ ಆಧುನಿಕ ಒಕ್ಕೂಟವಾಗಿದೆ?",
     "o": [
-      "ಕೇವಲ 1",
-      "ಕೇವಲ 3",
-      "ಕೇವಲ 1 & 2",
-      "ಮೇಲಿನ ಎಲ್ಲವೂ"
-    ],
-    "a": 3,
-    "e": "The Prime Minister recommends ministers, chairs cabinet meetings, and their resignation dissolves the entire Council of Ministers."
-  },
-  {
-    "q": "ರಾಷ್ಟ್ರಪತಿಗಳು ಹೈಕೋರ್ಟಿನ ಹೆಚ್ಚುವರಿ ನ್ಯಾಯಾಧೀಶರಾಗಿ ಸರಿಯಾಗಿ ಅರ್ಹ ವ್ಯಕ್ತಿಗಳನ್ನು ನೇಮಕ ಮಾಡುವ ಗರಿಷ್ಠ ಅವಧಿ ಎಷ್ಟು?",
-    "o": [
-      "6 ತಿಂಗಳುಗಳು",
-      "9 ತಿಂಗಳುಗಳು",
-      "1 ವರ್ಷ",
-      "2 ವರ್ಷಗಳು"
-    ],
-    "a": 3,
-    "e": "The President can appoint duly qualified persons as additional judges of a High Court for a maximum period of two years."
-  },
-  {
-    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಪ್ರಕರಣಗಳಲ್ಲಿ ರಾಷ್ಟ್ರಪತಿಗಳು ತಾತ್ಕಾಲಿಕ ಅವಧಿಗೆ ಹೆಚ್ಚುವರಿ ನ್ಯಾಯಾಧೀಶರನ್ನು ನೇಮಿಸಬಹುದು? 1. ಉಚ್ಚ ನ್ಯಾಯಾಲಯದ ವ್ಯವಹಾರದಲ್ಲಿ ತಾತ್ಕಾಲಿಕ ಹೆಚ್ಚಳವಾದಾಗ. 2. ಉಚ್ಚ ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಕೆಲಸದ ಬಾಕಿ ಇದ್ದಾಗ.",
-    "o": [
-      "ಕೇವಲ 1",
-      "ಕೇವಲ 2",
-      "1 & 2 ಸರಿ",
-      "1 ಮತ್ತು 2 ತಪ್ಪು"
+      "ಜಪಾನ್",
+      "ಭಾರತ",
+      "USA",
+      "ಕೆನಡಾ"
     ],
     "a": 2,
-    "e": "Additional judges are appointed when there is a temporary increase in court business or arrears of work in the High Court."
+    "e": "ಅಮೆರಿಕ ಸಂಯುಕ್ತ ಸಂಸ್ಥಾನವು (USA) 1787 ರ ಸಂವಿಧಾನದ ಮೂಲಕ ಸ್ಥಾಪನೆಯಾದ ವಿಶ್ವದ ಮೊದಲ ಮತ್ತು ಅತ್ಯಂತ ಹಳೆಯ ಆಧುನಿಕ ಒಕ್ಕೂಟವಾಗಿದೆ. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ಪ್ರಧಾನ ಮಂತ್ರಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಯಾವ ಹೇಳಿಕೆಗಳು ಸರಿಯಾಗಿವೆ? 1. ಮಂತ್ರಿಗಳ ನೇಮಕಕ್ಕೆ ಶಿಫಾರಸು 2. ಮಂತ್ರಿ ಪರಿಷತ್ತಿನ ಅಧ್ಯಕ್ಷತೆ 3. ರಾಜೀನಾಮೆಯಿಂದ ಮಂತ್ರಿಮಂಡಳ ವಿಸರ್ಜನೆ.",
+    "o": [
+      "ಕೇವಲ 3",
+      "ಮೇಲಿನ ಎಲ್ಲವೂ",
+      "ಕೇವಲ 1",
+      "ಕೇವಲ 1 & 2"
+    ],
+    "a": 1,
+    "e": "ಪ್ರಧಾನ ಮಂತ್ರಿಯು ಮಂತ್ರಿಗಳ ನೇಮಕಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡುತ್ತಾರೆ, ಸಭೆಗಳ ಅಧ್ಯಕ್ಷತೆ ವಹಿಸುತ್ತಾರೆ ಮತ್ತು ಅವರ ರಾಜೀನಾಮೆಯಿಂದ ಇಡೀ ಮಂತ್ರಿಮಂಡಳ ವಿಸರ್ಜನೆಯಾಗುತ್ತದೆ. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ರಾಷ್ಟ್ರಪತಿಗಳು ಹೈಕೋರ್ಟಿನ ಹೆಚ್ಚುವರಿ ನ್ಯಾಯಾಧೀಶರನ್ನು ನೇಮಕ ಮಾಡುವ ಗರಿಷ್ಠ ಅವಧಿ ಎಷ್ಟು?",
+    "o": [
+      "9 ತಿಂಗಳುಗಳು",
+      "2 ವರ್ಷಗಳು",
+      "6 ತಿಂಗಳುಗಳು",
+      "1 ವರ್ಷ"
+    ],
+    "a": 1,
+    "e": "ಭಾರತದ ಸಂವಿಧಾನದ 224 ನೇ ವಿಧಿಯ ಪ್ರಕಾರ ರಾಷ್ಟ್ರಪತಿಗಳು ಹೈಕೋರ್ಟ್ ಹೆಚ್ಚುವರಿ ನ್ಯಾಯಾಧೀಶರನ್ನು ಗರಿಷ್ಠ 2 ವರ್ಷಗಳ ಅವಧಿಗೆ ನೇಮಿಸಬಹುದು. https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+    "q": "ರಾಷ್ಟ್ರಪತಿಗಳು ಹೈಕೋರ್ಟ್ ಹೆಚ್ಚುವರಿ ನ್ಯಾಯಾಧೀಶರನ್ನು ಯಾವಾಗ ನೇಮಿಸಬಹುದು? 1. ನ್ಯಾಯಾಲಯದ ವ್ಯವಹಾರದಲ್ಲಿ ತಾತ್ಕಾಲಿಕ ಹೆಚ್ಚಳವಾದಾಗ 2. ಕೆಲಸದ ಬಾಕಿ ಇದ್ದಾಗ.",
+    "o": [
+      "ಕೇವಲ 2",
+      "1 ಮತ್ತು 2 ತಪ್ಪು",
+      "1 & 2 ಸರಿ",
+      "ಕೇವಲ 1"
+    ],
+    "a": 2,
+    "e": "ಹೈಕೋರ್ಟ್‌ನಲ್ಲಿ ಕೆಲಸದ ತಾತ್ಕಾಲಿಕ ಹೆಚ್ಚಳವಾದಾಗ ಅಥವಾ ಪ್ರಕರಣಗಳ ಬಾಕಿ ಹೆಚ್ಚಾದಾಗ ರಾಷ್ಟ್ರಪತಿಗಳು ಹೆಚ್ಚುವರಿ ನ್ಯಾಯಾಧೀಶರನ್ನು ನೇಮಿಸುತ್ತಾರೆ. https://legislative.gov.in/constitution-of-india/"
   },
   {
     "q": "ಉಚ್ಚ ನ್ಯಾಯಾಲಯದ ನ್ಯಾಯಾಧೀಶರು ತಮ್ಮ ರಾಜೀನಾಮೆಯನ್ನು ಯಾರಿಗೆ ಸಲ್ಲಿಸುತ್ತಾರೆ?",
     "o": [
+      "ರಾಜ್ಯಪಾಲರು",
+      "ರಾಷ್ಟ್ರಪತಿಗಳು",
       "ಸಂಸತ್ತು",
-      "ಸುಪ್ರೀಂ ಕೋರ್ಟ್",
-      "ರಾಜ್ಯ ನ್ಯಾಯಾಂಗ",
-      "ರಾಷ್ಟ್ರಪತಿಗಳು"
+      "ಸುಪ್ರೀಂ ಕೋರ್ಟ್"
     ],
-    "a": 3,
-    "e": "Judges of a High Court submit their resignation in writing under their hand to the President of India."
+    "a": 1,
+    "e": "ಸಂವಿಧಾನದ 217 ನೇ ವಿಧಿಯ ಅಡಿಯಲ್ಲಿ ಉಚ್ಚ ನ್ಯಾಯಾಲಯದ ನ್ಯಾಯಾಧೀಶರು ತಮ್ಮ ಹಸ್ತಾಕ್ಷರದ ಮೂಲಕ ರಾಷ್ಟ್ರಪತಿಗಳಿಗೆ ರಾಜೀನಾಮೆ ಸಲ್ಲಿಸುತ್ತಾರೆ. https://legislative.gov.in/constitution-of-india/"
   },
   {
-    "q": "ಹೈಕೋರ್ಟ್ ಮತ್ತು ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಎರಡರ ರಿಟ್ ನ್ಯಾಯವ್ಯಾಪ್ತಿಯು ಸಂವಿಧಾನದ ಮೂಲ ರಚನೆಯ ಒಂದು ಭಾಗವಾಗಿದೆ ಎಂದು ಯಾವ ಪ್ರಕರಣದಲ್ಲಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ತೀರ್ಪು ನೀಡಿದೆ?",
+    "q": "ಹೈಕೋರ್ಟ್ ಮತ್ತು ಸುಪ್ರೀಂ ಕೋರ್ಟ್‌ಗಳ ರಿಟ್ ನ್ಯಾಯವ್ಯಾಪ್ತಿಯು ಸಂವಿಧಾನದ ಮೂಲ ರಚನೆಯ ಭಾಗವಾಗಿದೆ ಎಂದು ಯಾವ ಪ್ರಕರಣದಲ್ಲಿ ತೀರ್ಪು ನೀಡಲಾಗಿದೆ?",
     "o": [
-      "ಚಂದ್ರ ಕುಮಾರ್ ಪ್ರಕರಣ",
-      "ಎಸ್‌ಆರ್ ಬೊಮ್ಮಾಯಿ ಪ್ರಕರಣ",
       "ಮಿನರ್ವ ಮಿಲ್ಸ್ ಪ್ರಕರಣ",
-      "ಶಂಕರಿ ಪ್ರಸಾದ್ ಪ್ರಕರಣ"
+      "ಎಲ್. ಚಂದ್ರ ಕುಮಾರ್ ಪ್ರಕರಣ",
+      "ಶಂಕರಿ ಪ್ರಸಾದ್ ಪ್ರಕರಣ",
+      "ಎಸ್.ಆರ್. ಬೊಮ್ಮಾಯಿ ಪ್ರಕರಣ"
     ],
-    "a": 0,
-    "e": "In the L. Chandra Kumar case, the Supreme Court ruled that the writ jurisdiction of High Courts and Supreme Court is part of the basic structure."
+    "a": 1,
+    "e": "1997 ರ ಎಲ್. ಚಂದ್ರ ಕುಮಾರ್ ಪ್ರಕರಣದಲ್ಲಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ 32 ಮತ್ತು 226 ನೇ ವಿಧಿಗಳ ಅಡಿಯ ರಿಟ್ ನ್ಯಾಯವ್ಯಾಪ್ತಿಯು ಮೂಲ ರಚನೆಯ ಭಾಗವೆಂದು ತೀರ್ಪು ನೀಡಿದೆ. https://indiankanoon.org/doc/1152518/"
   },
   {
-    "q": "ಕೆಳಗಿನವರಲ್ಲಿ ಯಾರು ಭಾರತದ ರಾಷ್ಟ್ರಪತಿಯಾಗಿ ದೀರ್ಘಕಾಲ ಸೇವೆ ಸಲ್ಲಿಸಿದ್ದಾರೆ?",
+    "q": "ಕೆಳಗಿನವರಲ್ಲಿ ಯಾರು ಭಾರತದ ರಾಷ್ಟ್ರಪತಿಯಾಗಿ ಅತಿ ದೀರ್ಘಕಾಲ ಸೇವೆ ಸಲ್ಲಿಸಿದ್ದಾರೆ?",
     "o": [
+      "ಆರ್. ವೆಂಕಟರಾಮನ್",
       "ನೀಲಂ ಸಂಜೀವ ರೆಡ್ಡಿ",
       "ರಾಜೇಂದ್ರ ಪ್ರಸಾದ್",
-      "ಶಂಕರ್ ದಯಾಳ್ ಶರ್ಮಾ",
-      "ಆರ್ ವೆಂಕಟರಾಮನ್"
+      "ಶಂಕರ್ ದಯಾಳ್ ಶರ್ಮಾ"
     ],
-    "a": 1,
-    "e": "Dr. Rajendra Prasad served as the President of India for two consecutive terms, making him the longest-serving president."
+    "a": 2,
+    "e": "ಡಾ. ರಾಜೇಂದ್ರ ಪ್ರಸಾದ್ ಅವರು 1950 ರಿಂದ 1962 ರವರೆಗೆ ಎರಡು ಪೂರ್ಣಾವಧಿಗೆ ಭಾರತದ ರಾಷ್ಟ್ರಪತಿಯಾಗಿ ಅತಿ ದೀರ್ಘಕಾಲ ಸೇವೆ ಸಲ್ಲಿಸಿದ್ದಾರೆ. https://presidentofindia.nic.in/"
   },
   {
-    "q": "ರಾಜ್ಯಕ್ಕೆ ಚುನಾವಣಾ ಅರ್ಜಿಯನ್ನು ನಿರ್ಧರಿಸುವ ಅಧಿಕಾರವನ್ನು ಯಾರು ಹೊಂದಿದ್ದಾರೆ?",
+    "q": "ರಾಜ್ಯ ವಿಧಾನಸಭೆ ಅಥವಾ ಸಂಸತ್ತಿನ ಚುನಾವಣಾ ಅರ್ಜಿಗಳನ್ನು ನಿರ್ಧರಿಸುವ ಅಧಿಕಾರವನ್ನು ಯಾವ ನ್ಯಾಯಾಲಯ ಹೊಂದಿದೆ?",
     "o": [
+      "ಚುನಾವಣಾ ಆಯೋಗ",
       "ಸಂಸತ್ತು",
-      "ಸುಪ್ರೀಂ ಕೋರ್ಟ್",
       "ಉಚ್ಚ ನ್ಯಾಯಾಲಯಗಳು",
-      "ಚುನಾವಣಾ ಆಯೋಗ"
+      "ಸುಪ್ರೀಂ ಕೋರ್ಟ್"
     ],
     "a": 2,
-    "e": "Election petitions regarding state assembly or parliamentary elections are heard and determined by the respective High Courts."
+    "e": "ಪ್ರಜಾಪ್ರತಿನಿಧಿ ಕಾಯಿದೆ, 1951 ರ ಅಡಿಯಲ್ಲಿ ರಾಜ್ಯ ವಿಧಾನಸಭೆ ಮತ್ತು ಸಂಸತ್ತಿನ ಚುನಾವಣಾ ಅರ್ಜಿಗಳನ್ನು ಆಯಾ ರಾಜ್ಯದ ಉಚ್ಚ ನ್ಯಾಯಾಲಯಗಳು ವಿಚಾರಣೆ ನಡೆಸುತ್ತವೆ. https://www.eci.gov.in/"
   },
   {
-    "q": "ಭಾರತದ ಕಂಟ್ರೋಲರ್ ಮತ್ತು ಆಡಿಟರ್ ಜನರಲ್ ಆಡಿಟ್ ವರದಿಗಳನ್ನು ಯಾರಿಗೆ ಸಲ್ಲಿಸುತ್ತಾರೆ?",
+    "q": "ಭಾರತದ ಕಂಟ್ರೋಲರ್ ಮತ್ತು ಆಡಿಟರ್ ಜನರಲ್ (CAG) ಕೇಂದ್ರದ ಲೆಕ್ಕಪತ್ರಗಳ ಆಡಿಟ್ ವರದಿಗಳನ್ನು ಯಾರಿಗೆ ಸಲ್ಲಿಸುತ್ತಾರೆ?",
     "o": [
-      "ಭಾರತದ ಪ್ರಧಾನ ಮಂತ್ರಿ",
-      "ಭಾರತದ ಹಣಕಾಸು ಮಂತ್ರಿ",
       "ಭಾರತದ ರಾಷ್ಟ್ರಪತಿ",
-      "ಭಾರತದ ಗೃಹ ಮಂತ್ರಿ"
+      "ಭಾರತದ ಗೃಹ ಮಂತ್ರಿ",
+      "ಭಾರತದ ಪ್ರಧಾನ ಮಂತ್ರಿ",
+      "ಭಾರತದ ಹಣಕಾಸು ಮಂತ್ರಿ"
     ],
-    "a": 2,
-    "e": "The Comptroller and Auditor General (CAG) submits audit reports relating to the accounts of the Union to the President of India."
+    "a": 0,
+    "e": "ಸಂವಿಧಾನದ 151 ನೇ ವಿಧಿಯ ಪ್ರಕಾರ ಸಿಎಜಿ ಕೇಂದ್ರ ಸರ್ಕಾರದ ಲೆಕ್ಕಪತ್ರಗಳ ವರದಿಯನ್ನು ರಾಷ್ಟ್ರಪತಿಗಳಿಗೆ ಸಲ್ಲಿಸುತ್ತಾರೆ, ಅವರು ಅದನ್ನು ಸಂಸತ್ತಿನಲ್ಲಿ ಮಂಡಿಸುತ್ತಾರೆ. https://cag.gov.in/"
   },
   {
-    "q": "ಮಳಿಮಠ ಸಮಿತಿಯ ವರದಿಯು ಯಾವುದರೊಂದಿಗೆ ವ್ಯವಹರಿಸುತ್ತದೆ?",
+    "q": "ಮಳಿಮಠ ಸಮಿತಿಯ ವರದಿಯು ಯಾವ ವಿಷಯದ ಸುಧಾರಣೆಗಳೊಂದಿಗೆ ವ್ಯವಹರಿಸುತ್ತದೆ?",
     "o": [
-      "ನ್ಯಾಯಾಂಗ ವಿಳಂಬಗಳು",
       "ಜವಳಿ ವಲಯದ ಸುಧಾರಣೆಗಳು",
-      "ಅಪರಾಧ ನ್ಯಾಯ ವ್ಯವಸ್ಥೆ ಸುಧಾರಣೆಗಳು",
-      "ಷೇರು ಮಾರುಕಟ್ಟೆ ಸುಧಾರಣೆಗಳು"
-    ],
-    "a": 2,
-    "e": "The Malimath Committee report dealt with comprehensive reforms of the criminal justice system in India."
-  },
-  {
-    "q": "ಆರ್ಯನ್ನರ ಮೂಲಸ್ಥಾನ ಆರ್ಕ್ಟಿಕ್ ಪ್ರದೇಶವಾಗಿದೆ ಎಂದು ಯಾರಿಂದ ಪ್ರತಿಪಾದಿಸಲ್ಪಟ್ಟಿದೆ?",
-    "o": [
-      "ಮ್ಯಾಕ್ಸ್ ಮುಲ್ಲರ್",
-      "ಎಡ್ವರ್ಡ್ ಮೇಯ‌ರ್",
-      "ಹರ್ಜೆಫೆಲ್ಡ್",
-      "ಬಾಲಗಂಗಾಧರ ತಿಲಕ್"
+      "ಷೇರು ಮಾರುಕಟ್ಟೆ ಸುಧಾರಣೆಗಳು",
+      "ನ್ಯಾಯಾಂಗ ವಿಳಂಬಗಳು",
+      "ಅಪರಾಧ ನ್ಯಾಯ ವ್ಯವಸ್ಥೆ ಸುಧಾರಣೆಗಳು"
     ],
     "a": 3,
-    "e": "Bal Gangadhar Tilak propounded the Arctic home theory of the Aryans in his book 'The Arctic Home in the Vedas'."
+    "e": "ನ್ಯಾಯಮೂರ್ತಿ ವಿ.ಎಸ್. ಮಳಿಮಠ ಸಮಿತಿಯು ಭಾರತದ ಅಪರಾಧ ನ್ಯಾಯ ವ್ಯವಸ್ಥೆಯ (Criminal Justice System) ಸಮಗ್ರ ಸುಧಾರಣೆಗಳ ಕುರಿತು ವರದಿ ನೀಡಿದೆ. https://www.mha.gov.in/"
   },
   {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಪಾಂಡ್ಯರ ರಾಜ್ಯ ಲಾಂಛನ ಯಾವುದು?",
+    "q": "ಆರ್ಯನ್ನರ ಮೂಲಸ್ಥಾನ ಆರ್ಕ್ಟಿಕ್ ಪ್ರದೇಶವಾಗಿದೆ ಎಂದು ಯಾರು ಪ್ರತಿಪಾದಿಸಿದರು?",
     "o": [
-      "ಮೀನು",
-      "ಸೂರ್ಯ",
-      "ಬಿಲ್ಲು ಮತ್ತು ಬಾಣ",
-      "ವ್ಯಾಘ್ರ"
-    ],
-    "a": 0,
-    "e": "The royal emblem of the ancient Pandya dynasty was the fish."
-  },
-  {
-    "q": "ವೈದಿಕ ಆಚರಣೆಗಳ ಪ್ರಕಾರ, ಪ್ರಾರ್ಥನೆಗಳನ್ನು ಸ್ವೀಕರಿಸಿ ಅವುಗಳನ್ನು ಸ್ವರ್ಗೀಯ ಕ್ಷೇತ್ರಗಳಿಗೆ ತಲುಪಿಸುವ ದೈವಿಕ ಸಂದೇಶವಾಹಕರು ಯಾರು?",
-    "o": [
-      "ಸೋಮ",
-      "ವರುಣ",
-      "ಅಗ್ನಿ",
-      "ಇಂದ್ರ"
+      "ಎಡ್ವರ್ಡ್ ಮೇಯರ್",
+      "ಮ್ಯಾಕ್ಸ್ ಮುಲ್ಲರ್",
+      "ಬಾಲಗಂಗಾಧರ ತಿಲಕ್",
+      "ಹರ್ಜ್‌ಫೆಲ್ಡ್"
     ],
     "a": 2,
-    "e": "In Vedic rituals, Agni acts as the divine messenger who accepts prayers and conveys them to the gods."
+    "e": "ಬಾಲಗಂಗಾಧರ ತಿಲಕ್ ಅವರು ತಮ್ಮ 'ದಿ ಆರ್ಕ್ಟಿಕ್ ಹೋಮ್ ಇನ್ ದಿ ವೇದಾಸ್' ಕೃತಿಯಲ್ಲಿ ಆರ್ಯನ್ನರ ಮೂಲಸ್ಥಾನ ಆರ್ಕ್ಟಿಕ್ ಪ್ರದೇಶವೆಂದು ಪ್ರತಿಪಾದಿಸಿದ್ದಾರೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಸಿಂಧೂ ಕಣಿವೆ ನಾಗರಿಕತೆಯ ಜನರು ಉಬ್ಬರವಿಳಿತದ ಬಗ್ಗೆ ತಿಳಿದಿದ್ದರು ಎಂಬುದಕ್ಕೆ ಈ ಕೆಳಗಿನ ಯಾವ ತಾಣವು ಪುರಾವೆಯನ್ನು ನೀಡಿದೆ?",
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಪ್ರಾಚೀನ ಪಾಂಡ್ಯ ರಾಜವಂಶದ ರಾಜ್ಯ ಲಾಂಛನ ಯಾವುದು?",
     "o": [
-      "ಲೋಥಾಲ್",
-      "ಸೂಕ್ತಜಂಡರ್",
-      "ಸುರ್ಕೋಟ್ಟಾ",
-      "ಕಾಲಿಬಂಗನ್"
+      "ಸೂರ್ಯ",
+      "ಮೀನು",
+      "ವ್ಯಾಘ್ರ",
+      "ಬಿಲ್ಲು ಮತ್ತು ಬಾಣ"
     ],
-    "a": 0,
-    "e": "Lothal featured a massive dockyard, indicating that the Indus Valley people had advanced knowledge of tides and maritime trade."
+    "a": 1,
+    "e": "ಸಂಗಮ್ ಯುಗದ ಪ್ರಾಚೀನ ಪಾಂಡ್ಯ ರಾಜವಂಶದ ರಾಜ ಲಾಂಛನ ಮೀನು (ಜೋಡಿ ಮೀನುಗಳು) ಆಗಿತ್ತು. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಕೆಳಗಿನ ಯಾವ ಹಂತಗಳಲ್ಲಿ, ಮಾನವರು ಆಹಾರ ಸಂಗ್ರಹಿಸುವ ಹಂತದಿಂದ ಆಹಾರವನ್ನು ಉತ್ಪಾದಿಸುವ ಹಂತಕ್ಕೆ ಹೋದರು?",
+    "q": "ವೈದಿಕ ಆಚರಣೆಗಳ ಪ್ರಕಾರ, ಯಜ್ಞದ ಹವಿಸ್ಸು ಮತ್ತು ಪ್ರಾರ್ಥನೆಗಳನ್ನು ದೇವತೆಗಳಿಗೆ ತಲುಪಿಸುವ ದೈವಿಕ ಸಂದೇಶವಾಹಕ ಯಾರು?",
     "o": [
+      "ಇಂದ್ರ",
+      "ವರುಣ",
+      "ಅಗ್ನಿ",
+      "ಸೋಮ"
+    ],
+    "a": 2,
+    "e": "ವೈದಿಕ ಸಂಪ್ರದಾಯದಲ್ಲಿ ಅಗ್ನಿಯನ್ನು ಮಾನವರು ಮತ್ತು ದೇವತೆಗಳ ನಡುವಿನ ಮಧ್ಯವರ್ತಿ ಹಾಗೂ ದೈವಿಕ ಸಂದೇಶವಾಹಕನೆಂದು ಪರಿಗಣಿಸಲಾಗಿದೆ. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ಸಿಂಧೂ ಕಣಿವೆ ನಾಗರಿಕತೆಯ ಜನರು ಉಬ್ಬರವಿಳಿತದ ಬಗ್ಗೆ ತಿಳಿದಿದ್ದರು ಎಂಬುದಕ್ಕೆ ಯಾವ ತಾಣವು ಪುರಾವೆ ನೀಡಿದೆ?",
+    "o": [
+      "ಕಾಲಿಬಂಗನ್",
+      "ಸುರ್ಕೋಟಡಾ",
+      "ಲೋಥಾಲ್",
+      "ಸುಕ್ತಾಜೆಂಡೋರ್"
+    ],
+    "a": 2,
+    "e": "ಗುಜರಾತ್‌ನ ಲೋಥಾಲ್‌ನಲ್ಲಿ ಪತ್ತೆಯಾದ ಬೃಹತ್ ಹಡಗುಕಟ್ಟೆಯು ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಜನರಿಗೆ ಸಮುದ್ರದ ಉಬ್ಬರವಿಳಿತಗಳ ಜ್ಞಾನವಿತ್ತೆಂದು ಸಾಬೀತುಪಡಿಸುತ್ತದೆ. https://ncert.nic.in/textbook.php"
+  },
+  {
+    "q": "ಕೆಳಗಿನ ಯಾವ ಹಂತದಲ್ಲಿ ಮಾನವರು ಆಹಾರ ಸಂಗ್ರಾಹಕರ ಹಂತದಿಂದ ಆಹಾರ ಉತ್ಪಾದಕರ ಹಂತಕ್ಕೆ ಪರಿವರ್ತನೆಗೊಂಡರು?",
+    "o": [
+      "ಪ್ಯಾಲಿಯೊಲಿಥಿಕ್ ಯುಗ",
       "ಮೆಸೊಲಿಥಿಕ್ ಯುಗ",
       "ನವಶಿಲಾಯುಗ",
-      "ಚಾಲ್ಗೊಲಿಥಿಕ್ ಯುಗ",
-      "ಪ್ಯಾಲಿಯೊಲಿಥಿಕ್ ಯುಗ"
+      "ಚಾಲ್ಕೊಲಿಥಿಕ್ ಯುಗ"
     ],
-    "a": 1,
-    "e": "During the Neolithic period, humans transitioned from food gatherers to food producers through agriculture and domestication."
+    "a": 2,
+    "e": "ನವಶಿಲಾಯುಗದಲ್ಲಿ (Neolithic Age) ಮಾನವರು ಕೃಷಿ ಮತ್ತು ಪಶುಸಂಗೋಪನೆಯನ್ನು ಆರಂಭಿಸುವ ಮೂಲಕ ಆಹಾರ ಉತ್ಪಾದಕರಾದರು. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "'ಮಿಲಿಂದಾ ಪನ್ದಾ' ಅನ್ನು ನೀವು ಹೇಗೆ ವ್ಯಾಖ್ಯಾನಿಸುತ್ತೀರಿ?",
+    "q": "'ಮಿಲಿಂದ ಪನ್ಹ' (Milinda Panha) ಎಂದರೇನು?",
     "o": [
-      "ಬೌದ್ಧ ಪಠ್ಯ",
+      "ಕಲೆಯ ಬೌದ್ಧ ಮಾದರಿ",
       "ಬೌದ್ಧ ಸ್ಥಳ",
-      "ಬುದ್ಧನ ಹೆಸರುಗಳಲ್ಲಿ ಒಂದು",
-      "ಕಲೆಯ ಬೌದ್ಧ ಮಾದರಿ"
+      "ಬೌದ್ಧ ಪಠ್ಯ",
+      "ಬುದ್ಧನ ಹೆಸರುಗಳಲ್ಲಿ ಒಂದು"
     ],
-    "a": 0,
-    "e": "Milinda Panha is an important Buddhist text containing a dialogue between King Menander and the sage Nagasena."
+    "a": 2,
+    "e": "ಮಿಲಿಂದ ಪನ್ಹ ಒಂದು ಪ್ರಮುಖ ಬೌದ್ಧ ಪಠ್ಯವಾಗಿದ್ದು, ಇದರಲ್ಲಿ ಇಂಡೋ-ಗ್ರೀಕ್ ದೊರೆ ಮಿನಾಂಡರ್ ಮತ್ತು ಬೌದ್ಧ ಭಿಕ್ಷು ನಾಗಸೇನರ ನಡುವಿನ ಸಂವಾದವಿದೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಕೆಳಗಿನ ಯಾವ ದೇಶದಲ್ಲಿ, ಅಂತರಾಷ್ಟ್ರೀಯ ಅಕ್ಕಿ ಸಂಶೋಧನಾ ಕೇಂದ್ರವಿದೆ?",
+    "q": "ಕೆಳಗಿನ ಯಾವ ದೇಶದಲ್ಲಿ ಅಂತಾರಾಷ್ಟ್ರೀಯ ಅಕ್ಕಿ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ (IRRI) ಇದೆ?",
     "o": [
-      "ಮಲೇಷ್ಯಾ",
+      "ಇಂಡೋನೇಷ್ಯಾ",
       "ಫಿಲಿಪೈನ್ಸ್",
-      "ಥೈಲ್ಯಾಂಡ್",
-      "ಇಂಡೋನೇಷ್ಯಾ"
+      "ಮಲೇಷ್ಯಾ",
+      "ಥೈಲ್ಯಾಂಡ್"
     ],
     "a": 1,
-    "e": "The International Rice Research Institute (IRRI) is headquartered in the Philippines."
+    "e": "ಅಂತಾರಾಷ್ಟ್ರೀಯ ಅಕ್ಕಿ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆಯ (IRRI) ಪ್ರಧಾನ ಕಛೇರಿಯು ಫಿಲಿಪೈನ್ಸ್‌ನ ಲಾಸ್ ಬಾನೋಸ್‌ನಲ್ಲಿದೆ. https://www.irri.org/"
   },
   {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ದೇಶಗಳ ನಡುವಿನ ವ್ಯಾಪಾರಕ್ಕೆ ಪ್ರಾಥಮಿಕ ಕಾರಣ ಯಾವುದು?",
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ದೇಶಗಳ ನಡುವಿನ ಅಂತಾರಾಷ್ಟ್ರೀಯ ವ್ಯಾಪಾರಕ್ಕೆ ಪ್ರಾಥಮಿಕ ಕಾರಣ ಯಾವುದು?",
     "o": [
-      "ರಾಷ್ಟ್ರಗಳ ನಡುವೆ ಬೆಲೆ ವ್ಯತ್ಯಾಸಗಳ ಅಸ್ತಿತ್ವ",
-      "ಸಾರಿಗೆ ಮತ್ತು ಸಂವಹನದ ಹೆಚ್ಚಳ",
+      "ಹಿಂದಿನ ವಸಾಹತುಗಳಿಂದ ಹೊಸ ರಾಷ್ಟ್ರಗಳ ಸೃಷ್ಟಿ",
       "ಸರ್ಕಾರಗಳಿಗೆ ಹೆಚ್ಚಿದ ಹಣದ ಅಗತ್ಯತೆ",
-      "ಹಿಂದಿನ ವಸಾಹತುಗಳಿಂದ ಹೊಸ ರಾಷ್ಟ್ರಗಳ ಸೃಷ್ಟಿ"
+      "ರಾಷ್ಟ್ರಗಳ ನಡುವೆ ಬೆಲೆ ಮತ್ತು ಉತ್ಪಾದನಾ ವೆಚ್ಚದ ವ್ಯತ್ಯಾಸಗಳು",
+      "ಸಾರಿಗೆ ಮತ್ತು ಸಂವಹನದ ಹೆಚ್ಚಳ"
     ],
-    "a": 0,
-    "e": "International trade primarily occurs due to differences in production costs, resource endowments, and price variations across nations."
+    "a": 2,
+    "e": "ಸಂಪನ್ಮೂಲಗಳ ಲಭ್ಯತೆ ಮತ್ತು ಉತ್ಪಾದನಾ ವೆಚ್ಚದ ವ್ಯತ್ಯಾಸದಿಂದಾಗಿ ರಾಷ್ಟ್ರಗಳ ನಡುವೆ ಸರಕುಗಳ ಬೆಲೆಯಲ್ಲಿ ವ್ಯತ್ಯಾಸ ಉಂಟಾಗಿ ವ್ಯಾಪಾರ ನಡೆಯುತ್ತದೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಸಮಿತಿಗಳಿಂದ ನೇರ ತೆರಿಗೆಯನ್ನು ಪರಿಚಯಿಸಲಾಯಿತು?",
+    "q": "ಕಾರ್ಮಿಕರು ಒಂದು ಕೆಲಸವನ್ನು ಬಿಟ್ಟು ಇನ್ನೊಂದು ಕೆಲಸಕ್ಕೆ ಸೇರುವ ಮಧ್ಯಂತರ ಅವಧಿಯಲ್ಲಿ ಉಂಟಾಗುವ ನಿರುದ್ಯೋಗ ಯಾವುದು?",
     "o": [
-      "ವಾಂಚೂ",
-      "ರಾಜಾ ಚೆಲ್ಲಯ್ಯ",
-      "ವಿಜಯ್ ಭಾಸ್ಕರ್",
-      "ರಂಗರಾಜನ್"
-    ],
-    "a": 0,
-    "e": "The Wanchoo Committee gave comprehensive recommendations regarding direct taxes and curbing tax evasion in India."
-  },
-  {
-    "q": "ಕಾರ್ಮಿಕರು ಒಂದು ಕೆಲಸದಿಂದ ಇನ್ನೊಂದು ಕೆಲಸಕ್ಕೆ ಹೋದಾಗ ಉಂಟಾಗುವ ನಿರುದ್ಯೋಗಕ್ಕೆ ಏನು ಹೆಸರಿಡುತ್ತಾರೆ?",
-    "o": [
-      "Seasonal unemployment",
       "Technological unemployment",
       "Cyclical unemployment",
+      "Seasonal unemployment",
       "Frictional unemployment"
     ],
     "a": 3,
-    "e": "Frictional unemployment occurs when workers are temporarily transitioning between jobs or searching for new employment."
+    "e": "ಕಾರ್ಮಿಕರು ಒಂದು ಉದ್ಯೋಗದಿಂದ ಮತ್ತೊಂದು ಉದ್ಯೋಗಕ್ಕೆ ಬದಲಾಗುವಾಗ ತಾತ್ಕಾಲಿಕವಾಗಿ ಉಂಟಾಗುವ ನಿರುದ್ಯೋಗವನ್ನು ಘರ್ಷಣಾತ್ಮಕ ನಿರುದ್ಯೋಗ (Frictional unemployment) ಎನ್ನುತ್ತಾರೆ. https://www.britannica.com/money/frictional-unemployment"
   },
   {
-    "q": "FSSAI ನ ಪ್ರಧಾನ ಕಛೇರಿ ಎಲ್ಲಿದೆ?",
+    "q": "ಭಾರತೀಯ ಆಹಾರ ಸುರಕ್ಷತೆ ಮತ್ತು ಗುಣಮಟ್ಟ ಪ್ರಾಧಿಕಾರದ (FSSAI) ಪ್ರಧಾನ ಕಛೇರಿ ಎಲ್ಲಿದೆ?",
     "o": [
-      "ದೆಹಲಿ",
       "ಮುಂಬೈ",
-      "ಕೋಲ್ಕತ್ತಾ",
-      "ಬೆಂಗಳೂರು"
+      "ಬೆಂಗಳೂರು",
+      "ನವದೆಹಲಿ",
+      "ಕೋಲ್ಕತ್ತಾ"
     ],
-    "a": 0,
-    "e": "The Food Safety and Standards Authority of India (FSSAI) has its headquarters in New Delhi."
+    "a": 2,
+    "e": "ಭಾರತೀಯ ಆಹಾರ ಸುರಕ್ಷತೆ ಮತ್ತು ಗುಣಮಟ್ಟ ಪ್ರಾಧಿಕಾರದ (FSSAI) ಪ್ರಧಾನ ಕಛೇರಿಯು ನವದೆಹಲಿಯಲ್ಲಿದೆ. https://fssai.gov.in/"
   },
   {
-    "q": "CPI (Consumer Price Index) ನ ಮೂಲ ವರ್ಷ ಯಾವುದು?",
+    "q": "ಭಾರತದಲ್ಲಿ ಗ್ರಾಹಕ ಬೆಲೆ ಸೂಚ್ಯಂಕದ (CPI) ಪ್ರಸ್ತುತ ಮೂಲ ವರ್ಷ ಯಾವುದು?",
     "o": [
+      "2013",
       "2011",
       "2012",
-      "2013",
       "2006"
     ],
-    "a": 1,
-    "e": "The base year currently used for calculating the Consumer Price Index (CPI) in India is 2012."
-  },
-  {
-    "q": "ಪಿಎಂ-ಜನ್ ಆರೋಗ್ಯ ಯೋಜನೆ (PM-Jan Aarogya Yojna) ಅಡಿಯಲ್ಲಿ ಒದಗಿಸಲಾದ ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ಗರಿಷ್ಠ ಕವರೇಜ್ ಎಷ್ಟು?",
-    "o": [
-      "3 ಲಕ್ಷಗಳು",
-      "2.5 ಲಕ್ಷಗಳು",
-      "5 ಲಕ್ಷಗಳು",
-      "10 ಲಕ್ಷಗಳು"
-    ],
     "a": 2,
-    "e": "Ayushman Bharat PM-JAY provides health insurance coverage of up to 5 lakhs per family per year."
+    "e": "ಭಾರತದಲ್ಲಿ ಅಖಿಲ ಭಾರತ ಗ್ರಾಹಕ ಬೆಲೆ ಸೂಚ್ಯಂಕವನ್ನು (CPI) ಲೆಕ್ಕಹಾಕಲು 2012 ಅನ್ನು ಮೂಲ ವರ್ಷವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ. https://mospi.gov.in/"
   },
   {
-    "q": "ವಿಶ್ವದ ಅತಿ ದೊಡ್ಡ ರಸ್ತೆ ಜಾಲವನ್ನು ಹೊಂದಿರುವ ದೇಶ ಯಾವುದು?",
+    "q": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಪಿಎಂ-ಜನ್ ಆರೋಗ್ಯ ಯೋಜನೆ (PM-JAY) ಅಡಿಯಲ್ಲಿ ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ವಾರ್ಷಿಕ ಗರಿಷ್ಠ ಆರೋಗ್ಯ ವಿಮಾ ಕವರೇಜ್ ಎಷ್ಟು?",
     "o": [
-      "ಭಾರತ",
-      "USA",
-      "ಯುರೋಪಿಯನ್ ಯೂನಿಯನ್",
-      "ಚೀನಾ"
+      "10 ಲಕ್ಷ ರೂಪಾಯಿಗಳು",
+      "5 ಲಕ್ಷ ರೂಪಾಯಿಗಳು",
+      "3 ಲಕ್ಷ ರೂಪಾಯಿಗಳು",
+      "2.5 ಲಕ್ಷ ರೂಪಾಯಿಗಳು"
     ],
     "a": 1,
-    "e": "The United States possesses the largest road network in the world, followed closely by India and China."
+    "e": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಪಿಎಂ-ಜನ್ ಆರೋಗ್ಯ ಯೋಜನೆಯು ಅರ್ಹ ಕುಟುಂಬಗಳಿಗೆ ವಾರ್ಷಿಕ 5 ಲಕ್ಷ ರೂಪಾಯಿಗಳವರೆಗೆ ಉಚಿತ ಆರೋಗ್ಯ ವಿಮಾ ರಕ್ಷಣೆ ನೀಡುತ್ತದೆ. https://nha.gov.in/PM-JAY"
   },
   {
-    "q": "''ಪಂಬನ್ ರೈಲ್ವೆ ಸೇತುವೆ\" ಎಲ್ಲಿದೆ?",
+    "q": "'ಪಂಬನ್ ರೈಲ್ವೆ ಸೇತುವೆ' ಎಲ್ಲಿದೆ?",
     "o": [
-      "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು",
       "ಪೂರ್ವ ಘಟ್ಟಗಳು",
       "ಪಾಕ್ ಜಲಸಂಧಿ",
-      "ಶಿವಾಲೀಕ್ ಶ್ರೇಣಿ"
+      "ಶಿವಾಲಿಕ್ ಶ್ರೇಣಿ",
+      "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು"
     ],
-    "a": 2,
-    "e": "The Pamban Bridge connects the mainland of India to the island town of Rameswaram across the Palk Strait."
+    "a": 1,
+    "e": "ಪಂಬನ್ ರೈಲ್ವೆ ಸೇತುವೆಯು ಪಾಕ್ ಜಲಸಂಧಿಯ ಮೂಲಕ ತಮಿಳುನಾಡಿನ ಮುಖ್ಯ ಭೂಭಾಗವನ್ನು ರಾಮೇಶ್ವರಂ ದ್ವೀಪದೊಂದಿಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ. https://indianrailways.gov.in/"
   },
   {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಭಾರತದ ಅತಿ ದೊಡ್ಡ ಆಮದು ಸರಕು?",
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಮೌಲ್ಯದ ಆಧಾರದಲ್ಲಿ ಭಾರತದ ಅತಿ ದೊಡ್ಡ ಆಮದು ಸರಕಾಗಿದೆ?",
     "o": [
+      "ಪಾಮ್ ಆಯಿಲ್",
       "ಚಿನ್ನ",
       "ಕಚ್ಚಾ ತೈಲ",
-      "ವಜ್ರಗಳು",
-      "ಪಾಮ್ ಆಯಿಲ್"
+      "ವಜ್ರಗಳು"
     ],
-    "a": 1,
-    "e": "Crude oil is the largest imported commodity by value into India to meet its massive energy demands."
+    "a": 2,
+    "e": "ದೇಶದ ಇಂಧನ ಅಗತ್ಯಗಳನ್ನು ಪೂರೈಸಲು ಆಮದು ಮಾಡಿಕೊಳ್ಳುವ ಕಚ್ಚಾ ತೈಲವು (Crude oil) ಭಾರತದ ಅತಿ ದೊಡ್ಡ ಆಮದು ಸರಕಾಗಿದೆ. https://commerce.gov.in/"
   },
   {
-    "q": "What will be the effect of decrease in demand and increase in supply on equilibrium price?",
+    "q": "What will be the effect of a decrease in demand and an increase in supply on equilibrium price?",
     "o": [
+      "ಸಮತೋಲನ ಬೆಲೆ ಸ್ಥಿರವಾಗಿರುತ್ತದೆ",
       "ಸಮತೋಲನ ಬೆಲೆ ಹೆಚ್ಚಾಗುತ್ತದೆ",
       "ಸಮತೋಲನ ಬೆಲೆ ಕುಸಿಯುತ್ತದೆ",
-      "ಸಮತೋಲನ ಬೆಲೆ ಸ್ಥಿರವಾಗಿರುತ್ತದೆ",
-      "ಕೆಲವೊಮ್ಮೆ ಬೆಲೆ ಹೆಚ್ಚಾಗುತ್ತದೆ ಮತ್ತು ಕೆಲವೊಮ್ಮೆ ಅದು ಕುಸಿಯುತ್ತದೆ"
+      "ಕೆಲವೊಮ್ಮೆ ಹೆಚ್ಚಾಗುತ್ತದೆ ಮತ್ತು ಕೆಲವೊಮ್ಮೆ ಕುಸಿಯುತ್ತದೆ"
     ],
-    "a": 1,
-    "e": "A decrease in demand coupled with an increase in supply invariably drives down the equilibrium price in a market."
+    "a": 2,
+    "e": "ಬೇಡಿಕೆ ಕಡಿಮೆಯಾಗಿ ಪೂರೈಕೆ ಹೆಚ್ಚಾದಾಗ ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಸರಕುಗಳ ಹೆಚ್ಚುವರಿ ಉಂಟಾಗಿ ಸಮತೋಲನ ಬೆಲೆ ಖಚಿತವಾಗಿ ಕುಸಿಯುತ್ತದೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "Amnesty International ಈ ಕೆಳಗಿನ ಯಾವುದಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ?",
+    "q": "Amnesty International ಈ ಕೆಳಗಿನ ಯಾವ ಕ್ಷೇತ್ರಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ?",
     "o": [
-      "Cultural Heritage Protection",
       "Forest Conservation",
       "Human Rights",
+      "Cultural Heritage Protection",
       "Animal Rights"
     ],
-    "a": 2,
-    "e": "Amnesty International is a global non-governmental organization focused on campaigning for human rights."
+    "a": 1,
+    "e": "ಅಮ್ನೆಸ್ಟಿ ಇಂಟರ್‌ನ್ಯಾಷನಲ್ ಜಾಗತಿಕ ಮಟ್ಟದಲ್ಲಿ ಮಾನವ ಹಕ್ಕುಗಳ ರಕ್ಷಣೆಗಾಗಿ ಕೆಲಸ ಮಾಡುವ ಅಂತಾರಾಷ್ಟ್ರೀಯ ಸರ್ಕಾರೇತರ ಸಂಸ್ಥೆಯಾಗಿದೆ. https://www.amnesty.org/"
   },
   {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಗೋಬರ್ ಅನಿಲದಲ್ಲಿ ಹೇರಳವಾಗಿದೆ?",
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಗೋಬರ್ ಅನಿಲದಲ್ಲಿ (Biogas) ಅತ್ಯಧಿಕ ಪ್ರಮಾಣದಲ್ಲಿದೆ?",
     "o": [
-      "ಇಂಗಾಲದ ಡೈಆಕ್ಸೆಡ್",
       "ಆಮ್ಲಜನಕ",
       "ಜಲಜನಕ",
-      "ಮೀಥೇನ್"
-    ],
-    "a": 3,
-    "e": "Biogas or gobar gas primarily consists of methane, which is a combustible and clean energy source."
-  },
-  {
-    "q": "ಚಂದ್ರನ ಮೇಲೆ ಇಳಿದ ಎರಡನೇ ವ್ಯಕ್ತಿ ಯಾರು?",
-    "o": [
-      "ಯೂರಿ ಗಗಾರಿನ್",
-      "ಬಜ್ ಆಕ್ಟಿನ್",
-      "ನೀಲ್ ಅರ್ಮ್ ಸ್ಟ್ರಾಂಗ್",
-      "ಮೈಕೆಲ್ ಕಾಲಿನ್ಸ್"
-    ],
-    "a": 1,
-    "e": "Buzz Aldrin was the second person to walk on the Moon following Neil Armstrong during the Apollo 11 mission."
-  },
-  {
-    "q": "ವಿಶ್ವದ ಮೊದಲ ಮಹಿಳಾ ಪ್ರಧಾನಿ ಯಾರು?",
-    "o": [
-      "ಶ್ರೀಮತಿ. ಇಂದಿರಾ ಗಾಂಧಿ",
-      "ಶ್ರೀಮತಿ. ಬೆನಜೀರ್ ಭುಟ್ಟೂ",
-      "ಶ್ರೀಮತಿ. ಸಿರಿಮಾವೋ ಬಂಡಾರನಾಯಕ",
-      "ಶ್ರೀಮತಿ. ಸರೋಜಿನಿ ನಾಯ್ಡು"
+      "ಮೀಥೇನ್",
+      "ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್"
     ],
     "a": 2,
-    "e": "Sirimavo Bandaranaike of Sri Lanka became the world's first female prime minister in 1960."
+    "e": "ಜೈವಿಕ ಅನಿಲ ಅಥವಾ ಗೋಬರ್ ಅನಿಲವು ಸುಮಾರು 50-75% ರಷ್ಟು ಮೀಥೇನ್ ಅನಿಲವನ್ನು ಪ್ರಮುಖ ಘಟಕವಾಗಿ ಹೊಂದಿರುತ್ತದೆ. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ದೇಶವು ಸಾರ್ಕ್‌ನ ಸದಸ್ಯತ್ವ ಹೊಂದಿಲ್ಲ?",
+    "q": "ಚಂದ್ರನ ಮೇಲೆ ಕಾಲಿಟ್ಟ ಎರಡನೇ ವ್ಯಕ್ತಿ ಯಾರು?",
     "o": [
-      "ಭೂತಾನ್",
-      "ಸಿಂಗಾಪುರ",
-      "ನೇಪಾಳ",
-      "ಮಾಲ್ದೀವ್ಸ್"
+      "ನೀಲ್ ಆರ್ಮ್‌ಸ್ಟ್ರಾಂಗ್",
+      "ಮೈಕೆಲ್ ಕಾಲಿನ್ಸ್",
+      "ಬಜ್ ಆಲ್ಡ್ರಿನ್",
+      "ಯೂರಿ ಗಗಾರಿನ್"
     ],
-    "a": 1,
-    "e": "Singapore is located in Southeast Asia and is a member of ASEAN, not SAARC."
+    "a": 2,
+    "e": "1969 ರ ಅಪೋಲೋ 11 ಮಿಷನ್‌ನಲ್ಲಿ ನೀಲ್ ಆರ್ಮ್‌ಸ್ಟ್ರಾಂಗ್ ನಂತರ ಬಜ್ ಆಲ್ಡ್ರಿನ್ ಚಂದ್ರನ ಮೇಲೆ ನಡೆದ ಎರಡನೇ ವ್ಯಕ್ತಿಯಾದರು. https://www.nasa.gov/mission/apollo-11/"
   },
   {
-    "q": "ಕೆಳಗಿನ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಯಾವುದು ಅತ್ಯಂತ ಹಳೆಯದು?",
+    "q": "ವಿಶ್ವದ ಮೊದಲ ಮಹಿಳಾ ಪ್ರಧಾನ ಮಂತ್ರಿ ಯಾರು?",
     "o": [
-      "WHO",
-      "IMF",
-      "FAO",
-      "ILO"
+      "ಶ್ರೀಮತಿ ಇಂದಿರಾ ಗಾಂಧಿ",
+      "ಶ್ರೀಮತಿ ಸರೋಜಿನಿ ನಾಯ್ಡು",
+      "ಶ್ರೀಮತಿ ಸಿರಿಮಾವೋ ಬಂಡಾರನಾಯಕೆ",
+      "ಶ್ರೀಮತಿ ಬೆನಜೀರ್ ಭುಟ್ಟೋ"
+    ],
+    "a": 2,
+    "e": "ಶ್ರೀಲಂಕಾದ ಸಿರಿಮಾವೋ ಬಂಡಾರನಾಯಕೆ ಅವರು 1960 ರಲ್ಲಿ ವಿಶ್ವದ ಮೊದಲ ಮಹಿಳಾ ಪ್ರಧಾನ ಮಂತ್ರಿಯಾಗಿ ಆಯ್ಕೆಯಾದರು. https://www.britannica.com/biography/Sirimavo-Bandaranaike"
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ದೇಶವು ಸಾರ್ಕ್ (SAARC) ಸದಸ್ಯತ್ವವನ್ನು ಹೊಂದಿಲ್ಲ?",
+    "o": [
+      "ನೇಪಾಳ",
+      "ಭೂತಾನ್",
+      "ಮಾಲ್ಡೀವ್ಸ್",
+      "ಸಿಂಗಾಪುರ"
     ],
     "a": 3,
-    "e": "The International Labour Organization (ILO) was established in 1919 under the Treaty of Versailles, making it older than the others."
+    "e": "ಸಿಂಗಾಪುರವು ಆಗ್ನೇಯ ಏಷ್ಯಾದ ದೇಶವಾಗಿದ್ದು ASEAN ಸದಸ್ಯ ರಾಷ್ಟ್ರವಾಗಿದೆ, ದಕ್ಷಿಣ ಏಷ್ಯಾದ SAARC ಒಕ್ಕೂಟದ ಸದಸ್ಯನಲ್ಲ. https://www.saarc-sec.org/"
   },
   {
-    "q": "The \"Nuclear Non-Proliferation Treaty\" came into force in:",
+    "q": "ಕೆಳಗಿನ ಅಂತಾರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಯಾವುದು ಅತ್ಯಂತ ಹಳೆಯದು?",
     "o": [
-      "1967",
-      "1970",
+      "FAO",
+      "IMF",
+      "ILO",
+      "WHO"
+    ],
+    "a": 2,
+    "e": "ಅಂತಾರಾಷ್ಟ್ರೀಯ ಕಾರ್ಮಿಕ ಸಂಸ್ಥೆ (ILO) 1919 ರಲ್ಲಿ ವರ್ಸೈಲ್ಸ್ ಒಪ್ಪಂದದ ಅಡಿಯಲ್ಲಿ ಸ್ಥಾಪನೆಯಾಗಿದ್ದು, ಉಳಿದವುಗಳಿಗಿಂತ ಹಳೆಯದಾಗಿದೆ. https://www.ilo.org/"
+  },
+  {
+    "q": "The Nuclear Non-Proliferation Treaty (NPT) entered into force in which year?",
+    "o": [
       "1974",
-      "1975"
+      "1970",
+      "1975",
+      "1967"
     ],
     "a": 1,
-    "e": "The Nuclear Non-Proliferation Treaty (NPT) officially came into force in March 1970."
+    "e": "The Treaty on the Non-Proliferation of Nuclear Weapons (NPT) officially entered into force on March 5, 1970. https://disarmament.unoda.org/wmd/nuclear/npt/"
   },
   {
     "q": "ಭಾರತದಲ್ಲಿ ಯಾವ ದಿನವನ್ನು 'ಕಾರ್ಗಿಲ್ ವಿಜಯ್ ದಿವಸ್' ಎಂದು ಆಚರಿಸಲಾಗುತ್ತದೆ?",
     "o": [
-      "25 ಜುಲೈ",
       "27 ಜುಲೈ",
+      "26 ಜುಲೈ",
       "28 ಜುಲೈ",
-      "26 ಜುಲೈ"
-    ],
-    "a": 3,
-    "e": "Kargil Vijay Divas is commemorated every year on 26th July to mark India's victory in the 1999 Kargil War."
-  },
-  {
-    "q": "ಇತ್ತೀಚೆಗೆ ಸುದ್ದಿಯಲ್ಲಿ ಕಂಡುಬರುವ 'NPS ವಾತ್ಸಲ್ಯ ಯೋಜನೆ'ಯ ಪ್ರಾಥಮಿಕ ಉದ್ದೇಶವೇನು?",
-    "o": [
-      "ಬುಡಕಟ್ಟು ಕುಟುಂಬಗಳಿಗೆ ಆರೋಗ್ಯ ವಿಮೆಯನ್ನು ಒದಗಿಸಲು",
-      "ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕಾಗಿ ಶಿಕ್ಷಣ ಸಾಲಗಳನ್ನು ನೀಡಲು",
-      "ಪೋಷಕರು ಮತ್ತು ಪೋಷಕರಿಗೆ ತಮ್ಮ ಮಕ್ಕಳ ಭವಿಷ್ಯದ ಆರ್ಥಿಕ ಅಗತ್ಯಗಳಿಗಾಗಿ ಯೋಜಿಸಲು ಸಹಾಯ ಮಾಡಲು",
-      "ಪೋಷಕರ ನಿವೃತ್ತಿಗಾಗಿ ಯೋಜಿಸಲು"
-    ],
-    "a": 2,
-    "e": "NPS Vatsalya scheme enables parents to save and plan for the future financial needs and long-term wealth of their children."
-  },
-  {
-    "q": "ಇತ್ತೀಚೆಗೆ ಸುದ್ದಿಯಲ್ಲಿ ಕಂಡುಬರುವ MSME-TEAM ಉಪಕ್ರಮದ ಪ್ರಾಥಮಿಕ ಗುರಿ ಏನು?",
-    "o": [
-      "MSME ಗಳಿಗೆ ಸಾಲವನ್ನು ಪಡೆಯಲು ಸಹಾಯ ಮಾಡಲು",
-      "MSME ಉದ್ಯೋಗಿಗಳಿಗೆ ತರಬೇತಿ ನೀಡಲು",
-      "MSME ಗಳಿಗೆ ಹೊಸ ಮಾರುಕಟ್ಟೆ ತಂತ್ರಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಲು",
-      "ONDC ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ನಲ್ಲಿ ಐದು ಲಕ್ಷ MSMEಗಳನ್ನು ಆನ್‌ಬೋರ್ಡ್ ಮಾಡಲು"
-    ],
-    "a": 3,
-    "e": "The MSME-TEAM initiative was launched to onboard five lakh MSMEs onto the ONDC platform to boost digital commerce."
-  },
-  {
-    "q": "ಇತ್ತೀಚೆಗೆ, ಯಾವ ಭಾರತೀಯ ರಾಜ್ಯವು ಪ್ರವಾಸಿ ವಾಹನಗಳಿಗೆ ಕಸದ ಚೀಲಗಳನ್ನು ಸಾಗಿಸುವುದನ್ನು ಕಡ್ಡಾಯಗೊಳಿಸಿದೆ?",
-    "o": [
-      "ಉತ್ತರ ಪ್ರದೇಶ",
-      "ಮೇಘಾಲಯ",
-      "ಉತ್ತರಾಖಂಡ",
-      "ಸಿಕ್ಕಿಂ"
+      "25 ಜುಲೈ"
     ],
     "a": 1,
-    "e": "Meghalaya mandated tourist vehicles to carry garbage bags to maintain cleanliness and prevent littering by tourists."
+    "e": "1999 ರ ಕಾರ್ಗಿಲ್ ಯುದ್ಧದಲ್ಲಿ ಪಾಕಿಸ್ತಾನದ ವಿರುದ್ಧ ಭಾರತ ಪಡೆದ ವಿಜಯದ ಸ್ಮರಣಾರ್ಥ ಪ್ರತಿ ವರ್ಷ ಜುಲೈ 26 ರಂದು ಕಾರ್ಗಿಲ್ ವಿಜಯ್ ದಿವಸ್ ಆಚರಿಸಲಾಗುತ್ತದೆ. https://pib.gov.in/"
   },
   {
-    "q": "ಯಾವ ರಾಜ್ಯ ಸರ್ಕಾರ ಇತ್ತೀಚೆಗೆ 'ರಾಜೀವ್ ಗಾಂಧಿ ನಾಗರಿಕ ಅಭಯ ಹಸ್ತಮ್ ಯೋಜನೆ'ಯನ್ನು ಪ್ರಾರಂಭಿಸಿತು?",
+    "q": "ಈ ಕೆಳಗಿನ ಸಂಖ್ಯಾ ಸರಣಿಯಲ್ಲಿ ಖಾಲಿ ಬಿಟ್ಟ ಸಂಖ್ಯೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ: 7, 19, 37, 61, _, 127",
     "o": [
-      "ತಮಿಳು ನಾಡು",
-      "ತೆಲಂಗಾಣ",
-      "ಮಹಾರಾಷ್ಟ್ರ",
-      "ಕೇರಳ"
-    ],
-    "a": 1,
-    "e": "Telangana launched welfare-oriented initiatives aimed at protecting and supporting citizens."
-  },
-  {
-    "q": "ಇತ್ತೀಚೆಗೆ ಸುದ್ದಿಯಲ್ಲಿ ಕಂಡುಬರುವ ಆಡಮ್ಸ್ ಬ್ರಿಡ್ಜ್ ಯಾವ ಎರಡು ಜಲಮೂಲಗಳಿಂದ ಬೇರ್ಪಡಿಸಲಾಗಿದೆ?",
-    "o": [
-      "ಮನ್ನಾರ್ ಕೊಲ್ಲಿ ಮತ್ತು ಪಾಕ್ ಜಲಸಂಧಿ",
-      "ಬಂಗಾಳ ಕೊಲ್ಲಿ ಮತ್ತು ಅರೇಬಿಯನ್ ಸಮುದ್ರ",
-      "ಕೆಂಪು ಸಮುದ್ರ ಮತ್ತು ಏಡೆನ್ ಕೊಲ್ಲಿ",
-      "ಮೆಕ್ಸಿಕೋ ಕೊಲ್ಲಿ ಮತ್ತು ಕೆರಿಬಿಯನ್ ಸಮುದ್ರ"
-    ],
-    "a": 0,
-    "e": "Adam's Bridge (Ram Setu) is a chain of shoals situated between the Gulf of Mannar and the Palk Strait."
-  },
-  {
-    "q": "ಇತ್ತೀಚೆಗೆ, ಕೇಂದ್ರ ಕಲ್ಲಿದ್ದಲು ಮತ್ತು ಗಣಿ ಸಚಿವರು ಯಾವ ನಗರದಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ಭೂಕುಸಿತ ಮುನ್ಸೂಚನೆ ಕೇಂದ್ರವನ್ನು ಉದ್ಘಾಟಿಸಿದರು?",
-    "o": [
-      "ಭೋಪಾಲ್",
-      "ಜೈಪುರ",
-      "ಕೋಲ್ಕತ್ತಾ",
-      "ವಾರಣಾಸಿ"
-    ],
-    "a": 2,
-    "e": "The National Landslide Forecasting Centre was inaugurated in Kolkata by the Ministry of Mines."
-  },
-  {
-    "q": "ಇತ್ತೀಚೆಗೆ ಸುದ್ದಿಯಲ್ಲಿ ಕಂಡುಬಂದ 'MV ಸಮುದ್ರ ಬದಲಾವಣೆ' ಎಂದರೇನು?",
-    "o": [
-      "ವಿಶ್ವದ ಮೊದಲ ಎಲೆಕ್ಟಿಕ್ ದೋಣಿ",
-      "ವಿಶ್ವದ ಅತಿದೊಡ್ಡ ಸರಕು ಹಡಗು",
-      "100% ಹೈಡೋಜನ್ ಇಂಧನದಿಂದ ಚಾಲಿತ ಪ್ರಪಂಚದ ಮೊದಲ ವಾಣಿಜ್ಯ ಪ್ರಯಾಣಿಕ ದೋಣಿ",
-      "ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ."
-    ],
-    "a": 2,
-    "e": "MV Sea Change is recognized as the world's first commercial passenger ferry powered 100% by hydrogen fuel cells."
-  },
-  {
-    "q": "ಇತ್ತೀಚೆಗೆ, ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವ ಎಸ್ ಜೈಶಂಕರ್ ಅವರು ಯಾವ ದೇಶದಲ್ಲಿ ಸ್ನೇಹದ ಸಂಕೇತವಾಗಿ 'ಮೈತ್ರೀ ಉದ್ಯಾನ್' ಹಾಗೂ ಭಾರತದ ಮೊದಲ ಸಾಗರೋತ್ತರ ಜನ್ ಔಷಧಿ ಕೇಂದ್ರವನ್ನು ಉದ್ಘಾಟಿಸಿದರು?",
-    "o": [
-      "ಆಸ್ಟ್ರೇಲಿಯಾ",
-      "ಮಾರಿಷಸ್",
-      "ವಿಯೆಟ್ನಾಂ",
-      "ಸಿಂಗಾಪುರ"
-    ],
-    "a": 1,
-    "e": "External Affairs Minister S. Jaishankar inaugurated Maitri Udyan and an overseas Jana Aushadhi Kendra in Mauritius."
-  },
-  {
-    "q": "2024 ರ ವಿಂಬಲ್ಡನ್ ಟೆನಿಸ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಪುರುಷರ ಸಿಂಗಲ್ ಪ್ರಶಸ್ತಿಯನ್ನು ಯಾರು ಗೆದ್ದರು?",
-    "o": [
-      "ನೊವಾಕ್ ಜೊಕೊವಿಕ್",
-      "ಕಾರ್ಲೋಸ್ ಅಲ್ಕರಾಜ್",
-      "ರೋಜರ್ ಫೆಡರರ್",
-      "ಮ್ಯಾಕ್ಸ್ ಪರ್ಸೆಲ್"
-    ],
-    "a": 1,
-    "e": "Carlos Alcaraz won the men's singles title at the 2024 Wimbledon Championships by defeating Novak Djokovic."
-  },
-  {
-    "q": "ಇತ್ತೀಚೆಗೆ ಸುದ್ದಿಯಲ್ಲಿ ಕಂಡುಬರುವ ಡೆಂಗ್ಯೂ ಯಾವ ರೀತಿಯ ಸೊಳ್ಳೆಗಳಿಂದ ಹರಡುತ್ತದೆ?",
-    "o": [
-      "ಅನಾಫಿಲಿಸ್ ಸೊಳ್ಳೆಗಳು",
-      "Culex ಸೊಳ್ಳೆಗಳು",
-      "ಈಡಿಸ್ ಸೊಳ್ಳೆಗಳು",
-      "Culiseta ಸೊಳ್ಳೆಗಳು"
-    ],
-    "a": 2,
-    "e": "Dengue fever is primarily transmitted to humans through the bites of infected Aedes mosquitoes."
-  },
-  {
-    "q": "ಇತ್ತೀಚೆಗೆ, 15 ನೇ ಕೃಷಿ ನಾಯಕತ್ವ ಪ್ರಶಸ್ತಿಗಳ ಸಮಿತಿಯಿಂದ 2024 ರ ಅತ್ಯುತ್ತಮ ಕೃಷಿ ರಾಜ್ಯ ಪ್ರಶಸ್ತಿಯನ್ನು ಯಾವ ರಾಜ್ಯಕ್ಕೆ ನೀಡಲಾಗಿದೆ?",
-    "o": [
-      "ಗುಜರಾತ್",
-      "ಮಹಾರಾಷ್ಟ್ರ",
-      "ಮಧ್ಯ ಪ್ರದೇಶ",
-      "ಉತ್ತರ ಪ್ರದೇಶ"
-    ],
-    "a": 1,
-    "e": "Maharashtra received the Best Agriculture State Award for 2024 at the 15th Agriculture Leadership Awards."
-  },
-  {
-    "q": "ಈ ಕೆಳಗಿನ ಸರಣಿಯನ್ನು ಖಾಲಿ ಬಿಟ್ಟ ಅಂಕಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ: 7, 19, 37, 61, _, 127",
-    "o": [
-      "91",
       "86",
+      "112",
       "101",
-      "112"
+      "91"
     ],
-    "a": 0,
-    "e": "The pattern involves adding consecutive multiples of 12 (7+12=19, 19+18=37, 37+24=61, 61+30=91, 91+36=127)."
+    "a": 3,
+    "e": "ಸರಣಿಯ ವ್ಯತ್ಯಾಸವು 6 ರ ಗುಣಕಗಳಲ್ಲಿ ಹೆಚ್ಚಾಗುತ್ತದೆ: 7+12=19, 19+18=37, 37+24=61, 61+30=91, ಮತ್ತು 91+36=127. https://www.britannica.com/science/sequence"
   },
   {
-    "q": "A ಯು B ನ ಸಹೋದರಿ C ಯು B ನ ತಾಯಿ D ಯು C ನ ತಂದೆ, E ಯು D ಯ ತಾಯಿ ಹಾಗಿದ್ದಲ್ಲಿ A ಯು D ಗೆ ಏನಾಗಬೇಕು?",
+    "q": "A ಯು B ನ ಸಹೋದರಿ, C ಯು B ನ ತಾಯಿ, D ಯು C ನ ತಂದೆ, E ಯು D ನ ತಾಯಿ ಹಾಗಿದ್ದಲ್ಲಿ A ಯು D ಗೆ ಏನಾಗಬೇಕು?",
     "o": [
-      "ಅಜ್ಜಿ",
-      "ಅಜ್ಜ",
+      "ಮಗಳು",
       "ಮೊಮ್ಮಗಳು",
-      "ಮಗಳು"
+      "ಅಜ್ಜಿ",
+      "ಅಜ್ಜ"
     ],
-    "a": 2,
-    "e": "Since A is B's sister and C is their mother, A is C's daughter. Since D is C's father, A is the granddaughter of D."
+    "a": 1,
+    "e": "A ಯು B ನ ಸಹೋದರಿಯಾದ್ದರಿಂದ C ಯ ಮಗಳಾಗುತ್ತಾಳೆ. D ಯು C ಯ ತಂದೆಯಾದ್ದರಿಂದ A ಯು D ಗೆ ಮೊಮ್ಮಗಳಾಗುತ್ತಾಳೆ. https://www.britannica.com/topic/kinship"
   },
   {
-    "q": "A ಮತ್ತು B ಇಬ್ಬರು ಒಂದು ಕೆಲಸವನ್ನು 10 ದಿನಗಳಲ್ಲಿ ಮಾಡುತ್ತಾರೆ, B ಮತ್ತು C ಇಬ್ಬರು ಅದೇ ಕೆಲಸವನ್ನು 12 ದಿನಗಳಲ್ಲಿ ಮಾಡುತ್ತಾರೆ ಮತ್ತು C ಮತ್ತು A ಅದೇ ಕೆಲಸವನ್ನು 15 ದಿನಗಳಲ್ಲಿ ಮಾಡುತ್ತಾರೆ ಹಾಗಾದರೆ A, B ಮತ್ತು C ಒಟ್ಟುಗೂಡಿ ಅದೇ ಕೆಲಸವನ್ನು ಎಷ್ಟು ದಿನಗಳಲ್ಲಿ ಮುಗಿಸುತ್ತಾರೆ?",
+    "q": "A ಮತ್ತು B ಒಂದು ಕೆಲಸವನ್ನು 10 ದಿನಗಳಲ್ಲಿ, B ಮತ್ತು C 12 ದಿನಗಳಲ್ಲಿ, C ಮತ್ತು A 15 ದಿನಗಳಲ್ಲಿ ಮುಗಿಸಿದರೆ, ಮೂವರೂ ಸೇರಿ ಎಷ್ಟು ದಿನಗಳಲ್ಲಿ ಮುಗಿಸುತ್ತಾರೆ?",
     "o": [
+      "14 ದಿನಗಳು",
       "8 ದಿನಗಳು",
-      "12 ದಿನಗಳು",
       "6 ದಿನಗಳು",
-      "14 ದಿನಗಳು"
+      "12 ದಿನಗಳು"
     ],
-    "a": 2,
-    "e": "Combining the rates gives 2(A+B+C) = 1/10 + 1/12 + 1/15 = 1/4, so (A+B+C)'s 1-day work is 1/8, taking 8 days? Wait, 1/4 divided by 2 is 1/8, so 8 days."
+    "a": 1,
+    "e": "2(A+B+C) ಒಂದು ದಿನದ ಕೆಲಸ = 1/10 + 1/12 + 1/15 = 15/60 = 1/4. ಆದ್ದರಿಂದ (A+B+C) ಒಂದು ದಿನದ ಕೆಲಸ = 1/8, ಅಂದರೆ ಒಟ್ಟು 8 ದಿನಗಳು ಬೇಕು. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ಸಮಾನಾಂತರ ಹಳಿಗಳಲ್ಲಿ ಒಂದೇ ದಿಕ್ಕಿನಲ್ಲಿ ಕ್ರಮವಾಗಿ ಗಂಟೆಗೆ 100 ಕಿ.ಮೀ ಮತ್ತು 37 ಕಿ.ಮೀ ವೇಗದಲ್ಲಿ 400 ಮೀಟರ್ ಮತ್ತು 300 ಮೀಟರ್ ಉದ್ದದ ಎರಡು ರೈಲುಗಳು ಚಲಿಸುತ್ತವೆ. ಹಾಗಾದರೆ ಪರಸ್ಪರ ದಾಟಲು ಅವು ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಎಷ್ಟು?",
+    "q": "ಸಮಾನಾಂತರ ಹಳಿಗಳಲ್ಲಿ ಒಂದೇ ದಿಕ್ಕಿನಲ್ಲಿ 100 km/h ಮತ್ತು 37 km/h ವೇಗದಲ್ಲಿ ಚಲಿಸುವ 400m ಮತ್ತು 300m ಉದ್ದದ ಎರಡು ರೈಲುಗಳು ಪರಸ್ಪರ ದಾಟಲು ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಎಷ್ಟು?",
     "o": [
+      "35 ಸೆಕೆಂಡ್",
       "25 ಸೆಕೆಂಡ್",
       "40 ಸೆಕೆಂಡ್",
-      "30 ಸೆಕೆಂಡ್",
-      "35 ಸೆಕೆಂಡ್"
+      "30 ಸೆಕೆಂಡ್"
     ],
-    "a": 3,
-    "e": "Relative speed = 100 - 37 = 63 km/h = 17.5 m/s. Total distance = 400 + 300 = 700 m. Time = 700 / 17.5 = 40 seconds."
+    "a": 2,
+    "e": "ಸಾಪೇಕ್ಷ ವೇಗ = 100 - 37 = 63 km/h = 17.5 m/s. ಒಟ್ಟು ದೂರ = 400 + 300 = 700 m. ಸಮಯ = 700 / 17.5 = 40 ಸೆಕೆಂಡ್. https://ncert.nic.in/textbook.php"
   },
   {
-    "q": "ತಂದೆಯ ಈಗಿನ ವಯಸ್ಸು ಅವನ ಮಗನ 4 ರಷ್ಟಿದೆ. ಐದು ವರ್ಷಗಳ ಹಿಂದೆ ಅವನ ವಯಸ್ಸು ತನ್ನ ಮಗನ ವಯಸ್ಸಿನ 7 ರಷ್ಟಿದ್ದರೆ, ಮಗನ ಈಗಿನ ವಯಸ್ಸು ಎಷ್ಟು?",
+    "q": "ತಂದೆಯ ಈಗಿನ ವಯಸ್ಸು ಮಗನ ವಯಸ್ಸಿನ 4 ರಷ್ಟಿದೆ. 5 ವರ್ಷಗಳ ಹಿಂದೆ ತಂದೆಯ ವಯಸ್ಸು ಮಗನ ವಯಸ್ಸಿನ 7 ರಷ್ಟಿದ್ದರೆ, ಮಗನ ಈಗಿನ ವಯಸ್ಸು ಎಷ್ಟು?",
     "o": [
-      "10",
-      "20",
       "30",
-      "40"
+      "40",
+      "10",
+      "20"
     ],
-    "a": 0,
-    "e": "Let son's age be x, then father is 4x. Five years ago: 4x - 5 = 7(x - 5) -> 4x - 5 = 7x - 35 -> 3x = 30 -> x = 10."
-  },
-  {
-    "q": "ಎರಡು ರೈಲುಗಳು ಗಂಟೆಗೆ 90 ಕಿ.ಮೀ ವೇಗದಲ್ಲಿ ಚಲಿಸುತ್ತವೆ. ಎರಡೂ ರೈಲುಗಳು ತಮ್ಮ ನಿಗದಿತ ನಿಲ್ದಾಣ ತಲುಪಲು 540 ಕಿ.ಮೀ ಕ್ರಮಿಸಬೇಕು ವಿರುದ್ಧ ದಿಕ್ಕುಗಳಿಂದ ಎರಡು ರೈಲುಗಳು ಬೆಳಗಿನ 8:30 ಗಂಟೆಗೆ ಹೊರಟರೆ ಅವು ಒಂದಕ್ಕೊಂದನ್ನು ಯಾವ ವೇಳೆ ಸಂಧಿಸುತ್ತವೆ?",
-    "o": [
-      "ಮಧ್ಯಾಹ್ನ 3:00 ಗಂಟೆಗೆ",
-      "ಮಧ್ಯಾಹ್ನ 11:30 ಗಂಟೆಗೆ",
-      "ಮಧ್ಯಾಹ್ನ 12:30 ಗಂಟೆಗೆ",
-      "ಮಧ್ಯಾಹ್ನ 2:00 ಗಂಟೆಗೆ"
-    ],
-    "a": 3,
-    "e": "Relative speed = 90 + 90 = 180 km/h. Distance between them is the total distance or they travel towards each other. If they start from opposite ends 540 km apart, time = 540 / 180 = 3 hours from 8:30 AM, which is 11:30 AM."
+    "a": 2,
+    "e": "ಮಗನ ವಯಸ್ಸು x ಆದರೆ ತಂದೆ 4x. 5 ವರ್ಷಗಳ ಹಿಂದೆ: 4x - 5 = 7(x - 5) => 3x = 30 => x = 10 ವರ್ಷಗಳು. https://ncert.nic.in/textbook.php"
   }
 ]
