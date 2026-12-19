@@ -1,47 +1,47 @@
 [
   {
-    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಬೆಳೆಗಳು ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಮುಖ್ಯ ಬೆಳೆಯಾಗಿದ್ದವು?\n1. ಗೋಧಿ\n2. ಅಕ್ಕಿ\n3. ಜೋಳ\n4. ಬಾರ್ಲಿ",
+    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಬೆಳೆಗಳು ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಮುಖ್ಯ ಬೆಳೆಗಳಾಗಿದ್ದವು?\n1. ಗೋಧಿ\n2. ಅಕ್ಕಿ\n3. ಜೋಳ\n4. ಬಾರ್ಲಿ",
     "o": [
       "1 ಮತ್ತು 4",
-      "1, 2, 3",
+      "1, 2, 3 ಮತ್ತು 4",
       "2 ಮತ್ತು 3",
-      "1, 2, 3 ಮತ್ತು 4"
+      "1, 2, 3"
     ],
     "a": 0,
-    "e": "wheat and barley were the primary staple crops cultivated during the Indus Valley Civilization."
+    "e": "ಗೋಧಿ ಮತ್ತು ಬಾರ್ಲಿ ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಮುಖ್ಯ ಬೆಳೆಗಳಾಗಿದ್ದವು; ಬಟಾಣಿ, ಎಳ್ಳು, ಕೆಲವೆಡೆ ಅಕ್ಕಿಯೂ ಇತ್ತು. https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
   },
   {
     "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
     "o": [
-      "ಋಗ್ವದ = ಹೋತ್ರಿ",
-      "ಯಜುರ್ವೇದ = ಅದ್ವರ್ಯ",
-      "ಅಥರ್ವಣ ವೇದ = ಗೋತ್ರ",
-      "ಸಾಮವೇದ = ಉದ್ಧಾತ್ರಿ"
+      "ಯಜುರ್ವೇದ = ಅಧ್ವರ್ಯು",
+      "ಋಗ್ವೇದ = ಹೋತ್ರಿ",
+      "ಅಥರ್ವವೇದ = ಗೋತ್ರ",
+      "ಸಾಮವೇದ = ಉದ್ಗಾತ್ರಿ"
     ],
     "a": 2,
-    "e": "the mismatch lies in Atharvaveda; each Veda was associated with specific ritual priests."
+    "e": "ಋಗ್ವೇದದ ಪುರೋಹಿತ ಹೋತ್ರಿ, ಯಜುರ್ವೇದದ ಅಧ್ವರ್ಯು, ಸಾಮವೇದದ ಉದ್ಗಾತ್ರಿ ಮತ್ತು ಅಥರ್ವವೇದದ ಪುರೋಹಿತ ಬ್ರಹ್ಮ. https://en.wikipedia.org/wiki/Vedic_priesthood"
   },
   {
     "q": "ಭಾರತದ ಪ್ರಾಗೈತಿಹಾಸದ ಪಿತಾಮಹ ಯಾರು?",
     "o": [
-      "ಅಲೆಕ್ಸಾಂಡರ್ ಕನ್ನಿಂಗ್ಹ್ಯಾಮ್",
+      "ಹೆರೊಡೋಟಸ್",
       "ರಾಬರ್ಟ್ ಬ್ರೂಸ್ ಫೂಟ್",
-      "ಹೇರೋಡೋಟಸ್",
-      "ಹೆರಟಸ್ಥಾನೀಸ್"
+      "ಎರಟೋಸ್ಥೆನಿಸ್",
+      "ಅಲೆಕ್ಸಾಂಡರ್ ಕನ್ನಿಂಗ್‌ಹ್ಯಾಮ್"
     ],
     "a": 1,
-    "e": "robert bruce foote discovered the first paleolithic tool in India, earning him this title."
+    "e": "1863 ರಲ್ಲಿ ಪಲ್ಲಾವರಂನಲ್ಲಿ ಮೊದಲ ಹಳೆಯ ಶಿಲಾಯುಗದ ಕೊಡಲಿ ಪತ್ತೆಹಚ್ಚಿದ ರಾಬರ್ಟ್ ಬ್ರೂಸ್ ಫೂಟ್ ಪಿತಾಮಹರು. https://en.wikipedia.org/wiki/Robert_Bruce_Foote"
   },
   {
     "q": "ಶಿಲಾಯುಗಗಳ ನೆಲೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
     "o": [
-      "ಸಂಗನಕಲ್ಲು = ಬಿಜಾಪುರ",
       "ದೈಮಬಾದ್ = ಮಹಾರಾಷ್ಟ್ರ",
       "ಬ್ರಹ್ಮಗಿರಿ = ಚಿತ್ರದುರ್ಗ",
-      "ತೇರದಾಳ = ಬಾಗಲಕೋಟೆ"
+      "ತೇರದಾಳ = ಬಾಗಲಕೋಟೆ",
+      "ಸಂಗನಕಲ್ಲು = ವಿಜಯಪುರ"
     ],
-    "a": 0,
-    "e": "sanganakallu is a neolithic site located in the bellary district, not bijapur."
+    "a": 3,
+    "e": "ಸಂಗನಕಲ್ಲು ಕರ್ನಾಟಕದ ಬಳ್ಳಾರಿ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ, ವಿಜಯಪುರದಲ್ಲಿ ಅಲ್ಲ; ಇದು ನವಶಿಲಾಯುಗದ ಪ್ರಮುಖ ನೆಲೆ. https://en.wikipedia.org/wiki/Sanganakallu"
   },
   {
     "q": "ಸಿಂಧೂ ನಾಗರಿಕತೆ ಈ ಕೆಳಗಿನ ಯಾವ ಯುಗದಲ್ಲಿ ಪ್ರಾರಂಭವಾಯಿತು?",
@@ -52,524 +52,513 @@
       "ಲೋಹ ಯುಗ"
     ],
     "a": 2,
-    "e": "the indus valley civilization is classified primarily as a bronze age civilization."
+    "e": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯು ಕ್ರಿ.ಪೂ. 3300-1300 ಅವಧಿಯಲ್ಲಿ ದಕ್ಷಿಣ ಏಷ್ಯಾದ ಕಂಚಿನ ಯುಗದಲ್ಲಿ ಬೆಳೆಯಿತು. https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
   },
   {
     "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಅವುಗಳ ಸ್ಥಾಪನೆಯಾದ ವರ್ಷದೊಂದಿಗೆ ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
     "o": [
+      "ದ ರಾಯಲ್ ಏಷ್ಯಾಟಿಕ್ ಸೊಸೈಟಿ ಆಫ್ ಬೆಂಗಾಲ್ = 1884",
       "ಭಾರತದ ಪುರಾತತ್ವ ಇಲಾಖೆ = 1861",
-      "ಪ್ರಾಚೀನ ವಸ್ತುಗಳ ಸಂರಕ್ಷಣ ಕಾಯಿದೆ = 1904",
-      "ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ",
-      "ದ ರಾಯಲ್ ಏಷ್ಯಾಟಿಕ್ ಸೊಸೈಟಿ ಆಫ್ ಬೆಂಗಾಲ್ = 1884"
+      "ಪ್ರಾಚೀನ ವಸ್ತುಗಳ ಸಂರಕ್ಷಣಾ ಕಾಯಿದೆ = 1904",
+      "ಭಾರತೀಯ ನಿಧಿ ನಿಕ್ಷೇಪ ಕಾಯಿದೆ = 1878"
     ],
-    "a": 3,
-    "e": "the asiatic society of bengal was founded in 1784 by sir william jones, not 1884."
+    "a": 0,
+    "e": "ರಾಯಲ್ ಏಷ್ಯಾಟಿಕ್ ಸೊಸೈಟಿ ಆಫ್ ಬೆಂಗಾಲ್ ಅನ್ನು ವಿಲಿಯಂ ಜೋನ್ಸ್ 1784 ರಲ್ಲಿ ಕೋಲ್ಕತ್ತಾದಲ್ಲಿ ಸ್ಥಾಪಿಸಿದರು. https://en.wikipedia.org/wiki/The_Asiatic_Society"
   },
   {
-    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆ ಸರಿಯಾಗಿದೆ?\nA) ಹರಪ್ಪ ನೆಲೆಯು ಪಾಕಿಸ್ತಾನದ ಮೌಂಟೇಗೌರಿ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ.\nB) ಹರಪ್ಪ ನದಿಯು ಸಿಂಧೂ ನದಿಯ ಬಲದಂಡೆಯಲ್ಲಿ ನೆಲೆಸಿದೆ",
+    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆ ಸರಿಯಾಗಿದೆ?\nA) ಹರಪ್ಪಾ ನೆಲೆಯು ಪಾಕಿಸ್ತಾನದ ಮಾಂಟ್‌ಗೋಮರಿ (ಸಾಹಿವಾಲ್) ಜಿಲ್ಲೆಯಲ್ಲಿದೆ.\nB) ಹರಪ್ಪಾ ನೆಲೆಯು ಸಿಂಧೂ ನದಿಯ ಬಲದಂಡೆಯಲ್ಲಿ ನೆಲೆಸಿದೆ.",
     "o": [
       "A ಮತ್ತು B ಸರಿ",
+      "B ಮಾತ್ರ ಸರಿ",
       "A ಮತ್ತು B ತಪ್ಪು",
-      "A ಮಾತ್ರ ಸರಿ",
-      "B ಮಾತ್ರ ಸರಿ"
+      "A ಮಾತ್ರ ಸರಿ"
     ],
-    "a": 2,
-    "e": "harappa is located on the left bank of the ravi river in Pakistan's montgomery district."
+    "a": 3,
+    "e": "ಹರಪ್ಪಾ ಪಾಕಿಸ್ತಾನದ ಸಾಹಿವಾಲ್ (ಹಿಂದಿನ ಮಾಂಟ್‌ಗೋಮರಿ) ಜಿಲ್ಲೆಯಲ್ಲಿ ರಾವಿ ನದಿಯ ದಂಡೆಯಲ್ಲಿದೆ. https://en.wikipedia.org/wiki/Harappa"
   },
   {
     "q": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಪೂರ್ವದ ಕಡೆಯ ನೆಲೆ ಯಾವುದು?",
     "o": [
-      "ಸೂಕ್ತ ಜೆಂಡರ್",
-      "ಅಲಂಗೀರ್ ಪುರ್",
+      "ಸುಟ್ಕಜೆಂಡೋರ್",
+      "ಆಲಂಗೀರ್‌ಪುರ್",
       "ದೈಮಾಬಾದ್",
-      "ಮಾಂಡು"
+      "ಮಾಂಡಾ"
     ],
     "a": 1,
-    "e": "alamgirpur on the banks of the hindon river in uttar pradesh is the easternmost site."
+    "e": "ಉತ್ತರ ಪ್ರದೇಶದ ಮೀರತ್ ಜಿಲ್ಲೆಯ ಅಲಂಗೀರ್‌ಪುರ್ ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಅತ್ಯಂತ ಪೂರ್ವದ ನೆಲೆಯಾಗಿದೆ. https://en.wikipedia.org/wiki/Alamgirpur"
   },
   {
     "q": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಪ್ರಮುಖ ನೆಲೆ ಸಂಶೋಧಕರಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
     "o": [
-      "ಚುನೋದರ = ಎನ್.ಜಿ ಮಜುಂದರ್",
-      "ಕಾಲಿ ಬಂಗನ್ = ಜೆ. ಪಿ ಜೋಷ್",
+      "ಬನವಾಲಿ = ಆರ್.ಎಸ್ ಬಿಸ್ತ್",
+      "ಚನ್ಹುದಾರೊ = ಎನ್.ಜಿ ಮಜುಂದರ್",
       "ರೋಪರ್ = ವೈ.ಡಿ ಶರ್ಮಾ",
-      "ಬನವಾಲಿ = ಆರ್.ಎಸ್ ಬಿಸ್ತ್"
+      "ಕಾಲಿಬಂಗನ್ = ಜೆ.ಪಿ. ಜೋಶಿ"
     ],
-    "a": 1,
-    "e": "kalibangan was excavated by amalananda ghosh, b.b. lal, and b.k. thapar."
+    "a": 3,
+    "e": "ಕಾಲಿಬಂಗನ್ ಅನ್ನು ಅಮಲಾನಂದ ಘೋಷ್ ಗುರುತಿಸಿದರು; ಬಿ.ಬಿ. ಲಾಲ್ ಮತ್ತು ಬಿ.ಕೆ. ಥಾಪರ್ ಉತ್ಖನನ ನಡೆಸಿದರು. https://en.wikipedia.org/wiki/Kalibangan"
   },
   {
-    "q": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ದೋಲವೀರ ನೆಲೆಯೂ ಯಾವ ನದಿಯ ದಡದ ಮೇಲೆ ನೆಲೆಸಿದೆ?",
+    "q": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಧೋಲಾವೀರಾ ನೆಲೆಯು ಯಾವ ಹೊಳೆಯ ದಡದ ಮೇಲೆ ನೆಲೆಸಿದೆ?",
     "o": [
-      "ಮನ್ಹೋರ್",
-      "ಸಟ್ಲೆಜ್",
+      "ಪ್ರವರ",
+      "ಮನ್ಹರ್",
       "ರಾವಿ",
-      "ಪ್ರವರ್"
+      "ಸಟ್ಲೆಜ್"
     ],
-    "a": 0,
-    "e": "dholavira is situated between manhar and mansar streams in the kutch district."
+    "a": 1,
+    "e": "ಗುಜರಾತ್‌ನ ಕಛ್‌ನಲ್ಲಿರುವ ಧೋಲಾವೀರಾ ಉತ್ತರದಲ್ಲಿ ಮಾನ್ಸರ್ ಮತ್ತು ದಕ್ಷಿಣದಲ್ಲಿ ಮನ್ಹರ್ ಹೊಳೆಗಳ ನಡುವೆ ಇದೆ. https://en.wikipedia.org/wiki/Dholavira"
   },
   {
     "q": "ಸಿಂಧೂ ನಾಗರಿಕತೆ ಅತ್ಯಂತ ದೊಡ್ಡ ನೆಲೆ ಯಾವುದು?",
     "o": [
-      "ದೋಲವೀರ",
+      "ಧೋಲಾವೀರಾ",
+      "ಹರಪ್ಪಾ",
       "ರಾಖಿಗರಿ",
-      "ಮೆಹೆಂಜೋದರೊ",
-      "ಹರಪ್ಪಾ"
+      "ಮೊಹೆಂಜೊದಾರೊ"
     ],
-    "a": 1,
-    "e": "rakhiggarhi in haryana is recognized as the largest indus valley civilization site."
+    "a": 2,
+    "e": "ಹರಿಯಾಣದ ರಾಖಿಗರಿ (ಸುಮಾರು 350 ಹೆಕ್ಟೇರ್) ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಅತ್ಯಂತ ದೊಡ್ಡ ನೆಲೆ ಎಂದು ಪರಿಗಣಿಸಲಾಗಿದೆ. https://en.wikipedia.org/wiki/Rakhigarhi"
   },
   {
-    "q": "ಸತಿ ಪದ್ಧತಿಯನ್ನು ನೆನಪಿಸುವ ದಂಪತಿಗಳನ್ನು ಒಟ್ಟಾಗಿ ಹೂತಿರುವ ನಿರ್ದೇಶನವು ಯಾವ ಸ್ಥಳದಲ್ಲಿ ಕಂಡುಬಂದಿದೆ?",
+    "q": "ಸತಿ ಪದ್ಧತಿಯನ್ನು ನೆನಪಿಸುವ ದಂಪತಿಗಳನ್ನು ಒಟ್ಟಾಗಿ ಹೂತಿರುವ ನಿದರ್ಶನವು ಯಾವ ಸ್ಥಳದಲ್ಲಿ ಕಂಡುಬಂದಿದೆ?",
     "o": [
+      "ಲೋಥಾಲ್",
       "ರಂಗಪುರ",
-      "ಲೋಥಾಲ್",
-      "ಕಾಲಿಬಂಗಾನ್",
-      "ರೊಪಾರ್"
-    ],
-    "a": 1,
-    "e": "lothal excavation revealed double burials containing a male and female skeleton together."
-  },
-  {
-    "q": "ಪ್ರಾಚೀನ ಕಾಲದ ನದಿಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಪ್ರಸ್ತುತ ಇರುವ ಹೆಸರುಗಳೊಂದಿಗೆ ಈ ಕೆಳಗಿನ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
-    "o": [
-      "ವಿಪಸ = ಜೀಲಂ",
-      "ಪುರುಷ್ಟಿ = ರಾವಿ",
-      "ಆಸ್ಕಿನ = ಚೀನಾಬ್",
-      "ಶತುದ್ರಿ = ಸಟ್ಲೆಜ್"
-    ],
-    "a": 0,
-    "e": "ancient vipasa corresponds to the modern beas river, while jhelum was known as vitasta."
-  },
-  {
-    "q": "ಕನ್ಯಯು ನಿದ್ರಿಸುತ್ತಿದ್ದಾಗ ಅವಳನ್ನು ಅಪಹರಿಸಿಕೊಂಡು ಹೋಗಿ ಮದುವೆ ಆಗುವ ಪ್ರಾಚೀನ ವಿವಾಹವನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತೇವೆ?",
-    "o": [
-      "ಅರ್ಸ ವಿವಾಹ",
-      "ಪೈಶಾಚಿಕ ವಿವಾಹ",
-      "ಅಸುರ ವಿವಾಹ",
-      "ಗಾಂಧರ್ವ ವಿವಾಹ"
-    ],
-    "a": 1,
-    "e": "paishacha vivaha involved abducting or seducing a woman while she was asleep or mentally incapacitated."
-  },
-  {
-    "q": "ವೇದಗಳ ಕಾಲದಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವುದು ಪ್ರಜಾ ಪ್ರತಿನಿಧಿ ಸಭೆ ಆಗಿರಲಿಲ್ಲ?",
-    "o": [
-      "ಸಮಿತಿ",
-      "ಸಭಾ",
-      "ಪರಿಷತ್",
-      "ವಿಧಾತ"
-    ],
-    "a": 2,
-    "e": "parishat was a smaller advisory council of elders or royals, whereas sabha, samiti, and vidatha were general assemblies."
-  },
-  {
-    "q": "ಪ್ರಮುಖ ಜೈನ ತೀರ್ಥಂಕರಗಳ ಚಿಹ್ನೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆ ಆಗಿದೆ?",
-    "o": [
-      "ಪಾಶ್ವನಾಥ = ಜಿಂಕೆ",
-      "ಆದಿನಾಥ = ಎತ್ತು",
-      "ಅಜಿತನಾಥ = ಆನೆ",
-      "ವರ್ಧಮಾನ ಮಹಾವೀರ = ಸಿಂಹ"
-    ],
-    "a": 0,
-    "e": "parshvanatha's symbol is the serpent or snake, while the deer is associated with other figures."
-  },
-  {
-    "q": "ಮಹಾ ವಂಶ ಮತ್ತು ದೀಪ ವಂಶ ಇವು?",
-    "o": [
-      "ಬೌದ್ಧ ಜಾತಕಗಳು",
-      "ಹಿಂದೂ ಪುರಾಣಗಳು",
-      "ಶ್ರೀಲಂಕಾದ ಬೌದ್ಧರ ವೃತ್ತಾಂತಗಳು",
-      "ಜೈನ ಜಾತಕಗಳು"
-    ],
-    "a": 2,
-    "e": "mahavamsa and dipavamsa are historical chronicles written in pali concerning the history of sri lanka and buddhism."
-  },
-  {
-    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಬೌದ್ಧ ಧರ್ಮಕ್ಕೆ ಸಂಬಂಧಿಸಿಲ್ಲ?",
-    "o": [
-      "ಅಷ್ಟಾಂಗ ಮಾರ್ಗಗಳು",
-      "ದ್ವಾದಶಾಂಗಗಳು",
-      "ತ್ರಿಪೀಠಕಗಳು",
-      "ಆರ್ಯ ಸತ್ಯಗಳು"
-    ],
-    "a": 1,
-    "e": "dwadashangas are sacred canonical texts belonging to jainism, whereas the others belong to buddhism."
-  },
-  {
-    "q": "ಬೌದ್ಧ ಸಮ್ಮೇಳನಗಳು ಜರುಗಿದ ಸ್ಥಳಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
-    "o": [
-      "ದ್ವಿತೀಯ ಬೌದ್ಧ ಸಮ್ಮೇಳನ = ವಲ್ಲಬಿ",
-      "ಪ್ರಥಮ ಬೌದ್ಧ ಸಮ್ಮೇಳನ = ರಾಜಗೃಹ",
-      "ತೃತೀಯ ಬೌದ್ಧ ಸಮ್ಮೇಳನ = ಪಾಟಲಿಪುತ್ರ",
-      "ನಾಲ್ಕನೇ ಬೌದ್ಧ ಸಮ್ಮೇಳನ = ಕುಂಡಲಿವನ"
-    ],
-    "a": 0,
-    "e": "the second buddhist council was held at vaishali, not vallabhi."
-  },
-  {
-    "q": "ಅವಂತಿ ಮಹಾಜನಪದದ ರಾಜಧಾನಿ ಯಾವುದು?",
-    "o": [
-      "ತಕ್ಷಶಿಲಾ",
-      "ಉಜ್ಜಯಿನಿ",
-      "ಇಂದ್ರ ಪ್ರಸ್ಥ",
-      "ವಿರಾಟ್ ನಗರ"
-    ],
-    "a": 1,
-    "e": "ujjain or mahishmati served as the capitals of the avanti mahajanapada."
-  },
-  {
-    "q": "ಚಾಲ್ಗೊಲಿಥಿಕ್ ಪುರಾತತ್ತ್ವ ಶಾಸ್ತ್ರದ ಸ್ಥಳವಾದ ಜೋರ್ವೆ ಸಂಸ್ಕೃತಿಯು ಪ್ರಸ್ತುತ ಯಾವ ರಾಜ್ಯದಲ್ಲಿದೆ?",
-    "o": [
-      "ಗುಜರಾತ್",
-      "ಬಿಹಾರ",
-      "ಮಹಾರಾಷ್ಟ್ರ",
-      "ಅಸ್ಸಾಂ"
-    ],
-    "a": 2,
-    "e": "jorwe culture is a chalcolithic archaeological culture primarily located in modern-day maharashtra."
-  },
-  {
-    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಹರಪ್ಪಾ ತಾಣ ಅಫ್ಘಾನಿಸ್ತಾನದಲ್ಲಿದೆ?",
-    "o": [
-      "Shortughai",
-      "Balakot",
-      "Kalibangan",
-      "Nageswar"
-    ],
-    "a": 0,
-    "e": "shortughai is an indus valley trading post established near oxus river in northern afghanistan."
-  },
-  {
-    "q": "ಯಾವ ಹರಪ್ಪಾ ಸ್ಥಳದಲ್ಲಿ 'ಕುದುರೆ'ಯ ಕುರುಹುಗಳು ಕಂಡುಬಂದಿವೆ?",
-    "o": [
-      "ಸುರ್ಕೋಟ್ಟಾ",
-      "ಲೋಥಾಲ್",
       "ಕಾಲಿಬಂಗನ್",
       "ರೋಪರ್"
     ],
     "a": 0,
-    "e": "surkotada is well-known among archaeologists for yielding horse remains at an indus site."
+    "e": "ಗುಜರಾತ್‌ನ ಲೋಥಾಲ್‌ನಲ್ಲಿ ಜೋಡಿ ಸಮಾಧಿಗಳು (twin burials) ಕಂಡುಬಂದಿವೆ; ಇದನ್ನು ಸತಿಗೆ ಹೋಲಿಸುತ್ತಾರೆ. https://en.wikipedia.org/wiki/Lothal"
+  },
+  {
+    "q": "ಪ್ರಾಚೀನ ಕಾಲದ ನದಿಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಪ್ರಸ್ತುತ ಇರುವ ಹೆಸರುಗಳೊಂದಿಗೆ ಈ ಕೆಳಗಿನ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
+    "o": [
+      "ಪರುಷ್ಣಿ = ರಾವಿ",
+      "ಅಸಿಕಿನಿ = ಚೀನಾಬ್",
+      "ಶತುದ್ರಿ = ಸಟ್ಲೆಜ್",
+      "ವಿಪಾಸಾ = ಜೀಲಂ"
+    ],
+    "a": 3,
+    "e": "ಋಗ್ವೇದದ ವಿಪಾಸಾ ನದಿಯ ಪ್ರಸ್ತುತ ಹೆಸರು ಬಿಯಾಸ್; ಜೀಲಂ ನದಿಯ ಪ್ರಾಚೀನ ಹೆಸರು ವಿತಸ್ತಾ ಆಗಿತ್ತು. https://en.wikipedia.org/wiki/Nadistuti_Sukta"
+  },
+  {
+    "q": "ಕನ್ಯೆಯು ನಿದ್ರಿಸುತ್ತಿದ್ದಾಗ ಅವಳನ್ನು ಅಪಹರಿಸಿಕೊಂಡು ಹೋಗಿ ಮದುವೆ ಆಗುವ ಪ್ರಾಚೀನ ವಿವಾಹವನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತೇವೆ?",
+    "o": [
+      "ಆರ್ಷ ವಿವಾಹ",
+      "ಪೈಶಾಚಿಕ ವಿವಾಹ",
+      "ಗಾಂಧರ್ವ ವಿವಾಹ",
+      "ಅಸುರ ವಿವಾಹ"
+    ],
+    "a": 1,
+    "e": "ನಿದ್ರಿಸುತ್ತಿದ್ದ ಅಥವಾ ಅಸಮರ್ಥಳಾದ ಕನ್ಯೆಯನ್ನು ಅಪಹರಿಸಿ ಮದುವೆಯಾಗುವುದನ್ನು ಪೈಶಾಚಿಕ ವಿವಾಹ ಎನ್ನುತ್ತಾರೆ. https://en.wikipedia.org/wiki/Marriage_in_Hinduism"
+  },
+  {
+    "q": "ವೇದಗಳ ಕಾಲದಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವುದು ಪ್ರಜಾ ಪ್ರತಿನಿಧಿ ಸಭೆ ಆಗಿರಲಿಲ್ಲ?",
+    "o": [
+      "ವಿಧಾತ",
+      "ಸಭಾ",
+      "ಪರಿಷತ್",
+      "ಸಮಿತಿ"
+    ],
+    "a": 2,
+    "e": "ವೇದಗಳ ಕಾಲದಲ್ಲಿ ಸಭಾ, ಸಮಿತಿ ಮತ್ತು ವಿಧಾತ ಪ್ರಮುಖ ಬುಡಕಟ್ಟು ಸಭೆಗಳಾಗಿದ್ದವು; ಪರಿಷತ್ ಇರಲಿಲ್ಲ. https://panaceaconcept.in/sabha-samiti-and-vidhata/"
+  },
+  {
+    "q": "ಪ್ರಮುಖ ಜೈನ ತೀರ್ಥಂಕರಗಳ ಚಿಹ್ನೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆ ಆಗಿದೆ?",
+    "o": [
+      "ಆದಿನಾಥ = ಎತ್ತು",
+      "ಪಾರ್ಶ್ವನಾಥ = ಜಿಂಕೆ",
+      "ವರ್ಧಮಾನ ಮಹಾವೀರ = ಸಿಂಹ",
+      "ಅಜಿತನಾಥ = ಆನೆ"
+    ],
+    "a": 1,
+    "e": "23 ನೇ ಜೈನ ತೀರ್ಥಂಕರ ಪಾರ್ಶ್ವನಾಥರ ಚಿಹ್ನೆ ಸರ್ಪ (ಹಾವು), ಜಿಂಕೆ ಅಲ್ಲ. https://en.wikipedia.org/wiki/P%C4%81r%C5%9Bvan%C4%81tha"
+  },
+  {
+    "q": "ಮಹಾ ವಂಶ ಮತ್ತು ದೀಪ ವಂಶ ಇವು?",
+    "o": [
+      "ಶ್ರೀಲಂಕಾದ ಬೌದ್ಧರ ವೃತ್ತಾಂತಗಳು",
+      "ಬೌದ್ಧ ಜಾತಕಗಳು",
+      "ಹಿಂದೂ ಪುರಾಣಗಳು",
+      "ಜೈನ ಜಾತಕಗಳು"
+    ],
+    "a": 0,
+    "e": "ಮಹಾವಂಶ ಮತ್ತು ದೀಪವಂಶ ಶ್ರೀಲಂಕಾದ ಪ್ರಾಚೀನ ಪಾಲಿ ಭಾಷೆಯ ಬೌದ್ಧ ಇತಿಹಾಸ ವೃತ್ತಾಂತಗಳಾಗಿವೆ. https://en.wikipedia.org/wiki/Mah%C4%81va%E1%B9%83sa"
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಬೌದ್ಧ ಧರ್ಮಕ್ಕೆ ಸಂಬಂಧಿಸಿಲ್ಲ?",
+    "o": [
+      "ತ್ರಿಪಿಟಕಗಳು",
+      "ಅಷ್ಟಾಂಗ ಮಾರ್ಗಗಳು",
+      "ಆರ್ಯ ಸತ್ಯಗಳು",
+      "ದ್ವಾದಶಾಂಗಗಳು"
+    ],
+    "a": 3,
+    "e": "ದ್ವಾದಶಾಂಗಗಳು ಜೈನ ಧರ್ಮದ 12 ಆಗಮ ಗ್ರಂಥಗಳಿಗೆ ಸಂಬಂಧಿಸಿವೆ; ಉಳಿದವು ಬೌದ್ಧ ಧರ್ಮದವು. https://www.wisdomlib.org/definition/dvadashanga"
+  },
+  {
+    "q": "ಬೌದ್ಧ ಸಮ್ಮೇಳನಗಳು ಜರುಗಿದ ಸ್ಥಳಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
+    "o": [
+      "ನಾಲ್ಕನೇ ಬೌದ್ಧ ಸಮ್ಮೇಳನ = ಕುಂಡಲವನ",
+      "ಪ್ರಥಮ ಬೌದ್ಧ ಸಮ್ಮೇಳನ = ರಾಜಗೃಹ",
+      "ದ್ವಿತೀಯ ಬೌದ್ಧ ಸಮ್ಮೇಳನ = ವಲ್ಲಭಿ",
+      "ತೃತೀಯ ಬೌದ್ಧ ಸಮ್ಮೇಳನ = ಪಾಟಲಿಪುತ್ರ"
+    ],
+    "a": 2,
+    "e": "ದ್ವಿತೀಯ ಬೌದ್ಧ ಸಮ್ಮೇಳನ ವೈಶಾಲಿಯಲ್ಲಿ ನಡೆಯಿತು, ವಲ್ಲಭಿಯಲ್ಲಲ್ಲ (ವಲ್ಲಭಿ 2 ನೇ ಜೈನ ಸಮ್ಮೇಳನ). https://en.wikipedia.org/wiki/Buddhist_councils"
+  },
+  {
+    "q": "ಅವಂತಿ ಮಹಾಜನಪದದ ರಾಜಧಾನಿ ಯಾವುದು?",
+    "o": [
+      "ಉಜ್ಜಯಿನಿ",
+      "ಇಂದ್ರ ಪ್ರಸ್ಥ",
+      "ವಿರಾಟ್ ನಗರ",
+      "ತಕ್ಷಶಿಲಾ"
+    ],
+    "a": 0,
+    "e": "ಅವಂತಿ ಮಹಾಜನಪದವು ಉತ್ತರದಲ್ಲಿ ಉಜ್ಜಯಿನಿ ಮತ್ತು ದಕ್ಷಿಣದಲ್ಲಿ ಮಾಹಿಷ್ಮತಿ ರಾಜಧಾನಿಗಳನ್ನು ಹೊಂದಿತ್ತು. https://en.wikipedia.org/wiki/Avanti_(ancient_India)"
+  },
+  {
+    "q": "ಚಾಲ್ಕೊಲಿಥಿಕ್ ಪುರಾತತ್ತ್ವ ಶಾಸ್ತ್ರದ ಸ್ಥಳವಾದ ಜೋರ್ವೆ ಸಂಸ್ಕೃತಿಯು ಪ್ರಸ್ತುತ ಯಾವ ರಾಜ್ಯದಲ್ಲಿದೆ?",
+    "o": [
+      "ಬಿಹಾರ",
+      "ಗುಜರಾತ್",
+      "ಅಸ್ಸಾಂ",
+      "ಮಹಾರಾಷ್ಟ್ರ"
+    ],
+    "a": 3,
+    "e": "ಜೋರ್ವೆ ಸಂಸ್ಕೃತಿಯು (ಕ್ರಿ.ಪೂ. 1400-700) ಮಹಾರಾಷ್ಟ್ರದ ಪ್ರಮುಖ ತಾಮ್ರ-ಶಿಲಾಯುಗದ ಸಂಸ್ಕೃತಿಯಾಗಿದೆ. https://en.wikipedia.org/wiki/Jorwe_culture"
+  },
+  {
+    "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಹರಪ್ಪಾ ತಾಣ ಅಫ್ಘಾನಿಸ್ತಾನದಲ್ಲಿದೆ?",
+    "o": [
+      "Nageswar",
+      "Shortughai",
+      "Balakot",
+      "Kalibangan"
+    ],
+    "a": 1,
+    "e": "ಶೋರ್ಟುಗೈ ಅಫ್ಘಾನಿಸ್ತಾನದ ತಖಾರ್ ಪ್ರಾಂತ್ಯದಲ್ಲಿರುವ ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಉತ್ತರದ ವ್ಯಾಪಾರ ನೆಲೆಯಾಗಿದೆ. https://en.wikipedia.org/wiki/Shortugai"
+  },
+  {
+    "q": "ಯಾವ ಹರಪ್ಪಾ ಸ್ಥಳದಲ್ಲಿ 'ಕುದುರೆ'ಯ ಕುರುಹುಗಳು ಕಂಡುಬಂದಿವೆ?",
+    "o": [
+      "ಕಾಲಿಬಂಗನ್",
+      "ರೋಪರ್",
+      "ಸುರ್ಕೋಟಾದಾ",
+      "ಲೋಥಾಲ್"
+    ],
+    "a": 2,
+    "e": "ಗುಜರಾತ್‌ನ ಸುರ್ಕೋಟಾದಾದಲ್ಲಿ ಜೆ.ಪಿ. ಜೋಶಿ ಕುದುರೆಯ ಎಲುಬಿನ ಕುರುಹುಗಳನ್ನು ವರದಿ ಮಾಡಿದ್ದಾರೆ. https://en.wikipedia.org/wiki/Surkotada"
   },
   {
     "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಹರಪ್ಪಾ ನಾಗರಿಕತೆಯ ಅತ್ಯಂತ ವಿಶಿಷ್ಟ ಲಕ್ಷಣವಾಗಿದೆ?",
     "o": [
-      "ಸಮುದಾಯ ಮಾರುಕಟ್ಟೆಗಳು",
       "ನಗರ ಯೋಜನೆ",
       "ವಿದೇಶಿ ವ್ಯಾಪಾರ",
+      "ಸಮುದಾಯ ಮಾರುಕಟ್ಟೆಗಳು",
       "ಫೆಡರಲ್ ಸರ್ಕಾರ"
     ],
-    "a": 1,
-    "e": "grid-based town planning and advanced drainage systems are hallmarks of the harappan civilization."
+    "a": 0,
+    "e": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯು ಸುಸಂಘಟಿತ ನಗರ ಯೋಜನೆ, ಒಳಚರಂಡಿ ವ್ಯವಸ್ಥೆ ಮತ್ತು ಇಟ್ಟಿಗೆಯ ಮನೆಗಳಿಗೆ ಪ್ರಸಿದ್ಧ. https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
   },
   {
     "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಹರಪ್ಪನ್ ನಾಗರಿಕತೆಗೆ ಸಮಕಾಲೀನವಾಗಿದೆ?",
     "o": [
-      "ಗ್ರೀಕ್ ನಾಗರಿಕತೆ",
-      "ಈಜಿಪ್ಟಿನ ನಾಗರಿಕತೆ",
+      "ಕ್ರೀಟ್ ನಾಗರಿಕತೆ",
       "ರೋಮನ್ ನಾಗರಿಕತೆ",
-      "ಕ್ರೀಟ್ ನಾಗರಿಕತೆ"
+      "ಈಜಿಪ್ಟಿನ ನಾಗರಿಕತೆ",
+      "ಗ್ರೀಕ್ ನಾಗರಿಕತೆ"
     ],
-    "a": 1,
-    "e": "ancient egyptian and mesopotamian civilizations flourished concurrently with the indus valley civilization."
+    "a": 2,
+    "e": "ಕಂಚಿನ ಯುಗದ ಹರಪ್ಪಾ ನಾಗರಿಕತೆಯು ಪ್ರಾಚೀನ ಈಜಿಪ್ಟ್ ಮತ್ತು ಮೆಸೊಪೊಟ್ಯಾಮಿಯಾಕ್ಕೆ ಸಮಕಾಲೀನವಾಗಿತ್ತು. https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
   },
   {
     "q": "ಡಾಕ್‌ಯಾರ್ಡ್ ಅನ್ನು ಯಾವ ಪುರಾತತ್ವ ಸ್ಥಳದಿಂದ ಕಂಡುಹಿಡಿಯಲಾಗಿದೆ?",
     "o": [
-      "ಮೊಹೆಂಜೊದಾರೊ",
       "ಲೋಥಾಲ್",
       "ಹರಪ್ಪಾ",
+      "ಮೊಹೆಂಜೊದಾರೊ",
       "ದೈಮಾಬಾದ್"
     ],
-    "a": 1,
-    "e": "lothal features a massive tidal dockyard, indicating extensive maritime trade."
+    "a": 0,
+    "e": "ಗುಜರಾತ್‌ನ ಲೋಥಾಲ್‌ನಲ್ಲಿ ಪ್ರಪಂಚದ ಅತ್ಯಂತ ಪ್ರಾಚೀನ ಡಾಕ್‌ಯಾರ್ಡ್ ಅವಶೇಷಗಳು ಪತ್ತೆಯಾಗಿವೆ. https://en.wikipedia.org/wiki/Lothal"
   },
   {
     "q": "ಅತ್ಯಂತ ಪ್ರಾಚೀನ ವೈದಿಕ ಯುಗದ ಸಂಸ್ಕೃತಿಯ ಮಾಹಿತಿಯನ್ನು ಯಾವ ವೇದವು ಚಿತ್ರಿಸುತ್ತದೆ?",
     "o": [
       "ಯಜುರ್ವೇದ",
-      "ಋಗ್ವದ",
+      "ಅಥರ್ವವೇದ",
       "ಸಾಮವೇದ",
-      "ಅಥರ್ವವೇದ"
+      "ಋಗ್ವೇದ"
     ],
-    "a": 1,
-    "e": "rigveda is the oldest of the four vedas and provides extensive details on early vedic society."
+    "a": 3,
+    "e": "ಋಗ್ವೇದವು ಅತ್ಯಂತ ಪ್ರಾಚೀನ ವೇದವಾಗಿದ್ದು, ಆರಂಭಿಕ ವೈದಿಕ ಯುಗದ ಸಂಸ್ಕೃತಿಯನ್ನು ವಿವರಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Rigveda"
   },
   {
-    "q": "ವೈಶಾಲಿ ಈ ಕೆಳಗಿನ ಯಾವ ಮಹಾಜನಪದಗಳ ರಾಜಧಾನಿಯಾಗಿತ್ತು?",
+    "q": "ವೈಶಾಲಿ ಈ ಕೆಳಗಿನ ಯಾವ ಮಹಾಜನಪದದ ರಾಜಧಾನಿಯಾಗಿತ್ತು?",
     "o": [
-      "ಕೋಸಲ",
-      "ಕಾಶಿ",
+      "ಮಗಧ",
       "ವಜ್ಜಿ",
-      "ಮಗಧ"
-    ],
-    "a": 2,
-    "e": "vaishali served as the capital of the powerful vjjika league or vajjian mahajanapada."
-  },
-  {
-    "q": "ಮಧುರೈಯನ್ನು ವಶಪಡಿಸಿಕೊಂಡು ಮಧುರಾಂತಕ ಮತ್ತು ಮಧುರೈಕೊಂಡ ಎಂಬ ಬಿರುದನ್ನು ಪಡೆದವರು ಯಾರು?",
-    "o": [
-      "ಆದಿತ್ಯ I",
-      "ಪರಾಂತಕ I",
-      "ಪರಾಂತಕ II",
-      "ವಿಜಯಾಲಯ"
+      "ಕೋಸಲ",
+      "ಕಾಶಿ"
     ],
     "a": 1,
-    "e": "parantaka i captured madurai from the pandyas, earning titles like maduraikonda."
+    "e": "ವೈಶಾಲಿಯು ವಜ್ಜಿ ಮಹಾಜನಪದದ ರಾಜಧಾನಿಯಾಗಿತ್ತು; ಇದು ಇಂದಿನ ಬಿಹಾರದಲ್ಲಿದೆ. https://en.wikipedia.org/wiki/Vaishali_(ancient_city)"
+  },
+  {
+    "q": "ಮಧುರೈಯನ್ನು ವಶಪಡಿಸಿಕೊಂಡು 'ಮಧುರೈಕೊಂಡ' ಎಂಬ ಬಿರುದನ್ನು ಪಡೆದ ಚೋಳ ದೊರೆ ಯಾರು?",
+    "o": [
+      "ವಿಜಯಾಲಯ",
+      "ಆದಿತ್ಯ I",
+      "ಪರಾಂತಕ II",
+      "ಪರಾಂತಕ I"
+    ],
+    "a": 3,
+    "e": "ಚೋಳ ರಾಜ ಪರಾಂತಕ I ಮಧುರೈಯನ್ನು ವಶಪಡಿಸಿಕೊಂಡು 'ಮಧುರೈಕೊಂಡ' ಎಂಬ ಬಿರುದು ಪಡೆದರು. https://en.wikipedia.org/wiki/Parantaka_I"
   },
   {
     "q": "ಚಂದ್ರಗುಪ್ತ ಮೌರ್ಯನ ಆಸ್ಥಾನಕ್ಕೆ ಮೆಗಾಸ್ತನೀಸ್ ನನ್ನು ಯಾರು ಕಳುಹಿಸಿದರು?",
     "o": [
       "ಆಂಟಿಯೋಕಸ್",
-      "ಪಾಟ್ಲಮಿ",
       "ಸೆಲ್ಯೂಕಸ್ ನಿಕೇಟರ್",
+      "ಟಾಲೆಮಿ",
       "ಡೈಮಾಕಸ್"
     ],
-    "a": 2,
-    "e": "seleucus nicator dispatched megasthenes as an ambassador to chandragupta maurya's court."
+    "a": 1,
+    "e": "ಗ್ರೀಕ್ ದೊರೆ ಸೆಲ್ಯೂಕಸ್ ನಿಕೇಟರ್ ಮೆಗಾಸ್ತನೀಸ್‌ನನ್ನು ಚಂದ್ರಗುಪ್ತ ಮೌರ್ಯನ ಆಸ್ಥಾನಕ್ಕೆ ಕಳುಹಿಸಿದನು. https://en.wikipedia.org/wiki/Megasthenes"
   },
   {
     "q": "ಕಾಳಿದಾಸನ 'ಮಾಳವಿಕಾಗ್ನಿಮಿತ್ರಂ' ನಾಟಕದ ನಾಯಕನಾದ ಅಗ್ನಿಮಿತ್ರನು ಈ ಕೆಳಗಿನ ಯಾವ ರಾಜವಂಶದ ರಾಜನಾಗಿದ್ದನು?",
     "o": [
-      "ಶುಂಗ",
-      "ಕಣ್ವ",
+      "ಶಾತವಾಹನ",
       "ಮೌರ್ಯ",
-      "ಶಾತವಾಹನ"
+      "ಶುಂಗ",
+      "ಕಣ್ವ"
     ],
-    "a": 0,
-    "e": "agnimitra was a ruler of the sunga dynasty, founded by his father pushyamitra sunga."
+    "a": 2,
+    "e": "ಕಾಳಿದಾಸನ 'ಮಾಳವಿಕಾಗ್ನಿಮಿತ್ರಂ' ನಾಯಕ ಅಗ್ನಿಮಿತ್ರನು ಶುಂಗ ವಂಶದ ಎರಡನೇ ದೊರೆಯಾಗಿದ್ದನು. https://en.wikipedia.org/wiki/Agnimitra"
   },
   {
     "q": "ಬುದ್ಧನಿಗೆ ಈ ಕೆಳಗಿನ ಯಾವ ಮರದ ಕೆಳಗೆ ಜ್ಞಾನೋದಯವಾಯಿತು?",
     "o": [
-      "Ficus benghalensis",
       "Ficus religiosa",
       "Ficus microcarpa",
-      "Ficus elastica"
+      "Ficus elastica",
+      "Ficus benghalensis"
     ],
-    "a": 1,
-    "e": "gautama buddha attained enlightenment under a sacred fig tree, scientifically termed ficus religiosa."
+    "a": 0,
+    "e": "ಗೌತಮ ಬುದ್ಧನಿಗೆ ಬೋಧಗಯಾದಲ್ಲಿ ಅರಳಿ ಮರದ (Ficus religiosa) ಕೆಳಗೆ ಜ್ಞಾನೋದಯವಾಯಿತು. https://en.wikipedia.org/wiki/Bodhi_tree"
   },
   {
     "q": "ಸರಿಸುಮಾರು ಭೂಮಿಯ ವಯಸ್ಸು ಎಷ್ಟು?",
     "o": [
+      "2.5 ಶತಕೋಟಿ ವರ್ಷಗಳು",
       "3.5 ಶತಕೋಟಿ ವರ್ಷಗಳು",
       "4.5 ಶತಕೋಟಿ ವರ್ಷಗಳು",
-      "4 ಶತಕೋಟಿ ವರ್ಷಗಳು",
-      "2.5 ಶತಕೋಟಿ ವರ್ಷಗಳು"
+      "4 ಶತಕೋಟಿ ವರ್ಷಗಳು"
     ],
-    "a": 1,
-    "e": "radiometric dating of meteorite and earth materials estimates the earth's age at roughly 4.5 billion years."
+    "a": 2,
+    "e": "ರೇಡಿಯೋಮೆಟ್ರಿಕ್ ಡೇಟಿಂಗ್ ಪ್ರಕಾರ ಭೂಮಿಯ ಅಂದಾಜು ವಯಸ್ಸು ಸುಮಾರು 4.5 ಶತಕೋಟಿ ವರ್ಷಗಳು. https://www.usgs.gov/publications/geologic-time-age-earth"
   },
   {
     "q": "ಬಿಗ್ ಬ್ಯಾಂಗ್ ಸಿದ್ಧಾಂತವನ್ನು ಪ್ರತಿಪಾದಿಸಿದವರು ಯಾರು?",
     "o": [
-      "ಡಾ. ಅಲೆನ್ ಸುಂಡೆಸ್",
-      "ಅಬ್ಬೆ ಜಾರ್ಜಸ್ ಲೆಮೈತ್ರಿ",
-      "ಥಾಮಸ್ ಗೋಲ್ಡ್",
-      "ಹರ್ಮನ್ ಬಾಂಡಿ"
-    ],
-    "a": 1,
-    "e": "georges lemaitre first proposed the expanding universe theory known as the big bang theory."
-  },
-  {
-    "q": "ಅವುಗಳ ಗಾತ್ರಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಗ್ರಹದ ಸರಿಯಾದ ಕಾಲಗಣನೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ?\nI. ಬುಧ\nII. ಮಂಗಳ\nIII. ಭೂಮಿ\nIV.",
-    "o": [
-      "IV, III, II, I",
-      "I, III, II, IV",
-      "IV, I, III, II",
-      "I, II, III, IV"
+      "ಜಾರ್ಜಸ್ ಲೆಮೈತ್ರೆ",
+      "ಹರ್ಮನ್ ಬಾಂಡಿ",
+      "ಡಾ. ಅಲೆನ್ ಸ್ಯಾಂಡೇಜ್",
+      "ಥಾಮಸ್ ಗೋಲ್ಡ್"
     ],
     "a": 0,
-    "e": "ranking planets by physical size in descending order places the largest first."
+    "e": "ಬ್ರಹ್ಮಾಂಡವು ಒಂದು ಬಿಂದುವಿನಿಂದ ವಿಸ್ತರಿಸಿತು ಎಂಬ ಬಿಗ್ ಬ್ಯಾಂಗ್ ಸಿದ್ಧಾಂತವನ್ನು 1927 ರಲ್ಲಿ ಲೆಮೈತ್ರೆ ಮಂಡಿಸಿದರು. https://spaceplace.nasa.gov/big-bang/"
   },
   {
     "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಜೋವಿಯನ್ ಗ್ರಹಕ್ಕೆ ಉದಾಹರಣೆ ಯಾವುದು?",
     "o": [
+      "ಭೂಮಿ",
       "ಯುರೇನಸ್",
       "ಮಂಗಳ",
-      "ಭೂಮಿ",
       "ಶುಕ್ರ"
     ],
-    "a": 0,
-    "e": "uranus is classified as a gas giant or jovian planet, unlike the inner terrestrial planets."
+    "a": 1,
+    "e": "ಗುರು, ಶನಿ, ಯುರೇನಸ್ ಮತ್ತು ನೆಪ್ಚೂನ್ ಜೋವಿಯನ್ ಗ್ರಹಗಳು; ಇತರವು ಶಿಲಾಮಯ ಗ್ರಹಗಳು. https://science.nasa.gov/learn/basics-of-space-flight/chapter1-2/"
   },
   {
     "q": "ಸೌರವ್ಯೂಹದ ಯಾವ ಗ್ರಹವು ಅತಿ ಹೆಚ್ಚು ಸಾಂದ್ರತೆಯನ್ನು ಹೊಂದಿದೆ?",
     "o": [
-      "ಭೂಮಿ",
+      "ನೆಪ್ಚೂನ್",
+      "ಗುರು",
       "ಯುರೇನಸ್",
-      "ನೆಪ್ಟನ್",
-      "ಗುರು"
+      "ಭೂಮಿ"
     ],
-    "a": 0,
-    "e": "earth possesses the highest mean density among all planets in our solar system."
+    "a": 3,
+    "e": "ಸೌರವ್ಯೂಹದ ಎಲ್ಲಾ ಗ್ರಹಗಳಲ್ಲಿ ಭೂಮಿಯು ಅತಿ ಹೆಚ್ಚು ಸರಾಸರಿ ಸಾಂದ್ರತೆ (5.513 g/cm3) ಹೊಂದಿದೆ. https://solarsystem.nasa.gov/planet-compare/"
   },
   {
     "q": "ಯಾವ ಆಕಾಶಕಾಯವನ್ನು ಕುಬ್ಬ ಗ್ರಹ ಎಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ?",
     "o": [
-      "ಪ್ಲುಟೊ",
-      "ಬುಧ",
       "ಮಂಗಳ",
+      "ಬುಧ",
+      "ಪ್ಲುಟೊ",
       "ಶುಕ್ರ"
     ],
-    "a": 0,
-    "e": "pluto was reclassified as a dwarf planet by the international astronomical union in 2006."
+    "a": 2,
+    "e": "2006 ರಲ್ಲಿ ಅಂತಾರಾಷ್ಟ್ರೀಯ ಖಗೋಳ ಒಕ್ಕೂಟ (IAU) ಪ್ಲುಟೊವನ್ನು ಕುಬ್ಬ ಗ್ರಹವೆಂದು ವರ್ಗೀಕರಿಸಿತು. https://science.nasa.gov/dwarf-planets/pluto/"
   },
   {
-    "q": "ಎರಡು ಟೆಕ್ಟೋನಿಕ್ ಪ್ಲೇಟ್‌ಗಳು ವಿಭಿನ್ನ ವೇಗಗಳೊಂದಿಗೆ ಪರಸ್ಪರ ಹಿಂದೆ ಚಲಿಸುವಾಗ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸಂಭವಿಸುತ್ತದೆ?",
+    "q": "ಎರಡು ಟೆಕ್ಟೋನಿಕ್ ಪ್ಲೇಟ್‌ಗಳು ವಿಭಿನ್ನ ವೇಗಗಳೊಂದಿಗೆ ಪರಸ್ಪರ ಉಜ್ಜಿಕೊಂಡು ಸರಿದು ಚಲಿಸುವಾಗ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸಂಭವಿಸುತ್ತದೆ?",
     "o": [
-      "ಭೂಕಂಪ",
-      "ಜ್ವಾಲಮುಖಿಗಳು",
       "ಚಂಡಮಾರುತ",
-      "ಹಿಮಪಾತ"
+      "ಹಿಮಪಾತ",
+      "ಜ್ವಾಲಮುಖಿಗಳು",
+      "ಭೂಕಂಪ"
     ],
-    "a": 0,
-    "e": "transform boundaries where plates slide past each other frequently trigger earthquakes."
+    "a": 3,
+    "e": "ಟ್ರಾನ್ಸ್‌ಫಾರ್ಮ್ ಗಡಿಗಳಲ್ಲಿ ಪ್ಲೇಟ್‌ಗಳು ಪರಸ್ಪರ ಉಜ್ಜಿ ಸರಿದಾಗ ಭೂಕಂಪಗಳು ಸಂಭವಿಸುತ್ತವೆ. https://pubs.usgs.gov/gip/dynamic/understanding.html"
   },
   {
     "q": "ಭೂಮಿಯ ಯಾವ ಪದರದಲ್ಲಿ ನೈಸರ್ಗಿಕ ಭೂಕಂಪಗಳು ಸಂಭವಿಸುತ್ತವೆ?",
     "o": [
       "Lithosphere",
-      "Inner Core",
       "Mesosphere",
+      "Inner Core",
       "Asthenosphere"
     ],
     "a": 0,
-    "e": "lithosphere comprises the brittle crust and upper mantle where seismic stress releases as earthquakes."
+    "e": "ನೈಸರ್ಗಿಕ ಭೂಕಂಪಗಳು ಭೂಮಿಯ ಹೊರಗಿನ ಗಟ್ಟಿಯಾದ ಲಿಥೋಸ್ಪಿಯರ್‌ನಲ್ಲಿ ಉಂಟಾಗುತ್ತವೆ. https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
   },
   {
     "q": "ಭೂಕಂಪಗಳನ್ನು ದಾಖಲಿಸಲು ಮತ್ತು ಅಳೆಯಲು ಯಾವ ಸಾಧನಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ?",
     "o": [
+      "Flood sensors",
       "Seismometer",
-      "Telescope",
       "Richter Scale",
-      "Flood sensors"
+      "Telescope"
     ],
-    "a": 0,
-    "e": "a seismometer records ground motion vibrations generated by seismic waves."
+    "a": 1,
+    "e": "ಭೂಕಂಪನ ತರಂಗಗಳನ್ನು ದಾಖಲಿಸಲು ಮತ್ತು ಅಳೆಯಲು ಸಿಸ್ಮೋಮೀಟರ್ ಬಳಸುತ್ತಾರೆ. https://www.usgs.gov/programs/earthquake-hazards/seismographs-keeping-track-earthquakes"
   },
   {
     "q": "ಪ್ರಾಥಮಿಕ ಅಲೆಗಳನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
     "o": [
       "Push Waves",
-      "Small Waves",
       "Dino Waves",
+      "Small Waves",
       "Side Waves"
     ],
     "a": 0,
-    "e": "primary waves or p-waves are compressional waves that push and pull the ground."
+    "e": "ಪ್ರಾಥಮಿಕ (P) ಅಲೆಗಳು ತರಂಗದ ದಿಕ್ಕಿನಲ್ಲೇ ಕಣಗಳನ್ನು ತಳ್ಳುವ ಸಂಕುಚನ (Push) ಅಲೆಗಳು. https://www.usgs.gov/media/images/p-waves"
   },
   {
-    "q": "ವಿಶೇಷ ಭೂಕಂಪನಗ್ರಾಹಕದಿಂದ ಅಳೆಯಲಾದ ಪ್ರಾಥಮಿಕ ಅಲೆಗಳ ನೆಲದ ಚಲನೆಯನ್ನು ಯಾವುದು ಶ್ರೇಣೀಕರಿಸುತ್ತದೆ?",
+    "q": "ಭೂಕಂಪನಗ್ರಾಹಕದಿಂದ ದಾಖಲಾದ ಭೂಕಂಪನ ಅಲೆಗಳ ಗಾತ್ರವನ್ನು ಯಾವುದು ಶ್ರೇಣೀಕರಿಸುತ್ತದೆ?",
     "o": [
+      "Measurement Scale",
       "Richter scale",
-      "Weight Scale",
       "Thermometer",
-      "Measurement Scale"
+      "Weight Scale"
     ],
-    "a": 0,
-    "e": "the richter scale or moment magnitude scale quantifies the energy released by earthquakes."
+    "a": 1,
+    "e": "ಸಿಸ್ಮೋಗ್ರಾಫ್ ದಾಖಲಿಸಿದ ಅತಿದೊಡ್ಡ ಭೂಕಂಪನ ಅಲೆಯ ಎತ್ತರದಿಂದ ರಿಕ್ಟರ್ ಮಾಪಕ ಪರಿಮಾಣ ಅಳೆಯುತ್ತದೆ. https://en.wikipedia.org/wiki/Richter_scale"
   },
   {
     "q": "ಭೂಮಿ ಮತ್ತು ಸೂರ್ಯನ ನಡುವಿನ ಅಂದಾಜು ಅಂತರ ಎಷ್ಟು?",
     "o": [
-      "149 ದಶಲಕ್ಷ ಕಿಮೀ",
-      "350 ದಶಲಕ್ಷ ಕಿಮೀ",
       "100 ದಶಲಕ್ಷ ಕಿಮೀ",
-      "250 ದಶಲಕ್ಷ ಕಿಮೀ"
+      "250 ದಶಲಕ್ಷ ಕಿಮೀ",
+      "149 ದಶಲಕ್ಷ ಕಿಮೀ",
+      "350 ದಶಲಕ್ಷ ಕಿಮೀ"
     ],
-    "a": 0,
-    "e": "the average astronomical distance from earth to the sun is approximately 149 million kilometers."
+    "a": 2,
+    "e": "ಭೂಮಿ ಮತ್ತು ಸೂರ್ಯನ ನಡುವಿನ ಸರಾಸರಿ ಅಂತರ ಸುಮಾರು 149.6 ದಶಲಕ್ಷ ಕಿಮೀ (1 AU). https://www.britannica.com/topic/How-Far-Is-the-Sun-from-Earth"
   },
   {
     "q": "ಟೈಟಾನ್ ಯಾವ ಗ್ರಹದ ಉಪಗ್ರಹವಾಗಿದೆ?",
     "o": [
-      "ಶನಿ",
-      "ಪ್ಲುಟೊ",
+      "ನೆಪ್ಚೂನ್",
       "ಯುರೇನಸ್",
-      "ನೆಪ್ಟನ್"
+      "ಪ್ಲುಟೊ",
+      "ಶನಿ"
     ],
-    "a": 0,
-    "e": "titan is the largest natural satellite of saturn, known for its dense atmosphere."
+    "a": 3,
+    "e": "ಟೈಟಾನ್ ಶನಿ ಗ್ರಹದ ಅತಿದೊಡ್ಡ ಉಪಗ್ರಹವಾಗಿದ್ದು, ದಟ್ಟವಾದ ಸಾರಜನಿಕ ವಾತಾವರಣ ಹೊಂದಿದೆ. https://en.wikipedia.org/wiki/Titan_(moon)"
   },
   {
     "q": "ಸೂರ್ಯನ ವಾತಾವರಣದ ಹೊರ ಪದರವನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
     "o": [
       "ಕರೋನಾ",
-      "ಫೋಟೋಸ್ಪಿಯರ್",
       "ಕ್ರೋಮೋಸ್ಪಿಯರ್",
-      "ಹೀಲಿಯೋಸ್ಪಿಯರ್"
+      "ಹೀಲಿಯೋಸ್ಪಿಯರ್",
+      "ಫೋಟೋಸ್ಪಿಯರ್"
     ],
     "a": 0,
-    "e": "corona is the outermost aura of plasma that surrounds the sun visible during total eclipses."
+    "e": "ಸೂರ್ಯನ ವಾತಾವರಣದ ಹೊರ ಪದರವನ್ನು ಕರೋನಾ ಎನ್ನುತ್ತಾರೆ; ಇದು ಪೂರ್ಣ ಗ್ರಹಣದಲ್ಲಿ ಗೋಚರಿಸುತ್ತದೆ. https://spaceplace.nasa.gov/sun-corona/en/"
   },
   {
-    "q": "ಫಿಲಿಪೈನ್ಸ್‌ ನಲ್ಲಿ ಉಷ್ಣವಲಯದ ಚಂಡಮಾರುತಗಳನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+    "q": "ಫಿಲಿಪೈನ್ಸ್‌ನಲ್ಲಿ ಉಷ್ಣವಲಯದ ಚಂಡಮಾರುತಗಳನ್ನು ಸ್ಥಳೀಯವಾಗಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
     "o": [
-      "Bagyo",
-      "Typhoons",
+      "Taifu",
       "Willy-willies",
-      "Taiphu"
+      "Typhoons",
+      "Bagyo"
     ],
-    "a": 0,
-    "e": "tropical cyclones occurring in and around the philippines are locally called bagyo."
+    "a": 3,
+    "e": "ಫಿಲಿಪೈನ್ಸ್‌ನಲ್ಲಿ ಉಷ್ಣವಲಯದ ಚಂಡಮಾರುತಗಳನ್ನು ಸ್ಥಳೀಯವಾಗಿ ಬಾಗ್ಯೋ (Bagyo) ಎನ್ನುತ್ತಾರೆ. https://en.wikipedia.org/wiki/List_of_Philippine_typhoons"
   },
   {
     "q": "ಅನೇಕ ಹೊಸ ಮತಗಳು ಹುಟ್ಟಿದ ಕಾಲ?",
     "o": [
-      "ಕ್ರಿ.ಪೂ 6ನೇ ಶತಮಾನ",
+      "ಕ್ರಿ.ಶ 6ನೇ ಶತಮಾನ",
       "ಕ್ರಿ.ಶ 5ನೇ ಶತಮಾನ",
-      "ಕ್ರಿ.ಪೂ 5ನೇ ಶತಮಾನ",
-      "ಕ್ರಿ.ಶ 6ನೇ ಶತಮಾನ"
+      "ಕ್ರಿ.ಪೂ 6ನೇ ಶತಮಾನ",
+      "ಕ್ರಿ.ಪೂ 5ನೇ ಶತಮಾನ"
     ],
-    "a": 0,
-    "e": "the 6th century BCE witnessed major socio-religious reform movements and rise of heterodox sects."
+    "a": 2,
+    "e": "ಕ್ರಿ.ಪೂ 6ನೇ ಶತಮಾನದಲ್ಲಿ ಭಾರತದಲ್ಲಿ ಬೌದ್ಧ ಮತ್ತು ಜೈನ ಸೇರಿದಂತೆ ಅನೇಕ ಹೊಸ ಮತಗಳು ಹುಟ್ಟಿದವು. https://en.wikipedia.org/wiki/Indian_religions"
   },
   {
-    "q": "ಮೌರ್ಯ ರಾಜವಂಶದ ಆಡಳಿತಗಾರನಾಗುವ ಮೊದಲು, ಚಕ್ರವರ್ತಿ ಅಶೋಕನು ರಾಜ್ಯಪಾಲನಾಗಿದ್ದನು.",
+    "q": "ಮೌರ್ಯ ರಾಜವಂಶದ ಆಡಳಿತಗಾರನಾಗುವ ಮೊದಲು, ಚಕ್ರವರ್ತಿ ಅಶೋಕನು ಅವಂತಿಯ ಯಾವ ಪ್ರಾಂತ್ಯಕ್ಕೆ ರಾಜ್ಯಪಾಲನಾಗಿದ್ದನು?",
     "o": [
+      "ರಾಜಗೃಹ",
       "ಉಜ್ಜಯಿನಿ",
-      "ರಾಜಾಗೃಹ",
-      "ತಕ್ಷಶೀಲಾ",
+      "ಕಳಿಂಗ",
       "ಇಂದೋರ್"
     ],
-    "a": 0,
-    "e": "ashoka served as the viceroy or governor of ujjain and taxila during his father bindusara's reign."
+    "a": 1,
+    "e": "ಅಶೋಕನು ಸಿಂಹಾಸನವೇರುವ ಮುನ್ನ ಅವಂತಿ/ಉಜ್ಜಯಿನಿ ರಾಜ್ಯಪಾಲನಾಗಿದ್ದನು; ತಕ್ಷಶಿಲಾದ ದಂಗೆಯನ್ನೂ ಅಡಗಿಸಿದನು. https://en.wikipedia.org/wiki/Ashoka"
   },
   {
     "q": "ಯಾವ ಬೌದ್ಧ ಸನ್ಯಾಸಿ ಮಿಲಿಂದನನ್ನು ಬೌದ್ಧ ಧರ್ಮಕ್ಕೆ ಪರಿವರ್ತಿಸಿದನು?",
     "o": [
+      "ಗೌತಮ ಬುದ್ಧ",
+      "ಉಪಗುಪ್ತ",
       "ನಾಗಸೇನ",
-      "ಗೌತಮ ಬುಧ",
-      "ಶಾಕ್ಯಮುನಿ",
-      "ಉಪಗುಪ್ತ"
+      "ಶಾಕ್ಯಮುನಿ"
     ],
-    "a": 0,
-    "e": "the indo-greek king menander i was converted to buddhism by the sage nagasena."
+    "a": 2,
+    "e": "ಮಿಲಿಂದ ಪನ್ಹಾ ಗ್ರಂಥದ ಪ್ರಕಾರ ನಾಗಸೇನನು ಇಂಡೋ-ಗ್ರೀಕ್ ದೊರೆ ಮಿಲಿಂದನನ್ನು ಬೌದ್ಧಧರ್ಮಕ್ಕೆ ಪರಿವರ್ತಿಸಿದನು. https://en.wikipedia.org/wiki/Milinda_Panha"
   },
   {
     "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಅತ್ಯಂತ ಹಳೆಯ ಸ್ಮೃತಿ?",
     "o": [
+      "ಯಾಜ್ಞವಲ್ಕ್ಯ ಸ್ಮೃತಿ",
       "ಮನು ಸ್ಮೃತಿ",
-      "ಯಾಜ್ಞವಲ್ಯ ಸ್ಮೃತಿ",
       "ನಾರದ ಸ್ಮೃತಿ",
       "ಬೃಹಸ್ಪತಿ ಸ್ಮೃತಿ"
     ],
-    "a": 0,
-    "e": "manusmriti is widely regarded as the earliest and most authoritative legal text among the smritis."
+    "a": 1,
+    "e": "ಮನುಸ್ಮೃತಿಯು ಧರ್ಮಶಾಸ್ತ್ರದ ಅತ್ಯಂತ ಹಳೆಯ ಹಾಗೂ ಪ್ರಮುಖ ಸ್ಮೃತಿ ಗ್ರಂಥವೆಂದು ಪರಿಗಣಿಸಲ್ಪಟ್ಟಿದೆ. https://www.britannica.com/topic/Manu-smriti"
   },
   {
-    "q": "ಕುಶಾನ ರಾಜವಂಶದ ದೊರೆ, ಕಾನಿಷ್ಕನು ನ ಅನುಯಾಯಿಯಾಗಿದ್ದನು?",
+    "q": "ಕುಶಾನ ರಾಜವಂಶದ ದೊರೆ ಕಾನಿಷ್ಕನು ಯಾವ ಪಂಥದ ಅನುಯಾಯಿಯಾಗಿದ್ದನು?",
     "o": [
-      "ಮಹಾಯಾನಿಸಂ",
+      "ಹೀನಯಾನ",
+      "ಹಿಂದೂ ಧರ್ಮ",
       "ಜೈನ ಧರ್ಮ",
-      "ಹೀನಾಯನಿಸಂ",
-      "ಹಿಂದೂಸಿಮ್"
+      "ಮಹಾಯಾನ"
     ],
-    "a": 0,
-    "e": "kanishka was a prominent patron of mahayana buddhism and convened the fourth buddhist council."
+    "a": 3,
+    "e": "ಕುಶಾನ ದೊರೆ ಕಾನಿಷ್ಕನು ಮಹಾಯಾನ ಬೌದ್ಧಧರ್ಮವನ್ನು ಪೋಷಿಸಿ 4ನೇ ಬೌದ್ಧ ಸಮ್ಮೇಳನ ನಡೆಸಿದನು. https://en.wikipedia.org/wiki/Kanishka"
   },
   {
     "q": "ಕೆಳಗಿನವರಲ್ಲಿ ಯಾರನ್ನು ಟೋಚರಿಯನ್ನರು ಎಂದೂ ಕರೆಯುತ್ತಾರೆ?",
@@ -580,98 +569,98 @@
       "ಶಕರು"
     ],
     "a": 0,
-    "e": "kushans originated from yuezhi tribes, historically linked with tocharian language regions."
+    "e": "ಕುಶಾನರು ಮಧ್ಯ ಏಷ್ಯಾದ ಯೂಝಿ ಬುಡಕಟ್ಟಿನವರಾಗಿದ್ದು, ಇವರನ್ನು ಟೋಚರಿಯನ್ನರಿಗೆ ಸಂಬಂಧಿಸುತ್ತಾರೆ. https://en.wikipedia.org/wiki/Kushan_Empire"
   },
   {
     "q": "ಕೆಳಗಿನ ಯಾವ ವೇದಗಳನ್ನು ಕೆಲವೊಮ್ಮೆ 'ಮಾಂತ್ರಿಕ ಸೂತ್ರಗಳ ವೇದ' ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
     "o": [
+      "ಋಗ್ವೇದ",
+      "ಯಜುರ್ವೇದ",
       "ಅಥರ್ವವೇದ",
-      "ಋಗ್ವದ",
-      "ಸಂವೇದ",
-      "ಯಜುರ್ವೇದ"
+      "ಸಾಮವೇದ"
     ],
-    "a": 0,
-    "e": "atharvaveda contains chants, spells, charms, and healing formulas addressing daily life concerns."
+    "a": 2,
+    "e": "ಅಥರ್ವವೇದವು ಮಂತ್ರಗಳು ಮತ್ತು ಔಷಧೀಯ ಸೂತ್ರಗಳನ್ನು ಒಳಗೊಂಡಿದ್ದು ಮಾಂತ್ರಿಕ ಸೂತ್ರಗಳ ವೇದ ಎನ್ನಲಾಗುತ್ತದೆ. https://en.wikipedia.org/wiki/Atharvaveda"
   },
   {
     "q": "ಕೆಳಗಿನವರಲ್ಲಿ ಯಾರನ್ನು ಭಾರತೀಯ ಪುರಾತತ್ವಶಾಸ್ತ್ರದ ಪಿತಾಮಹ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
     "o": [
       "ಅಲೆಕ್ಸಾಂಡರ್ ಕನ್ನಿಂಘ್ಯಾಮ್",
       "ವಿಲಿಯಂ ಜೋನ್ಸ್",
-      "ರಾಬರ್ಟ್ ಸೀವೆಲ್",
-      "ಜಾನ್ ಮಾರ್ಷಲ್"
+      "ಜಾನ್ ಮಾರ್ಷಲ್",
+      "ರಾಬರ್ಟ್ ಸೀವೆಲ್"
     ],
     "a": 0,
-    "e": "alexander cunningham founded the archaeological survey of india and is hailed as its father."
+    "e": "ಅಲೆಕ್ಸಾಂಡರ್ ಕನ್ನಿಂಗ್‌ಹ್ಯಾಮ್ ಅವರು ASI ಸ್ಥಾಪಿಸಿ ಭಾರತೀಯ ಪುರಾತತ್ವಶಾಸ್ತ್ರದ ಪಿತಾಮಹರೆನಿಸಿದರು. https://en.wikipedia.org/wiki/Alexander_Cunningham"
   },
   {
     "q": "ಅಶೋಕನ ಯಾವ ಬಂಡೆಗಲ್ಲು ಶಾಸನವು ಧಮ್ಮದ ದಾನವು ಎಲ್ಲಾ ಉಡುಗೊರೆಗಳಿಗಿಂತ ಉತ್ತಮ ಕೊಡುಗೆಯಾಗಿದೆ ಎಂದು ಘೋಷಿಸುತ್ತದೆ?",
     "o": [
+      "ಹನ್ನೆರಡನೇ ಶಾಸನ",
       "ಒಂಬತ್ತನೇ ಶಾಸನ",
       "ಎಂಟನೇ ಶಾಸನ",
-      "ಹನ್ನೊಂದನೇ ಶಾಸನ",
-      "ಹನ್ನೆರಡನೇ ಶಾಸನ"
+      "ಹನ್ನೊಂದನೇ ಶಾಸನ"
     ],
-    "a": 0,
-    "e": "rock edict ix emphasizes dhamma practice and true charity over ordinary rituals and gifts."
+    "a": 3,
+    "e": "ಅಶೋಕನ 11ನೇ ಬಂಡೆಗಲ್ಲು ಶಾಸನವು 'ಧಮ್ಮದ ದಾನವೇ ಎಲ್ಲಾ ಉಡುಗೊರೆಗಳಿಗಿಂತ ಶ್ರೇಷ್ಠ' ಎಂದು ಘೋಷಿಸುತ್ತದೆ. https://puratattva.in/the-mauryas-re-xi/"
   },
   {
-    "q": "ಕೆಳಗಿನ ಯಾವ ಪ್ರದೇಶಗಳಲ್ಲಿ, ಮಳೆಯು ಮುಖ್ಯವಾಗಿ ಚಳಿಗಾಲದಲ್ಲಿ ಸಂಭವಿಸುತ್ತದೆ?",
+    "q": "ಕೆಳಗಿನ ಯಾವ ಪ್ರದೇಶದಲ್ಲಿ ಮಳೆಯು ಮುಖ್ಯವಾಗಿ ಚಳಿಗಾಲದಲ್ಲಿ ಸಂಭವಿಸುತ್ತದೆ?",
     "o": [
-      "ಮೆಡಿಟರೇನಿಯನ್ ಪ್ರದೇಶ",
-      "ಸವನ್ನಾ ಹುಲ್ಲುಗಾವಲು ಪ್ರದೇಶ",
       "ಉಪಷ್ಣವಲಯದ ಪ್ರದೇಶ",
-      "ಮೇಲಿನ ಯಾವುದು ಅಲ್ಲ"
+      "ಮೆಡಿಟರೇನಿಯನ್ ಪ್ರದೇಶ",
+      "ಸಮಭಾಜಕ ವೃತ್ತ ಪ್ರದೇಶ",
+      "ಸವನ್ನಾ ಹುಲ್ಲುಗಾವಲು ಪ್ರದೇಶ"
     ],
-    "a": 0,
-    "e": "mediterranean climates experience dry summers and wet winters due to shifting pressure belts."
+    "a": 1,
+    "e": "ಮೆಡಿಟರೇನಿಯನ್ ಪ್ರದೇಶದಲ್ಲಿ ಬೇಸಿಗೆ ಒಣಗಿದ್ದು, ಚಳಿಗಾಲದಲ್ಲಿ ಪಶ್ಚಿಮ ಚಂಡಮಾರುತಗಳಿಂದ ಮಳೆಯಾಗುತ್ತದೆ. https://www.britannica.com/science/Why-do-Mediterranean-climates-have-dry-summers-and-wet-winters"
   },
   {
     "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
     "o": [
-      "ಕಾರ್ಬನ್ ಡೈ ಆಕ್ಸೆಡ್ = ಹೆನ್ರಿ ಬೂಷನ್",
-      "ನೈಟ್ರೋಜನ್ = ರುದರ್ ಫೋರ್ಡ್",
-      "ಆಕ್ಸಿಜನ್ = ಜೋಸೆಫ್ ಪ್ರಿಸ್",
-      "ಅರ್ಗಾನ್ = ವಿಲಿಯಂ ರಾಮೆ"
+      "ನೈಟ್ರೋಜನ್ = ಡೇನಿಯಲ್ ರುದರ್‌ಫೋರ್ಡ್",
+      "ಅರ್ಗಾನ್ = ವಿಲಿಯಂ ರಾಮ್ಸೆ",
+      "ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ = ಹೆನ್ರಿ ಬೂಷನ್",
+      "ಆಕ್ಸಿಜನ್ = ಜೋಸೆಫ್ ಪ್ರೀಸ್ಟ್ಲಿ"
     ],
-    "a": 0,
-    "e": "carbon dioxide was discovered by joseph black; the other associations match discoverers correctly."
+    "a": 2,
+    "e": "ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಅನ್ನು 1750 ರ ದಶಕದಲ್ಲಿ ಜೋಸೆಫ್ ಬ್ಲಾಕ್ ಪತ್ತೆಹಚ್ಚಿದರು; ಹೆನ್ರಿ ಬೂಷನ್ ಅಲ್ಲ. https://www.britannica.com/biography/Joseph-Black"
   },
   {
     "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಅಕ್ಟೋಬರ್ ಮತ್ತು ನವೆಂಬರ್ ತಿಂಗಳಲ್ಲಿ ಭಾರೀ ಮಳೆಯನ್ನು ಪಡೆಯುತ್ತದೆ?",
     "o": [
-      "ಕೋರಮಂಡಲ್ ಕರಾವಳಿಗಳು",
-      "ಗಾರೋ, ಖಾಸಿ ಮತ್ತು ಜೈನ್ತಿಯಾ ಬೆಟ್ಟಗಳು",
-      "ಚೋಟಾ ನಾಗುರದ ಪ್ರಸ್ಥಭೂಮಿ",
+      "ಕೋರಮಂಡಲ್ ಕರಾವಳಿ",
+      "ಚೋಟಾ ನಾಗಪುರ ಪ್ರಸ್ಥಭೂಮಿ",
+      "ಗಾರೋ, ಖಾಸಿ ಮತ್ತು ಜೈಂತಿಯಾ ಬೆಟ್ಟಗಳು",
       "ಹಿಮಾಲಯ ಪ್ರದೇಶಗಳು"
     ],
     "a": 0,
-    "e": "coromandel coast receives northeast monsoon rainfall during october and november."
+    "e": "ಅಕ್ಟೋಬರ್-ನವೆಂಬರ್‌ನಲ್ಲಿ ಈಶಾನ್ಯ ಮಾನ್ಸೂನ್ ಮಾರುತಗಳಿಂದ ಕೋರಮಂಡಲ್ ಕರಾವಳಿಯಲ್ಲಿ ಭಾರೀ ಮಳೆಯಾಗುತ್ತದೆ. https://byjus.com/free-ias-prep/retreating-monsoon-season/"
   },
   {
     "q": "ಭಾರತದಲ್ಲಿನ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ದಖನ್ ಪ್ರದೇಶವು ಶುಷ್ಕವಾಗಿರುತ್ತದೆ ಕಾರಣ?",
     "o": [
-      "rain shadow effect",
-      "low temperature effect",
       "pressure effect",
-      "high altitude effect"
+      "rain shadow effect",
+      "high altitude effect",
+      "low temperature effect"
     ],
-    "a": 0,
-    "e": "western ghats cause moisture to precipitate on the windward side, creating a rain shadow on the leeward deccan plateau."
+    "a": 1,
+    "e": "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು ತೇವಾಂಶ ತಡೆದು ಪೂರ್ವದ ದಖನ್ ಪ್ರಸ್ಥಭೂಮಿಯಲ್ಲಿ ಮಳೆ ನೆರಳು ಉಂಟುಮಾಡುತ್ತವೆ. https://en.wikipedia.org/wiki/Rain_shadow"
   },
   {
-    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಅಮೇರಿಕಾದ ಸ್ಥಳೀಯ ಮಾರುತವಾಗಿದೆ?",
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಉತ್ತರ ಅಮೇರಿಕಾದ ಸ್ಥಳೀಯ ಮಾರುತವಾಗಿದೆ?",
     "o": [
-      "Chinook",
+      "Mistral",
       "Foehn",
       "Harmattan",
-      "Mistral"
+      "Chinook"
     ],
-    "a": 0,
-    "e": "chinook is a warm, dry foehn wind that blows down the eastern slopes of the rocky mountains."
+    "a": 3,
+    "e": "ಚಿನೂಕ್ ಉತ್ತರ ಅಮೇರಿಕಾದ ರಾಕಿ ಪರ್ವತಗಳ ಪೂರ್ವ ಇಳಿಜಾರಿನಲ್ಲಿ ಬೀಸುವ ಬೆಚ್ಚಗಿನ ಸ್ಥಳೀಯ ಮಾರುತವಾಗಿದೆ. https://www.britannica.com/science/chinook-wind"
   },
   {
-    "q": "ಭೂಮಿ ಮತ್ತು ಸಮುದ್ರದ ಗಾಳಿಯು ಕಾರಣದಿಂದ ಉಂಟಾಗುತ್ತದೆ",
+    "q": "ಭೂಮಿ ಮತ್ತು ಸಮುದ್ರದ ಗಾಳಿಯು ಯಾವ ಕಾರಣದಿಂದ ಉಂಟಾಗುತ್ತದೆ?",
     "o": [
       "convection",
       "acclimatisation",
@@ -679,447 +668,425 @@
       "conduction"
     ],
     "a": 0,
-    "e": "differential heating of land and water sets up convective thermal circulation cells."
+    "e": "ನೆಲ ಮತ್ತು ನೀರಿನ ಅಸಮಾನ ಬಿಸಿಯಾಗುವಿಕೆಯ ಸಂವಹನ (convection) ಪ್ರಕ್ರಿಯೆಯಿಂದ ಭೂಮಿ-ಸಮುದ್ರ ಗಾಳಿ ಬೀಸುತ್ತದೆ. https://www.noaa.gov/jetstream/ocean/sea-breeze"
   },
   {
     "q": "ಟ್ರೋಪೋಸ್ಪಿಯರ್ ಮತ್ತು ಸ್ಟ್ರಾಟೋಸ್ಪಿಯರ್ ನಡುವಿನ ಗಡಿಯನ್ನು ಹೀಗೆ ಕರೆಯಲಾಗುತ್ತದೆ?",
     "o": [
-      "tropopause",
       "ionopause",
       "stratopause",
+      "tropopause",
       "mesopause"
     ],
-    "a": 0,
-    "e": "tropopause is the boundary layer separating troposphere from stratosphere."
+    "a": 2,
+    "e": "ಟ್ರೋಪೋಸ್ಪಿಯರ್ ಮತ್ತು ಸ್ಟ್ರಾಟೋಸ್ಪಿಯರ್ ನಡುವಿನ ಗಡಿಯನ್ನು ಟ್ರೋಪೋಪಾಸ್ ಎನ್ನುತ್ತಾರೆ. https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere"
   },
   {
     "q": "ವಾತಾವರಣದ ಮುಖ್ಯ ಘಟಕಗಳು",
     "o": [
+      "CO and CO2",
       "N2 and O2",
       "CO2 and N2",
-      "CO and CO2",
       "O3 and SO2"
     ],
-    "a": 0,
-    "e": "nitrogen and oxygen constitute the vast majority of dry air in earth's atmosphere."
+    "a": 1,
+    "e": "ಒಣ ವಾತಾವರಣದಲ್ಲಿ ಮುಖ್ಯವಾಗಿ ಸಾರಜನಿಕ (N2: 78.08%) ಮತ್ತು ಆಮ್ಲಜನಕ (O2: 20.95%) ಅನಿಲಗಳಿರುತ್ತವೆ. https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
   },
   {
-    "q": "ವಾತಾವರಣದ ಮೇಲಿನ ಪದರವನ್ನು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+    "q": "ವಾತಾವರಣದ ಅತ್ಯಂತ ಹೊರಗಿನ (ಮೇಲಿನ) ಪದರವನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
     "o": [
-      "Exosphere",
-      "Ionosphere",
+      "Stratosphere",
       "Troposphere",
-      "Stratosphere"
+      "Ionosphere",
+      "Exosphere"
     ],
-    "a": 0,
-    "e": "exosphere forms the uppermost fringe of earth's atmosphere blending into outer space."
+    "a": 3,
+    "e": "ಎಕ್ಸೋಸ್ಪಿಯರ್ ಭೂಮಿಯ ವಾತಾವರಣದ ಅತ್ಯಂತ ಹೊರಗಿನ ಪದರವಾಗಿದ್ದು, ಬಾಹ್ಯಾಕಾಶಕ್ಕೆ ಸೇರುತ್ತದೆ. https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere"
   },
   {
-    "q": "ಓಜೋನ್ ಪದರವು ಸೂರ್ಯನಿಂದ ಬರುವ ನಿಂದ ಭೂಮಿಯ ಮೇಲ್ಮಯನ್ನು ರಕ್ಷಿಸುತ್ತದೆ.",
+    "q": "ಓಜೋನ್ ಪದರವು ಸೂರ್ಯನಿಂದ ಬರುವ ಯಾವ ಕಿರಣಗಳಿಂದ ಭೂಮಿಯ ಮೇಲ್ಮೈಯನ್ನು ರಕ್ಷಿಸುತ್ತದೆ?",
     "o": [
       "ultraviolet radiation",
-      "infrared rays",
       "gamma rays",
-      "X-rays"
+      "X-rays",
+      "infrared rays"
     ],
     "a": 0,
-    "e": "stratospheric ozone absorbs harmful ultraviolet radiation from the sun."
+    "e": "ಸ್ಟ್ರಾಟೋಸ್ಪಿಯರ್‌ನಲ್ಲಿರುವ ಓಜೋನ್ ಪದರವು ಸೂರ್ಯನ ಹಾನಿಕಾರಕ UV ವಿಕಿರಣವನ್ನು ಹೀರಿಕೊಳ್ಳುತ್ತದೆ. https://science.nasa.gov/mission/aura/ozone/"
   },
   {
     "q": "ವಾತಾವರಣದ ಯಾವ ಪದರದಲ್ಲಿ ಮಳೆ, ಚಂಡಮಾರುತ, ಗುಡುಗು ಮತ್ತು ಮಿಂಚು ಸಂಭವಿಸುತ್ತದೆ?",
     "o": [
+      "Stratosphere",
       "Troposphere",
       "Ionosphere",
-      "Stratosphere",
-      "mesosphere"
+      "Mesosphere"
     ],
-    "a": 0,
-    "e": "troposphere contains almost all atmospheric water vapor and weather phenomena."
+    "a": 1,
+    "e": "ಮಳೆ, ಮೋಡ, ಚಂಡಮಾರುತ, ಗುಡುಗು ಮತ್ತು ಮಿಂಚಿನಂತಹ ಹವಾಮಾನ ಘಟನೆಗಳು ಟ್ರೋಪೋಸ್ಪಿಯರ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತವೆ. https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere"
   },
   {
     "q": "ಅತ್ಯಂತ ಕಡಿಮೆ ತಾಪಮಾನವನ್ನು ಹೊಂದಿರುವ ವಾತಾವರಣದ ಪದರ?",
     "o": [
-      "mesosphere",
       "Ionosphere",
       "Stratosphere",
+      "Mesosphere",
       "Troposphere"
     ],
-    "a": 0,
-    "e": "mesosphere records the coldest temperatures in earth's atmosphere near its upper boundary."
+    "a": 2,
+    "e": "ಮೆಸೋಸ್ಪಿಯರ್ ವಾತಾವರಣದ ಅತ್ಯಂತ ತಂಪಾದ ಪದರವಾಗಿದ್ದು, ಇಲ್ಲಿ ಬಹುತೇಕ ಉಲ್ಕೆಗಳು ಸುಟ್ಟುಹೋಗುತ್ತವೆ. https://science.nasa.gov/svs/carruthers-atmospheric-layers-animation/"
   },
   {
-    "q": "ಭೂಮಿಯ ಗೋಳಾಕಾರದ ಆಕಾರದಿಂದಾಗಿ 180 ರೇಖಾಂಶಕ್ಕೆ ಯಾವ ಹೆಸರನ್ನು ನೀಡಲಾಗಿದೆ?",
+    "q": "ಭೂಮಿಯ ಗೋಳಾಕಾರದ ಆಕಾರದಿಂದಾಗಿ 180° ರೇಖಾಂಶಕ್ಕೆ ಯಾವ ಹೆಸರನ್ನು ನೀಡಲಾಗಿದೆ?",
     "o": [
-      "International date line",
-      "Greenwich line",
       "Equator",
-      "Capricorn line"
+      "Capricorn line",
+      "Greenwich line",
+      "International Date Line"
     ],
-    "a": 0,
-    "e": "the 180-degree meridian serves as the international date line across the pacific ocean."
+    "a": 3,
+    "e": "ಸುಮಾರು 180° ರೇಖಾಂಶದ ಉದ್ದಕ್ಕೂ ಸಾಗುವ, ದಿನಾಂಕ ಬದಲಾಗುವ ರೇಖೆಯೇ ಅಂತಾರಾಷ್ಟ್ರೀಯ ದಿನಾಂಕ ರೇಖೆ. https://oceanservice.noaa.gov/facts/international-date-line.html"
   },
   {
     "q": "ದೇಶದ ಹವಾಮಾನದ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರುವ ಭಾರತದ ಮಧ್ಯದಲ್ಲಿ ಯಾವ ಅಕ್ಷಾಂಶ ರೇಖೆಯು ಹಾದುಹೋಗುತ್ತದೆ?",
     "o": [
       "Tropic of Cancer",
-      "Equator",
+      "Antarctic Circle",
       "Tropic of Capricorn",
-      "Antarctic Circle"
+      "Equator"
     ],
     "a": 0,
-    "e": "tropic of cancer cuts across India, dividing it into tropical and subtropical climatic zones."
+    "e": "23.5°N ಅಕ್ಷಾಂಶದ ಕರ್ಕಾಟಕ ಸಂಕ್ರಾಂತಿ ವೃತ್ತವು ಭಾರತದ 8 ರಾಜ್ಯಗಳ ಮೂಲಕ ಮಧ್ಯದಲ್ಲಿ ಹಾದುಹೋಗುತ್ತದೆ. https://en.wikipedia.org/wiki/Tropic_of_Cancer"
   },
   {
     "q": "ಚಿಲ್ಕಾ ಸರೋವರವು ಯಾವ ರೀತಿಯ ನೀರನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುತ್ತದೆ?",
     "o": [
-      "Brackish water",
-      "Freshwater",
       "Saltwater",
-      "Thermal water"
+      "Thermal water",
+      "Freshwater",
+      "Brackish water"
     ],
-    "a": 0,
-    "e": "chilika lake is a brackish water lagoon situated on the eastern coast of india."
+    "a": 3,
+    "e": "ಒಡಿಶಾದ ಚಿಲ್ಕಾ ಸರೋವರವು ಏಷ್ಯಾದ ಅತಿದೊಡ್ಡ ಉಪ್ಪುನೀರು-ಸಿಹಿನೀರು ಮಿಶ್ರಿತ ಲಗೂನ್ ಆಗಿದೆ. https://en.wikipedia.org/wiki/Chilika_Lake"
   },
   {
     "q": "ಭೌತಿಕ ತತ್ತ್ವಶಾಸ್ತ್ರದ ಮುಖ್ಯ ನಿರೂಪಕರು ಯಾರು?",
     "o": [
-      "ಚಾರ್ವಾಕ",
-      "ಅಜೀವಿಕಾಸ್",
       "ಜೈನಧರ್ಮ",
-      "ಬೌದ್ಧಧರ್ಮ"
+      "ಚಾರ್ವಾಕ",
+      "ಬೌದ್ಧಧರ್ಮ",
+      "ಅಜೀವಿಕಾಸ್"
     ],
-    "a": 0,
-    "e": "charvaka or lokayata represents the ancient Indian school of materialist philosophy."
+    "a": 1,
+    "e": "ಚಾರ್ವಾಕ (ಲೋಕಾಯತ) ಪ್ರಾಚೀನ ಭಾರತೀಯ ಭೌತಿಕ ತತ್ತ್ವಶಾಸ್ತ್ರವಾಗಿದ್ದು ಪ್ರತ್ಯಕ್ಷ ಪ್ರಮಾಣವನ್ನೇ ಒಪ್ಪುತ್ತದೆ. https://en.wikipedia.org/wiki/Charvaka"
   },
   {
     "q": "ಕೆಳಗಿನ ಯಾವ ಶಾಸನದಲ್ಲಿ ಅಶೋಕನನ್ನು ಬುದ್ಧಶಾಕ್ಯ ಎಂದು ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ?",
     "o": [
-      "ಮಸ್ಕಿ ಶಾಸನ",
-      "ಸಾರನಾಥ ಶಾಸನ",
       "ಕಂದಹಾರ್ ಶಾಸನ",
+      "ಸಾರನಾಥ ಶಾಸನ",
+      "ಮಸ್ಕಿ ಶಾಸನ",
       "ದೆಹಲಿ - ಟೋಪ್ರಾ ಪಿಲ್ಲರ್ ಶಾಸನ"
     ],
-    "a": 0,
-    "e": "maski rock edict explicitly uses the personal name ashoka alongside his imperial titles."
+    "a": 2,
+    "e": "ರಾಯಚೂರಿನ ಮಸ್ಕಿ ಶಾಸನದಲ್ಲಿ ಅಶೋಕನನ್ನು 'ದೇವನಾಂಪ್ರಿಯ ಅಶೋಕ' ಮತ್ತು 'ಬುದ್ಧಶಾಕ್ಯ' ಎಂದು ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ. https://en.wikipedia.org/wiki/Maski"
   },
   {
     "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಶಿಲಾ ಶಾಸನಗಳಲ್ಲಿ ಧಮ್ಮ ಮಹಾಮತ್ತರನ್ನು ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ?",
     "o": [
-      "ಐದನೇ ಶಾಸನ",
-      "ಮೂರನೇ ಶಾಸನ",
       "ಏಳನೇ ಶಾಸನ",
-      "ಆರನೇ ಶಾಸನ"
+      "ಐದನೇ ಶಾಸನ",
+      "ಆರನೇ ಶಾಸನ",
+      "ಮೂರನೇ ಶಾಸನ"
     ],
-    "a": 0,
-    "e": "rock edict v details the appointment and duties of dhamma mahamatras for moral welfare."
+    "a": 1,
+    "e": "ಅಶೋಕನ 5ನೇ ಪ್ರಮುಖ ಶಿಲಾ ಶಾಸನದಲ್ಲಿ ಧಮ್ಮ ಮಹಾಮತ್ತರ ನೇಮಕಾತಿಯ ಬಗ್ಗೆ ತಿಳಿಸಲಾಗಿದೆ. https://en.wikipedia.org/wiki/Ashoka%27s_policy_of_Dhamma"
   },
   {
-    "q": "ರಾಜ್ಯಶಾಸ್ತ್ರ ಮತ್ತು ರಾಜಕೀಯದ ಕುರಿತಾದ ಪ್ರಾಚೀನ ಭಾರತೀಯ ಗ್ರಂಥವಾದ 'ಅರ್ಥಶಾಸ್ತ್ರ ಇದನ್ನು ಬರೆದವರು?",
+    "q": "ರಾಜ್ಯಶಾಸ್ತ್ರ ಮತ್ತು ರಾಜಕೀಯದ ಕುರಿತಾದ ಪ್ರಾಚೀನ ಭಾರತೀಯ ಗ್ರಂಥವಾದ 'ಅರ್ಥಶಾಸ್ತ್ರ' ಇದನ್ನು ಬರೆದವರು?",
     "o": [
-      "ಚಾಣಕ್ಯ",
       "ಕಾಳಿದಾಸ",
       "ವಾಲ್ಮೀಕಿ",
-      "ವಾತ್ಸಾಯನ"
+      "ವಾತ್ಸಾಯನ",
+      "ಚಾಣಕ್ಯ"
     ],
-    "a": 0,
-    "e": "chanakya also known as kautilya authored the classical treatise on statecraft called arthashastra."
+    "a": 3,
+    "e": "ರಾಜ್ಯಶಾಸ್ತ್ರ ಮತ್ತು ಆಡಳಿತ ನೀತಿ ಕುರಿತ ಪ್ರಾಚೀನ ಗ್ರಂಥ ಅರ್ಥಶಾಸ್ತ್ರವನ್ನು ಚಾಣಕ್ಯ ರಚಿಸಿದರು. https://en.wikipedia.org/wiki/Arthashastra"
   },
   {
     "q": "ಮಧ್ಯಕಾಲೀನ ಭಾರತದಲ್ಲಿ 'ಚೋಳ ರಾಜವಂಶ' ಹೆಸರುವಾಸಿಯಾಗಿದೆ:",
     "o": [
       "ನೌಕಪಡೆ ಶಕ್ತಿ ಮತ್ತು ವ್ಯಾಪಾರ",
       "ಕೇಂದ್ರೀಕೃತ ಆಡಳಿತ",
-      "ಬೌದ್ಧ ಪ್ರೋತ್ಸಾಹ",
-      "ಮೆಟ್ಟಿಲುಬಾವಿಗಳ ವಾಸ್ತುಶಿಲ್ಪ"
+      "ಮೆಟ್ಟಿಲುಬಾವಿಗಳ ವಾಸ್ತುಶಿಲ್ಪ",
+      "ಬೌದ್ಧ ಪ್ರೋತ್ಸಾಹ"
     ],
     "a": 0,
-    "e": "cholas built a formidable naval fleet and dominated overseas maritime trade across southeast asia."
+    "e": "ಮಧ್ಯಕಾಲೀನ ಚೋಳ ರಾಜವಂಶವು ಪ್ರಬಲ ನೌಕಾಪಡೆ ಮತ್ತು ಸಾಗರೋತ್ತರ ವ್ಯಾಪಾರಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾಗಿತ್ತು. https://en.wikipedia.org/wiki/Chola_Navy"
   },
   {
-    "q": "ಅವಧಿಯನ್ನು ಭಾರತೀಯ ಇತಿಹಾಸದ 'ಸುವರ್ಣಯುಗ' ಎಂದು ವಿವರಿಸಲಾಗಿದೆ?",
+    "q": "ಯಾವ ಅವಧಿಯನ್ನು ಭಾರತೀಯ ಇತಿಹಾಸದ 'ಸುವರ್ಣಯುಗ' ಎಂದು ವಿವರಿಸಲಾಗಿದೆ?",
     "o": [
-      "ಗುಪ್ತ",
-      "ಮೌರ್ಯ",
+      "ಚೋಳರು",
       "ಪಲ್ಲವರು",
-      "ಚೋಳರು"
+      "ಗುಪ್ತ",
+      "ಮೌರ್ಯ"
     ],
-    "a": 0,
-    "e": "gupta empire period is widely celebrated for remarkable progress in arts, science, and literature."
+    "a": 2,
+    "e": "ಕಲೆ, ಸಾಹಿತ್ಯ ಮತ್ತು ವಿಜ್ಞಾನದ ಅಭಿವೃದ್ಧಿಯಿಂದಾಗಿ ಗುಪ್ತ ಅವಧಿಯನ್ನು ಭಾರತದ ಸುವರ್ಣಯುಗ ಎನ್ನಲಾಗುತ್ತದೆ. https://en.wikipedia.org/wiki/Gupta_Empire"
   },
   {
     "q": "ತನ್ನ ವಿಜಯಗಳಿಗಾಗಿ 'ಭಾರತದ ನೆಪೋಲಿಯನ್' ಎಂದು ಕರೆಯಲ್ಪಡುವ ಸಮುದ್ರ ಗುಪ್ತನ ಸಾಧನೆಗಳನ್ನು ಯಾವ ಕಂಬದ ಶಾಸನಗಳು ದಾಖಲಿಸಿವೆ?",
     "o": [
-      "ಅಲಹಾಬಾದ್ ಪಿಲ್ಲರ್",
       "ಕಬ್ಬಿಣದ ಕಂಬ",
-      "ಮೆಹುಲಿ ಸ್ತಂಭ",
-      "ವಿಜಯ ಸ್ತಂಭ"
+      "ಮೆಹ್ರೌಲಿ ಸ್ತಂಭ",
+      "ವಿಜಯ ಸ್ತಂಭ",
+      "ಅಲಹಾಬಾದ್ ಪಿಲ್ಲರ್"
     ],
-    "a": 0,
-    "e": "allahabad pillar inscription composed by harishena details samudragupta's military campaigns."
+    "a": 3,
+    "e": "ಸಮುದ್ರಗುಪ್ತನ ದಿಗ್ವಿಜಯಗಳನ್ನು ಪ್ರಯಾಗದ ಅಲಹಾಬಾದ್ ಸ್ತಂಭ ಶಾಸನವು ದಾಖಲಿಸಿದೆ. https://en.wikipedia.org/wiki/Allahabad_Pillar"
   },
   {
     "q": "ಕೆಳಗಿನ ಯಾವ ರಾಜವಂಶದ ಆಡಳಿತಗಾರರು ಮಧ್ಯ ಭಾರತದಲ್ಲಿ 950 ರಿಂದ 1050 A.D ನಡುವೆ ಖಜುರಾಹೊ ದೇವಾಲಯಗಳನ್ನು ನಿರ್ಮಿಸಿದರು?",
     "o": [
-      "ಚಂದೇಲಾ ರಾಜವಂಶ",
-      "ಗುರ್ಜರ-ಪ್ರತಿಹಾರ ರಾಜವಂಶ",
       "ರಾಷ್ಟ್ರಕೂಟ ರಾಜವಂಶ",
+      "ಗುರ್ಜರ-ಪ್ರತಿಹಾರ ರಾಜವಂಶ",
+      "ಚಂದೇಲಾ ರಾಜವಂಶ",
       "ಪಾಲ ರಾಜವಂಶ"
     ],
-    "a": 0,
-    "e": "chandela rulers of bundelkhand constructed the magnificent nagara-style temples at khajuraho."
+    "a": 2,
+    "e": "ಮಧ್ಯಪ್ರದೇಶದ ಖಜುರಾಹೊ ದೇವಾಲಯಗಳನ್ನು 950-1050 AD ಅವಧಿಯಲ್ಲಿ ಚಂದೇಲಾ ಅರಸರು ನಿರ್ಮಿಸಿದರು. https://whc.unesco.org/en/list/240/"
   },
   {
     "q": "ಈ ಕೆಳಗಿನ ಸರಣಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.\n1, 2, 6, 24, 120, ?",
     "o": [
-      "720",
       "240",
+      "720",
       "570",
       "360"
     ],
-    "a": 0,
-    "e": "each term is multiplied by consecutive integers (1x1=1, 1x2=2, 2x3=6, 6x4=24, 24x5=120, 120x6=720)."
+    "a": 1,
+    "e": "ನಿಯಮ: ×2, ×3, ×4, ×5, ×6. ಆದ್ದರಿಂದ 120 × 6 = 720 ಆಗುತ್ತದೆ. https://en.wikipedia.org/wiki/Factorial"
   },
   {
     "q": "ನಿರ್ದಿಷ್ಟ ಕೋಡ್‌ನಲ್ಲಿ 'FROZEN' ಅನ್ನು 'OFAPSG' ಎಂದು ಬರೆಯಲಾಗಿದೆ. ಆ ಕೋಡ್‌ನಲ್ಲಿ 'MOLTEN' ಅನ್ನು ಹೇಗೆ ಬರೆಯಲಾಗುತ್ತದೆ?",
     "o": [
-      "OFUNPM",
+      "OFUMPN",
       "OFPOMN",
-      "OFSMPN",
-      "OFUMPN"
+      "OFUNPM",
+      "OFSMPN"
     ],
     "a": 0,
-    "e": "letters follow a specific mirror and shift positional transformation pattern."
+    "e": "ಪದವನ್ನು ಹಿಮ್ಮುಖ ಮಾಡಿ ಪ್ರತಿ ಅಕ್ಷರಕ್ಕೆ +1: MOLTEN → NETLOM → OFUMPN (FROZEN → NEZORF → OFAPSG). https://en.wikipedia.org/wiki/Caesar_cipher"
   },
   {
     "q": "ರಾಮು ಮಲ್ಲಿಕ್ ನ ಸಹೋದರ, ಮಹಾವೀರ ರಾಮುನ ತಂದೆ,ರೋಹಿತ್ ಪ್ರಿಯಾಳ ಸಹೋದರ ಮತ್ತು ಪ್ರಿಯ ಮಲ್ಲಿಕ್ ನ ಮಗಳು ಹಾಗಾದರೆ ರೋಹಿತನ ಚಿಕ್ಕಪ್ಪ ಯಾರು?",
     "o": [
       "ಮಹಾವೀರ್",
-      "ಮಲ್ಲಿಕ್",
       "ರಾಮು",
-      "ಮೇಲಿನ ಯಾವುದು ಅಲ್ಲ."
+      "ಮಲ್ಲಿಕ್",
+      "ಸೋಹನ್"
     ],
-    "a": 0,
-    "e": "tracing family tree relations shows mahavir is the father of ramu and mallick, making mahavir the uncle."
+    "a": 1,
+    "e": "ಮಹಾವೀರ್ ರಾಮು ಮತ್ತು ಮಲ್ಲಿಕ್ ತಂದೆ; ರೋಹಿತ್ ಮಲ್ಲಿಕ್ ಮಗ. ಆದ್ದರಿಂದ ರಾಮು ರೋಹಿತ್‌ಗೆ ಚಿಕ್ಕಪ್ಪ (ಮಹಾವೀರ್ ಅಜ್ಜ). https://en.wikipedia.org/wiki/Uncle"
   },
   {
     "q": "ಒಬ್ಬ ಮನುಷ್ಯನು ಪಶ್ಚಿಮ ದಿಕ್ಕಿಗೆ ಮುಖ ಮಾಡಿ ನಿಂತಿದ್ದಾನೆ. ಅವನು ಪ್ರದಕ್ಷಿಣವಾಗಿ 45 ಡಿಗ್ರಿಯಲ್ಲಿ ತಿರುಗುತ್ತಾನೆ. ಮತ್ತೆ ಪ್ರದಕ್ಷಿಣವಾಗಿ 180 ಡಿಗ್ರಿಯಲ್ಲಿ ತಿರುಗುತ್ತಾನೆ. ನಂತರದಲ್ಲಿ ಅಪ್ರದಕ್ಷಿಣವಾಗಿ 270 ಡಿಗ್ರಿಯಲ್ಲಿ ತಿರುಗಿದರೆ ಅವನು ಮುಖ ಮಾಡಿ ನಿಂತಿರುವ ದಿಕ್ಕು?",
     "o": [
-      "ಪಶ್ಚಿಮ",
-      "ದಕ್ಷಿಣ",
+      "ನೈರುತ್ಯ",
       "ವಾಯುವ್ಯ",
-      "ನೈರುತ್ಯ"
+      "ಪಶ್ಚಿಮ",
+      "ದಕ್ಷಿಣ"
     ],
     "a": 0,
-    "e": "calculating net angular rotation brings the facing direction back to the starting point."
-  },
-  {
-    "q": "ಈ ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಚಿತ್ರದಲ್ಲಿ ಎಷ್ಟು ತ್ರಿಕೋನಗಳಿವೆ?",
-    "o": [
-      "16",
-      "18",
-      "20",
-      "24"
-    ],
-    "a": 0,
-    "e": "geometric counting of individual and combined triangular segments yields sixteen triangles."
-  },
-  {
-    "q": "ಈ ಕೆಳಗೆ ನೀಡಿರುವ ಚಿತ್ರದಲ್ಲಿ ಎಷ್ಟು ಚೌಕಗಳಿವೆ?",
-    "o": [
-      "13",
-      "15",
-      "16",
-      "17"
-    ],
-    "a": 0,
-    "e": "systematic enumeration of internal grid squares reveals a total count of thirteen squares."
+    "e": "ಪಶ್ಚಿಮ (270°) + 45° + 180° - 270° = 225°, ಅಂದರೆ ನೈರುತ್ಯ (South-West) ದಿಕ್ಕು. https://en.wikipedia.org/wiki/Cardinal_direction"
   },
   {
     "q": "ಮೌರ್ಯ ರಾಜವಂಶದ ಪ್ರಸಿದ್ಧ ದೊರೆ ಅಶೋಕನ ರಾಜಧಾನಿ ಯಾವುದು?",
     "o": [
-      "ಪಾಟಲಿಪುತ್ರ",
       "ರಾಜಗೃಹ",
+      "ಉಜ್ಜಯಿನಿ",
       "ತಕ್ಷಶಿಲಾ",
-      "ಉಜ್ಜಯಿನಿ"
+      "ಪಾಟಲಿಪುತ್ರ"
     ],
-    "a": 0,
-    "e": "pataliputra served as the imperial capital of the mauryan empire."
+    "a": 3,
+    "e": "ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯದ ಚಕ್ರವರ್ತಿ ಅಶೋಕನ ರಾಜಧಾನಿ ಪಾಟಲಿಪುತ್ರ (ಇಂದಿನ ಪಾಟ್ನಾ) ಆಗಿತ್ತು. https://en.wikipedia.org/wiki/Maurya_Empire"
   },
   {
     "q": "ವೇದಗಳ ಕಾಲದಲ್ಲಿ ಪ್ರಮುಖ ಯಜ್ಞಗಳನ್ನು ನಡೆಸಿಕೊಡುತ್ತಿದ್ದ ಮುಖ್ಯ ಪೂಜಾರಿ ಯಾರು?",
     "o": [
+      "ಉದ್ಗಾತ್ರಿ",
+      "ಅಧ್ವರ್ಯು",
       "ಹೋತ್ರಿ",
-      "ಅದ್ವರ್ಯ",
-      "ಉದ್ಧಾತ್ರಿ",
       "ಬ್ರಹ್ಮನ್"
     ],
-    "a": 0,
-    "e": "hotri was the chief priest responsible for reciting hymns from the rigveda during rituals."
+    "a": 2,
+    "e": "ವೇದಕಾಲದಲ್ಲಿ ಋಗ್ವೇದದ ಮಂತ್ರಗಳನ್ನು ಪಠಿಸಿ ಯಜ್ಞ ನಡೆಸುವ ಮುಖ್ಯ ಪೂಜಾರಿಯನ್ನು ಹೋತ್ರಿ ಎನ್ನುತ್ತಿದ್ದರು. https://en.wikipedia.org/wiki/Vedic_priesthood"
   },
   {
     "q": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಯಾವ ಸ್ಥಳದಲ್ಲಿ ಬೃಹತ್ ಸ್ನಾನಗೃಹ ಕಂಡುಬಂದಿದೆ?",
     "o": [
       "ಮೊಹೆಂಜೋದರೊ",
-      "ಹರಪ್ಪಾ",
       "ಲೋಥಾಲ್",
-      "ಕಾಲಿಬಂಗನ್"
+      "ಕಾಲಿಬಂಗನ್",
+      "ಹರಪ್ಪಾ"
     ],
     "a": 0,
-    "e": "mohenjo-daro features the famous great bath, showcasing advanced brick masonry."
+    "e": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಬೃಹತ್ ಸ್ನಾನಗೃಹವು ಮೊಹೆಂಜೊದಾರೊ ನಗರದ ಕೋಟೆ ಪ್ರದೇಶದಲ್ಲಿ ಪತ್ತೆಯಾಗಿದೆ. https://en.wikipedia.org/wiki/Great_Bath"
   },
   {
     "q": "ಬೌದ್ಧ ಧರ್ಮದ ಸ್ಥಾಪಕರಾದ ಗೌತಮ ಬುದ್ಧನ ಜನ್ಮಸ್ಥಳ ಯಾವುದು?",
     "o": [
+      "ಕುಶಿನಗರ",
       "ಲುಂಬಿನಿ",
-      "ಬೋಧಗಯಾ",
       "ಸಾರನಾಥ",
-      "ಕುಶಿನಗರ"
+      "ಬೋಧಗಯಾ"
     ],
-    "a": 0,
-    "e": "gautama buddha was born in lumbini located in the foothills of nepal."
+    "a": 1,
+    "e": "ಬೌದ್ಧ ಧರ್ಮದ ಸ್ಥಾಪಕರಾದ ಗೌತಮ ಬುದ್ಧರು ಇಂದಿನ ನೇಪಾಳದ ಲುಂಬಿನಿಯಲ್ಲಿ ಜನಿಸಿದರು. https://whc.unesco.org/en/list/666/"
   },
   {
     "q": "ಜೈನ ಧರ್ಮದ 24 ನೇ ತೀರ್ಥಂಕರರು ಯಾರು?",
     "o": [
-      "ವರ್ಧಮಾನ ಮಹಾವೀರ",
       "ಪಾರ್ಶ್ವನಾಥ",
-      "ಆದಿನಾಥ",
-      "ರಿಷಭನಾಥ"
+      "ಅಜಿತನಾಥ",
+      "ರಿಷಭನಾಥ",
+      "ವರ್ಧಮಾನ ಮಹಾವೀರ"
     ],
-    "a": 0,
-    "e": "vardhamana mahavira was the twenty-fourth and last tirthankara of jainism."
+    "a": 3,
+    "e": "ವರ್ಧಮಾನ ಮಹಾವೀರರು ಜೈನ ಧರ್ಮದ 24ನೇ ಹಾಗೂ ಅಂತಿಮ ತೀರ್ಥಂಕರರಾಗಿದ್ದಾರೆ. https://en.wikipedia.org/wiki/Mahavira"
   },
   {
     "q": "ಗುಪ್ತ ಸಾಮ್ರಾಜ್ಯದ ಸ್ಥಾಪಕರು ಯಾರು?",
     "o": [
+      "ಚಂದ್ರಗುಪ್ತ I",
+      "ಘಟೋತ್ಕಚ",
       "ಶ್ರೀ ಗುಪ್ತ",
-      "ಘಟೋತ್ಕಾಚ",
-      "ಸಮುದ್ರಗುಪ್ತ",
-      "ಚಂದ್ರಗುಪ್ತ I"
+      "ಸಮುದ್ರಗುಪ್ತ"
     ],
-    "a": 0,
-    "e": "sri gupta founded the gupta dynasty in the late 3rd century CE."
+    "a": 2,
+    "e": "ಗುಪ್ತ ರಾಜವಂಶವನ್ನು ಕ್ರಿ.ಶ 3ನೇ ಶತಮಾನದ ಉತ್ತರಾರ್ಧದಲ್ಲಿ ಶ್ರೀ ಗುಪ್ತನು ಸ್ಥಾಪಿಸಿದನು. https://en.wikipedia.org/wiki/Gupta_Empire"
   },
   {
     "q": "ಭೂಮಿಯ ವಾತಾವರಣದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಪ್ರಮಾಣದಲ್ಲಿರುವ ಅನಿಲ ಯಾವುದು?",
     "o": [
       "ನೈಟ್ರೋಜನ್",
       "ಆಕ್ಸಿಜನ್",
-      "ಅರ್ಗಾನ್",
-      "ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್"
+      "ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್",
+      "ಅರ್ಗಾನ್"
     ],
     "a": 0,
-    "e": "nitrogen accounts for roughly 78 percent of earth's atmosphere by volume."
+    "e": "ಭೂಮಿಯ ವಾತಾವರಣದಲ್ಲಿ ನೈಟ್ರೋಜನ್ ಅನಿಲವು ಅತಿ ಹೆಚ್ಚು (ಸುಮಾರು 78%) ಪ್ರಮಾಣದಲ್ಲಿದೆ. https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
   },
   {
     "q": "ಸೌರವ್ಯೂಹದ ಅತಿ ದೊಡ್ಡ ಗ್ರಹ ಯಾವುದು?",
     "o": [
-      "ಗುರು",
       "ಶನಿ",
       "ಯುರೇನಸ್",
-      "ನೆಪ್ಟನ್"
+      "ನೆಪ್ಚೂನ್",
+      "ಗುರು"
     ],
-    "a": 0,
-    "e": "jupiter is the largest gas giant planet in our solar system."
+    "a": 3,
+    "e": "ಗುರು ಗ್ರಹವು ಸೌರವ್ಯೂಹದ ಅತಿ ದೊಡ್ಡ ಗ್ರಹವಾಗಿದ್ದು, ಗಾತ್ರ ಮತ್ತು ದ್ರವ್ಯರಾಶಿಯಲ್ಲಿ ಮೊದಲ ಸ್ಥಾನದಲ್ಲಿದೆ. https://en.wikipedia.org/wiki/Jupiter"
   },
   {
     "q": "ಭೂಮಿಯ ಮೇಲ್ಮೈಯಲ್ಲಿ ನೀರು ಆವೃತ್ತವಾಗಿರುವ ಅಂದಾಜು ಶೇಕಡವಾರು ಎಷ್ಟು?",
     "o": [
-      "ಶೇಕಡಾ 71",
-      "ಶೇಕಡಾ 50",
       "ಶೇಕಡಾ 85",
+      "ಶೇಕಡಾ 50",
+      "ಶೇಕಡಾ 71",
       "ಶೇಕಡಾ 60"
     ],
-    "a": 0,
-    "e": "approximately 71 percent of earth's surface is covered by oceans and water bodies."
+    "a": 2,
+    "e": "ಭೂಮಿಯ ಮೇಲ್ಮೈಯ ಸುಮಾರು 71% ಭಾಗ ನೀರಿನಿಂದ ಆವೃತವಾಗಿದೆ. https://www.usgs.gov/water-science-school/science/how-much-water-there-earth"
   },
   {
     "q": "ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ಲಾಂಛನವನ್ನು ಎಲ್ಲಿಂದ ತೆಗೆದುಕೊಳ್ಳಲಾಗಿದೆ?",
     "o": [
+      "ಅಲಹಾಬಾದ್ ಕಂಬ",
       "ಸಾರನಾಥದ ಸಿಂಹದ ಸ್ತಂಭ",
-      "ಅದ್ಧಲಾಬಾದ್ ಕಂಬ",
       "ದೆಹಲಿ ಸ್ತಂಭ",
       "ಸಾಂಚಿ ಸ್ತೂಪ"
     ],
-    "a": 0,
-    "e": "India's national emblem is an adaptation of the lion capital of ashoka at sarnath."
+    "a": 1,
+    "e": "ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ಲಾಂಛನವನ್ನು ಸಾರನಾಥದ ಅಶೋಕನ ಸಿಂಹದ ಸ್ತಂಭದಿಂದ ಪಡೆಯಲಾಗಿದೆ. https://en.wikipedia.org/wiki/State_Emblem_of_India"
   },
   {
-    "q": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಜನರು ಮುಖ್ಯವಾಗಿ ಯಾವ ಲೋಕವನ್ನು ಬಳಸುತ್ತಿರಲಿಲ್ಲ?",
+    "q": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಜನರು ಮುಖ್ಯವಾಗಿ ಯಾವ ಲೋಹವನ್ನು ಬಳಸುತ್ತಿರಲಿಲ್ಲ?",
     "o": [
-      "ಕಬ್ಬಿಣ",
-      "ತಾಮ್ರ",
       "ಕಂಚು",
-      "ಚಿನ್ನ"
+      "ತಾಮ್ರ",
+      "ಚಿನ್ನ",
+      "ಕಬ್ಬಿಣ"
     ],
-    "a": 0,
-    "e": "indus valley civilization was a bronze age culture and iron was unknown to them."
+    "a": 3,
+    "e": "ಸಿಂಧೂ ನಾಗರಿಕತೆಯು ಕಂಚಿನ ಯುಗದಾಗಿದ್ದು, ಜನರಿಗೆ ಕಬ್ಬಿಣದ ಬಳಕೆ ತಿಳಿದಿರಲಿಲ್ಲ. https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
   },
   {
-    "q": "ಋಗ್ವದದಲ್ಲಿರುವ ಒಟ್ಟು ಮಂಡಲಗಳ ಸಂಖ್ಯೆ ಎಷ್ಟು?",
+    "q": "ಋಗ್ವೇದದಲ್ಲಿರುವ ಒಟ್ಟು ಮಂಡಲಗಳ ಸಂಖ್ಯೆ ಎಷ್ಟು?",
     "o": [
+      "12",
       "10",
       "8",
-      "12",
       "6"
     ],
-    "a": 0,
-    "e": "rigveda is traditionally divided into ten books known as mandalas."
+    "a": 1,
+    "e": "ಋಗ್ವೇದವು ಒಟ್ಟು 10 ಮಂಡಲಗಳನ್ನು ಹೊಂದಿದ್ದು, 10ನೇ ಮಂಡಲವು ಪುರುಷ ಸೂಕ್ತವನ್ನು ಒಳಗೊಂಡಿದೆ. https://en.wikipedia.org/wiki/Mandala_10"
   },
   {
     "q": "ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯದ ಅಂತಿಮ ದೊರೆ ಯಾರು?",
     "o": [
       "ಬೃಹದ್ರಥ",
+      "ದಶರಥ",
       "ಅಶೋಕ",
-      "ಬಿಂದುಸಾರ",
-      "ದಶರಥ"
+      "ಬಿಂದುಸಾರ"
     ],
     "a": 0,
-    "e": "brihadratha was the last ruler of the mauryan dynasty, overthrown by pushyamitra sunga."
+    "e": "ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯದ ಕೊನೆಯ ದೊರೆ ಬೃಹದ್ರಥನಾಗಿದ್ದು, ಪುಷ್ಯಮಿತ್ರ ಶುಂಗನಿಂದ ಹತ್ಯೆಯಾದನು. https://en.wikipedia.org/wiki/Brihadratha_Maurya"
   },
   {
     "q": "ಭಾರತದ ಅತ್ಯಂತ ಪ್ರಾಚೀನ ಪರ್ವತ ಶ್ರೇಣಿ ಯಾವುದು?",
     "o": [
-      "ಆ್ಯರಾವಲ್ಲಿ ಪರ್ವತಗಳು",
       "ಹಿಮಾಲಯ",
       "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು",
-      "ವಿಂದ್ಯ ಪರ್ವತಗಳು"
+      "ಅರಾವಳಿ ಪರ್ವತಗಳು",
+      "ವಿಂಧ್ಯ ಪರ್ವತಗಳು"
     ],
-    "a": 0,
-    "e": "aravalli range is among the oldest fold mountain systems in the world."
+    "a": 2,
+    "e": "ಅರಾವಳಿ ಪರ್ವತ ಶ್ರೇಣಿಯು ಭಾರತದ ಅತ್ಯಂತ ಪ್ರಾಚೀನ ಮಡಿಕೆ ಪರ್ವತ ಶ್ರೇಣಿಯಾಗಿದೆ. https://en.wikipedia.org/wiki/Aravalli_Range"
   },
   {
     "q": "ಸೂರ್ಯನ ಬೆಳಕು ಭೂಮಿಯನ್ನು ತಲುಪಲು ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಎಷ್ಟು?",
     "o": [
-      "ಸುಮಾರು 8 ನಿಮಿಷಗಳು",
+      "ಸುಮಾರು 1 ಗಂಟೆ",
       "ಸುಮಾರು 2 ನಿಮಿಷಗಳು",
       "ಸುಮಾರು 15 ನಿಮಿಷಗಳು",
-      "ಸುಮಾರು 1 ಗಂಟೆ"
+      "ಸುಮಾರು 8 ನಿಮಿಷಗಳು"
     ],
-    "a": 0,
-    "e": "sunlight travels across space taking roughly eight minutes to reach earth."
+    "a": 3,
+    "e": "ಸೂರ್ಯನ ಬೆಳಕು ಭೂಮಿಯನ್ನು ತಲುಪಲು ಸುಮಾರು 8.3 ನಿಮಿಷ (ಸುಮಾರು 8 ನಿಮಿಷ) ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. https://en.wikipedia.org/wiki/Speed_of_light"
   },
   {
     "q": "ಜೈನ ಧರ್ಮದ ಪ್ರಮುಖ ತ್ರಿರತ್ನಗಳಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವುದು ಸೇರಿಲ್ಲ?",
     "o": [
-      "ಸಮ್ಯಕ್ ಧನ",
-      "ಸಮ್ಯಕ್ ದರ್ಶನ",
       "ಸಮ್ಯಕ್ ಜ್ಞಾನ",
+      "ಸಮ್ಯಕ್ ದರ್ಶನ",
+      "ಸಮ್ಯಕ್ ಧನ",
       "ಸಮ್ಯಕ್ ಚಾರಿತ್ರ್ಯ"
     ],
-    "a": 0,
-    "e": "the three jewels of jainism are right faith, right knowledge, and right conduct."
+    "a": 2,
+    "e": "ಜೈನ ಧರ್ಮದ ತ್ರಿರತ್ನಗಳು ಸಮ್ಯಕ್ ದರ್ಶನ, ಸಮ್ಯಕ್ ಜ್ಞಾನ ಮತ್ತು ಸಮ್ಯಕ್ ಚಾರಿತ್ರ್ಯ; ಸಮ್ಯಕ್ ಧನ ಸೇರಿಲ್ಲ. https://en.wikipedia.org/wiki/Ratnatraya"
   },
   {
-    "q": "ಹರಪ್ಪ ನಾಗರಿಕತೆಯು ಯಾವ ನದಿಯ ದಡದಲ್ಲಿ ನೆಲೆಸಿತ್ತು?",
+    "q": "ಹರಪ್ಪಾ ನಗರವು ಯಾವ ನದಿಯ ದಡದಲ್ಲಿ ನೆಲೆಸಿತ್ತು?",
     "o": [
-      "ರಾವಿ",
       "ಸಿಂಧೂ",
+      "ರಾವಿ",
       "ಸಟ್ಲೆಜ್",
       "ಚೀನಾಬ್"
     ],
-    "a": 0,
-    "e": "the archaeological site of harappa is located on the left bank of the ravi river."
+    "a": 1,
+    "e": "ಪ್ರಾಚೀನ ಹರಪ್ಪಾ ನಗರವು ಪಂಜಾಬ್ ಪ್ರದೇಶದ ರಾವಿ ನದಿಯ ಹಳೆಯ ದಡದಲ್ಲಿ ನೆಲೆಸಿತ್ತು. https://en.wikipedia.org/wiki/Harappa"
   },
   {
     "q": "ಭೂಮಿಯ ಅಕ್ಷದ ಓರೆಯ ಕೋನ ಎಷ್ಟು?",
@@ -1130,6 +1097,6 @@
       "90 ಡಿಗ್ರಿ"
     ],
     "a": 0,
-    "e": "earth's rotational axis is tilted at an angle of approximately 23.5 degrees."
+    "e": "ಭೂಮಿಯ ಅಕ್ಷದ ಓರೆಯ ಕೋನವು ಸುಮಾರು 23.4° (ಸಾಮಾನ್ಯವಾಗಿ 23.5°) ಆಗಿದ್ದು ಋತುಮಾನಕ್ಕೆ ಕಾರಣ. https://en.wikipedia.org/wiki/Axial_tilt"
   }
-}
+]
