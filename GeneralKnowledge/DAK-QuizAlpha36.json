@@ -3,155 +3,155 @@
     "q": "ರಿಸರ್ವ್ ಬ್ಯಾಂಕು ತಾನು ಪಡೆಯುವ ಸಾಲದ ಮೇಲೆ ನೀಡುವ ಬಡ್ಡಿಯ ದರವನ್ನು ಎನ್ನುತ್ತೇವೆ.",
     "o": [
       "ಬ್ಯಾಂಕ್ ರೇಟ್",
-      "ರೆಪೋ ರೇಟ್",
       "ರಿವರ್ಸ್ ರೆಪೊ ರೇಟ್",
+      "ರೆಪೋ ರೇಟ್",
       "ಮಾರ್ಜಿನಲ್ ಸ್ಟ್ಯಾಂಡಿಂಗ್ ಫೆಸಿಲಿಟಿ"
     ],
-    "a": 2,
-    "e": "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ವಾಣಿಜ್ಯ ಬ್ಯಾಂಕ್‌ಗಳಿಂದ ಸ್ವೀಕರಿಸುವ ಅಲ್ಪಕಾಲದ ಸಾಲದ ಮೇಲಿನ ಬಡ್ಡಿ ದರವನ್ನು ರಿವರ್ಸ್ ರೆಪೋ ರೇಟ್ ಎನ್ನಲಾಗುತ್ತದೆ."
+    "a": 1,
+    "e": "ವಾಣಿಜ್ಯ ಬ್ಯಾಂಕ್‌ಗಳಿಂದ RBI ಪಡೆಯುವ ಅಲ್ಪಾವಧಿ ಸಾಲದ ಬಡ್ಡಿ ದರವೇ ರಿವರ್ಸ್ ರೆಪೋ ರೇಟ್. https://en.wikipedia.org/wiki/Liquidity_adjustment_facility"
   },
   {
     "q": "ಸಾಂವಿಧಾನಿಕ ಸಭೆಯ ಬೇಡಿಕೆಯನ್ನು ಬ್ರಿಟಿಷ್ ಸರ್ಕಾರದ ಯಾವ ಪ್ರಸ್ತಾವನೆಯಲ್ಲಿ ತತ್ವಶಃ ಅಂಗೀಕರಿಸಲಾಯಿತು?",
     "o": [
       "ಗಾಂಧಿ - ಇರ್ವಿನ್ ಒಪ್ಪಂದ",
-      "ಆಗಸ್ಟ್ ಆಫರ್",
       "ಕ್ಯಾಬಿನೆಟ್ ಮಿಷನ್",
+      "ಆಗಸ್ಟ್ ಆಫರ್",
       "ಕ್ರಿಪ್ಸ್ ಮಿಷನ್"
     ],
-    "a": 1,
-    "e": "ಬ್ರಿಟಿಷ್ ಸರ್ಕಾರದ ಆಗಸ್ಟ್ ಆಫರ್ (1940) ಪ್ರಸ್ತಾವನೆಯಲ್ಲಿ ಭಾರತೀಯರ ಸಾಂವಿಧಾನಿಕ ಸಭೆಯ ರಚನೆಯ ಬೇಡಿಕೆಯನ್ನು ಮೊದಲ ಬಾರಿಗೆ ಅಂಗೀಕರಿಸಲಾಯಿತು."
+    "a": 2,
+    "e": "1940ರ ಆಗಸ್ಟ್ ಆಫರ್‌ನಲ್ಲಿ ಭಾರತೀಯರ ಸಾಂವಿಧಾನಿಕ ಸಭೆಯ ಬೇಡಿಕೆಯನ್ನು ಬ್ರಿಟಿಷ್ ಸರ್ಕಾರ ತತ್ವಶಃ ಒಪ್ಪಿತು. https://en.wikipedia.org/wiki/August_Offer"
   },
   {
     "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದರ ಅದಿರುಗಳು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
     "o": [
-      "ಬಾಕ್ಸೆಟ್ = ಅಲ್ಯುಮಿನಿಯಂ",
-      "ಮೊನಾಕ್ಸೆಡ್ = ಥೋರಿಯಂ",
+      "ಬಾಕ್ಸೈಟ್ = ಅಲ್ಯುಮಿನಿಯಂ",
       "ಮೆಲಾಚೈಟ್ = ತಾಮ್ರ",
-      "ಪಿಂಚ್‌ ಬ್ಲೆಂಡ್ = ಸತು"
+      "ಮೊನಾಜೈಟ್ = ಥೋರಿಯಂ",
+      "ಪಿಚ್‌ಬ್ಲೆಂಡ್ = ಸತು"
     ],
     "a": 3,
-    "e": "ಪಿಚ್‌ಬ್ಲೆಂಡ್ ಯುರೇನಿಯಂ ಲೋಕದ ಪ್ರಮುಖ ಅದಿರು ಆಗಿದೆ, ಸತುವಿನದಲ್ಲ."
+    "e": "ಪಿಚ್‌ಬ್ಲೆಂಡ್ ಯುರೇನಿಯಂ ಲೋಹದ ಪ್ರಮುಖ ಅದಿರು, ಸತುವಿನದಲ್ಲ. https://www.britannica.com/science/pitchblende"
   },
   {
     "q": "ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯಗಳ ನಡುವಿನ ಹಣಕಾಸು ಸಂಬಂಧಗಳು ಹಾಗೂ ತೆರಿಗೆ ಹಂಚಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಲು ಪ್ರತಿ ಐದು ವರ್ಷಗಳಿಗೊಮ್ಮೆ ರಾಷ್ಟ್ರಪತಿಗಳು ನೇಮಕ ಮಾಡುವ ಸಾಂವಿಧಾನಿಕ ಸಂಸ್ಥೆ ಯಾವುದು?",
     "o": [
-      "ಇಂಟರ್ ಸ್ಟೇಟ್ ಕೌನ್ಸಿಲ್",
-      "ಜೋನಲ್ ಕೌನ್ಸಿಲ್",
       "ಫಿನಾನ್ಸ್ ಕಮಿಷನ್",
-      "ಇಂಟರ್ ಸ್ಟೇಟ್ ಕಮಿಷನ್"
+      "ಇಂಟರ್ ಸ್ಟೇಟ್ ಕಮಿಷನ್",
+      "ಇಂಟರ್ ಸ್ಟೇಟ್ ಕೌನ್ಸಿಲ್",
+      "ಜೋನಲ್ ಕೌನ್ಸಿಲ್"
     ],
-    "a": 2,
-    "e": "ಸಂವಿಧಾನದ ವಿಧಿ 280 ರ ಪ್ರಕಾರ ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯಗಳ ನಡುವಿನ ಹಣಕಾಸು ಹಂಚಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಲು ಹಣಕಾಸು ಆಯೋಗವನ್ನು (Finance Commission) ನೇಮಿಸಲಾಗುತ್ತದೆ."
+    "a": 0,
+    "e": "ವಿಧಿ 280ರಂತೆ ರಾಷ್ಟ್ರಪತಿ ಪ್ರತಿ 5 ವರ್ಷಕ್ಕೊಮ್ಮೆ ಹಣಕಾಸು ಆಯೋಗ ನೇಮಿಸುತ್ತಾರೆ. https://en.wikipedia.org/wiki/Sixteenth_Finance_Commission"
   },
   {
     "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಹಣಕಾಸು ಸಂಸ್ಥೆ/ಬ್ಯಾಂಕ್ ತನ್ನ ಕೇಂದ್ರ ಕಛೇರಿಯನ್ನು ಮುಂಬೈನಲ್ಲಿ ಹೊಂದಿದೆ?",
     "o": [
-      "ನ್ಯಾಷನಲ್ ಹೌಸಿಂಗ್ ಬ್ಯಾಂಕ್",
       "SIDBI",
-      "ಮುದ್ರಾ ಬ್ಯಾಂಕ್",
-      "ಮಹಿಳಾ ಬ್ಯಾಂಕ್"
+      "ಮಹಿಳಾ ಬ್ಯಾಂಕ್",
+      "ನ್ಯಾಷನಲ್ ಹೌಸಿಂಗ್ ಬ್ಯಾಂಕ್",
+      "ಮುದ್ರಾ ಬ್ಯಾಂಕ್"
     ],
-    "a": 1,
-    "e": "ಸಣ್ಣ ಕೈಗಾರಿಕೆಗಳ ಅಭಿವೃದ್ಧಿ ಬ್ಯಾಂಕ್ (SIDBI) ಮುಂಬೈನಲ್ಲಿ ತನ್ನ ಪ್ರಧಾನ ಕಚೇರಿಯನ್ನು ಹೊಂದಿದೆ (NHB ನವದೆಹಲಿಯಲ್ಲಿದೆ)."
+    "a": 3,
+    "e": "MUDRA ಬ್ಯಾಂಕ್ ಕೇಂದ್ರ ಕಚೇರಿ ಮುಂಬೈನಲ್ಲಿದೆ (SIDBI ಲಕ್ನೋ, NHB ನವದೆಹಲಿ). https://en.wikipedia.org/wiki/Micro_Units_Development_and_Refinance_Agency_Bank"
   },
   {
     "q": "ಭಾರತೀಯ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯ ಅಡಿಯಲ್ಲಿ ಪಂಚಾಯತಿಗಳಿಗೆ ಸಾಂವಿಧಾನಿಕ ಸ್ಥಾನಮಾನವನ್ನು ನೀಡಲಾಗಿದೆ?",
     "o": [
-      "233",
       "239",
-      "229",
-      "243"
+      "243",
+      "233",
+      "229"
     ],
-    "a": 3,
-    "e": "ಸಂವಿಧಾನದ 243 ನೇ ವಿಧಿಯು ಸ್ಥಳೀಯ ಸ್ವಯಂ ಸರ್ಕಾರವಾದ ಪಂಚಾಯತ್‌ಗಳಿಗೆ ಸಾಂವಿಧಾನಿಕ ಸ್ಥಾನಮಾನವನ್ನು ಒದಗಿಸುತ್ತದೆ."
+    "a": 1,
+    "e": "73ನೇ ತಿದ್ದುಪಡಿ (1992) ಮೂಲಕ ವಿಧಿ 243 (ಭಾಗ IX) ಪಂಚಾಯತ್‌ಗಳಿಗೆ ಸಾಂವಿಧಾನಿಕ ಸ್ಥಾನಮಾನ ನೀಡಿತು. https://secforuts.mha.gov.in/73rd-amendment-of-panchayati-raj-in-india/"
   },
   {
     "q": "ರಾಜ್ಯ ನಿರ್ದೇಶಕ ತತ್ವಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆ ಸರಿಯಾಗಿಲ್ಲ?",
     "o": [
-      "ಇವುಗಳು ದೇಶದಲ್ಲಿ ರಾಜಕೀಯ ಪ್ರಜಾಪ್ರಭುತ್ವವನ್ನು ಜಾರಿಗೊಳಿಸುವ ಗುರಿಯನ್ನು ಹೊಂದಿವೆ.",
+      "ಇವುಗಳು ರಾಜಕೀಯ ಮತ್ತು ನೈತಿಕ ನಿರ್ಬಂಧಗಳನ್ನು ಹೊಂದಿವೆ",
       "ಇವುಗಳನ್ನು ಸ್ವಯಂ ಚಾಲಿತವಾಗಿ ಜಾರಿಗೊಳಿಸಲಾಗುವುದಿಲ್ಲ ಮತ್ತು ಅನುಷ್ಠಾನಕ್ಕೆ ಶಾಸನದ ಅಗತ್ಯವಿರುತ್ತದೆ",
-      "ರಾಜ್ಯನೀತಿ ನಿರ್ದೇಶನ ತತ್ವಗಳು ಪ್ರಕೃತಿಯಲ್ಲಿ ನ್ಯಾಯ ಸಮ್ಮತವಲ್ಲ",
-      "ಇವುಗಳು ರಾಜಕೀಯ ಮತ್ತು ನೈತಿಕ ನಿರ್ಬಂಧಗಳನ್ನು ಹೊಂದಿವೆ"
+      "ಇವುಗಳು ದೇಶದಲ್ಲಿ ರಾಜಕೀಯ ಪ್ರಜಾಪ್ರಭುತ್ವವನ್ನು ಜಾರಿಗೊಳಿಸುವ ಗುರಿಯನ್ನು ಹೊಂದಿವೆ.",
+      "ರಾಜ್ಯನೀತಿ ನಿರ್ದೇಶನ ತತ್ವಗಳು ಪ್ರಕೃತಿಯಲ್ಲಿ ನ್ಯಾಯ ಸಮ್ಮತವಲ್ಲ"
     ],
-    "a": 0,
-    "e": "ರಾಜ್ಯ ನೀತಿ ನಿರ್ದೇಶಕ ತತ್ವಗಳು ದೇಶದಲ್ಲಿ ಸಾಮಾಜಿಕ ಮತ್ತು ಆರ್ಥಿಕ ಪ್ರಜಾಪ್ರಭುತ್ವವನ್ನು ಸ್ಥಾಪಿಸುವ ಗುರಿ ಹೊಂದಿವೆ."
+    "a": 2,
+    "e": "ರಾಜ್ಯ ನೀತಿ ನಿರ್ದೇಶಕ ತತ್ವಗಳು ಸಾಮಾಜಿಕ ಮತ್ತು ಆರ್ಥಿಕ ಪ್ರಜಾಪ್ರಭುತ್ವದ ಗುರಿ ಹೊಂದಿವೆ (ರಾಜಕೀಯವಲ್ಲ). https://en.wikipedia.org/wiki/Directive_Principles_in_India"
   },
   {
     "q": "ಸಾರ್ವಜನಿಕ ಹಿತಾಸಕ್ತಿ ಮೊಕದ್ದಮೆ (PIL) ಯ ಪರಿಕಲ್ಪನೆ ಮೂಲತಃ ಎಲ್ಲಿ ಹುಟ್ಟಿಕೊಂಡಿತು?",
     "o": [
-      "ಬ್ರಿಟನ್",
       "ಅಮೇರಿಕಾ",
-      "ಭಾರತ",
-      "ಕೆನಡಾ"
+      "ಕೆನಡಾ",
+      "ಬ್ರಿಟನ್",
+      "ಭಾರತ"
     ],
-    "a": 1,
-    "e": "ಸಾರ್ವಜನಿಕ ಹಿತಾಸಕ್ತಿ ಮೊಕದ್ದಮೆ (PIL) ಪರಿಕಲ್ಪನೆಯು ಅಮೇರಿಕಾದ ಕಾನೂನು ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಹುಟ್ಟಿಕೊಂಡಿತು."
+    "a": 0,
+    "e": "ಸಾರ್ವಜನಿಕ ಹಿತಾಸಕ್ತಿ ಮೊಕದ್ದಮೆ (PIL) ಪರಿಕಲ್ಪನೆ ಅಮೇರಿಕಾದಲ್ಲಿ ಹುಟ್ಟಿಕೊಂಡಿತು. https://en.wikipedia.org/wiki/Public_interest_law"
   },
   {
     "q": "ಚುನಾಯಿತ ಅಭ್ಯರ್ಥಿ ಪ್ರಮಾಣ ವಚನ ಸ್ವೀಕರಿಸಿದ ನಂತರ ಎಷ್ಟು ದಿನಗಳ ಒಳಗೆ ತನ್ನ ಆಸ್ತಿ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆಗಳ ಘೋಷಣೆಯನ್ನು ಸಲ್ಲಿಸಬೇಕು?",
     "o": [
-      "60 ದಿನಗಳು",
-      "120 ದಿನಗಳು",
+      "180 ದಿನಗಳು",
       "90 ದಿನಗಳು",
-      "180 ದಿನಗಳು"
+      "120 ದಿನಗಳು",
+      "60 ದಿನಗಳು"
     ],
-    "a": 2,
-    "e": "ಚುನಾಯಿತ ಪ್ರತಿನಿಧಿಗಳು ನಿಗದಿತ 90 ದಿನಗಳ ಅವಧಿಯೊಳಗೆ ತಮ್ಮ ಆಸ್ತಿ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆಗಳ ವಿವರಗಳನ್ನು ಸಲ್ಲಿಸುವುದು ಕಡ್ಡಾಯವಾಗಿರುತ್ತದೆ."
+    "a": 1,
+    "e": "RPA 1951 ಕಲಂ 75A ಪ್ರಕಾರ ಸಂಸದರು ಪ್ರಮಾಣ ವಚನದ 90 ದಿನಗಳಲ್ಲಿ ಆಸ್ತಿ ವಿವರ ಸಲ್ಲಿಸಬೇಕು. https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/2167LS%20AS%20INTRO.pdf?source=legislation"
   },
   {
     "q": "ಈ ಕೆಳಗಿನ ಯಾವುದರ ತೀವ್ರ ಕೊರತೆಯಿಂದ ಹಸುಗಳಲ್ಲಿ ಹಾಲು ಜ್ವರ (Milk Fever) ಉಂಟಾಗುತ್ತದೆ?",
     "o": [
-      "ಫಾಸ್ಫೇಟ್",
       "ಕಬ್ಬಿಣ",
+      "ಫಾಸ್ಫೇಟ್",
       "ಐಯೋಡಿನ್",
       "ಕ್ಯಾಲ್ಸಿಯಂ"
     ],
     "a": 3,
-    "e": "ರಕ್ತದಲ್ಲಿ ಕ್ಯಾಲ್ಸಿಯಂ ಅಂಶವು ತೀವ್ರವಾಗಿ ಕುಸಿತಗೊಳ್ಳುವುದರಿಂದ ಹಸುಗಳಲ್ಲಿ ಹಾಲು ಜ್ವರ ರೋಗ ಬರುತ್ತದೆ."
+    "e": "ರಕ್ತದಲ್ಲಿ ಕ್ಯಾಲ್ಸಿಯಂ ತೀವ್ರ ಕೊರತೆಯಿಂದ ಹಸುಗಳಲ್ಲಿ ಹಾಲು ಜ್ವರ (Milk Fever) ಬರುತ್ತದೆ. https://en.wikipedia.org/wiki/Milk_fever"
   },
   {
     "q": "ಯಕೃತ್ತು (ಪಿತ್ತ ಜನಕಾಂಗ) ನ ಪ್ರಮುಖ ಕಾರ್ಯಗಳಲ್ಲಿ ಒಂದೇನು?",
     "o": [
-      "ಉಸಿರಾಟದ ಕ್ರಿಯೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು",
       "ಗ್ಲುಕೋಸ್‌ನ್ನು ಗ್ಲೈಕೋಜೆನ್ ಆಗಿ ಸಂಗ್ರಹಿಸುವುದು",
       "ವಿಸರ್ಜನಾ ಕ್ರಿಯೆಯನ್ನು ನೇರವಾಗಿ ನಿರ್ವಹಿಸುವುದು",
+      "ಉಸಿರಾಟದ ಕ್ರಿಯೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು",
       "ರಕ್ತವನ್ನು ಆಮ್ಲಜನಕೀಕರಿಸುವುದು"
     ],
-    "a": 1,
-    "e": "ಯಕೃತು ಅಧಿಕ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಗ್ಲೈಕೋಜೆನ್ ರೂಪದಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ ಅಗತ್ಯವಿದ್ದಾಗ ಬಿಡುಗಡೆ ಮಾಡುತ್ತದೆ."
+    "a": 0,
+    "e": "ಯಕೃತ್ತು ಹೆಚ್ಚುವರಿ ಗ್ಲುಕೋಸ್ ಅನ್ನು ಗ್ಲೈಕೋಜೆನ್ ಆಗಿ ಸಂಗ್ರಹಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Glycogen"
   },
   {
     "q": "ಸಾಮಾನ್ಯವಾಗಿ ಮುನ್ಸಿಪಲ್ ಸರಬರಾಜಿನ ನೀರಿನ ಸೋಂಕು ನಿವಾರಕ ಸಂಸ್ಕರಣೆಗೆ ಯಾವ ರಾಸಾಯನಿಕವನ್ನು ಬಳಸುತ್ತಾರೆ?",
     "o": [
-      "ಹೀಲಿಯಂ ಅನಿಲ",
+      "ಅಯೋಡಿನ್ ಅನಿಲ",
       "ನೈಟ್ರೋಜನ್ ಅನಿಲ",
-      "ಕ್ಲೋರಿನ್ ಅನಿಲ",
-      "ಅಯೋಡಿನ್ ಅನಿಲ"
+      "ಹೀಲಿಯಂ ಅನಿಲ",
+      "ಕ್ಲೋರಿನ್ ಅನಿಲ"
     ],
-    "a": 2,
-    "e": "ನೀರಿನಲ್ಲಿರುವ ರೋಗಕಾರಕ ಸೂಕ್ಷ್ಮಾಣು ಜೀವಿಗಳನ್ನು ನಾಶಪಡಿಸಲು ಕ್ಲೋರಿನ್ ಅನಿಲವನ್ನು ಸೋಂಕು ನಿವಾರಕವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ."
+    "a": 3,
+    "e": "ನೀರಿನ ಸೂಕ್ಷ್ಮಾಣು ನಾಶಕ್ಕೆ ಕ್ಲೋರಿನ್ ಅನಿಲವನ್ನು ಸೋಂಕು ನಿವಾರಕವಾಗಿ ಬಳಸುತ್ತಾರೆ. https://en.wikipedia.org/wiki/Water_chlorination"
   },
   {
     "q": "ಮೋಡ ಕವಿದ ರಾತ್ರಿಗಳಲ್ಲಿ ಶಾಂತ ರಾತ್ರಿಗಳಿಗಿಂತ ಕಡಿಮೆ ಇಬ್ಬನಿ ಉಂಟಾಗಲು ಪ್ರಮುಖ ಕಾರಣವೇನು?",
     "o": [
       "ಇಬ್ಬನಿಯನ್ನು ಮೋಡಗಳು ಹೀರಿಕೊಳ್ಳುವುದು",
+      "ವಿಕಿರಣ ದರ ಕಡಿಮೆಯಾಗುವುದು",
       "ವಿಕಿರಣ ದರ ಹೆಚ್ಚಾಗುವುದು",
-      "ಮೋಡಗಳು ತೇವಾಂಶವನ್ನು ಹರಡುವುದು",
-      "ವಿಕಿರಣ ದರ ಕಡಿಮೆಯಾಗುವುದು"
+      "ಮೋಡಗಳು ತೇವಾಂಶವನ್ನು ಹರಡುವುದು"
     ],
-    "a": 3,
-    "e": "ಮೋಡಗಳು ಭೂಮಿಯ ಶಾಖವನ್ನು ಮರಳಿ ಪ್ರತಿಫಲಿಸುವುದರಿಂದ ಶಾಖ ವಿಕಿರಣ ದರ ತಗ್ಗಿ ನೆಲ ಬೇಗ ತಂಪಾಗುವುದಿಲ್ಲ; ಆದ್ದರಿಂದ ಇಬ್ಬನಿ ರಚನೆ ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+    "a": 1,
+    "e": "ಮೋಡಗಳು ಶಾಖ ವಿಕಿರಣ ದರ ತಗ್ಗಿಸುವುದರಿಂದ ನೆಲ ಬೇಗ ತಂಪಾಗದೆ ಇಬ್ಬನಿ ಕಡಿಮೆಯಾಗುತ್ತದೆ. https://www.britannica.com/science/dew"
   },
   {
     "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಭಾರತೀಯ ರಾಜ್ಯವು ಮಯನ್ಮಾರ್‌ನೊಂದಿಗೆ ಅಂತಾರಾಷ್ಟ್ರೀಯ ಗಡಿಯನ್ನು ಹಂಚಿಕೊಳ್ಳುವುದಿಲ್ಲ?",
     "o": [
-      "ನಾಗಾಲ್ಯಾಂಡ್",
       "ಅಸ್ಸಾಂ",
+      "ನಾಗಾಲ್ಯಾಂಡ್",
       "ಮಣಿಪುರ",
       "ಅರುಣಾಚಲ ಪ್ರದೇಶ"
     ],
-    "a": 1,
-    "e": "ಅಸ್ಸಾಂ ರಾಜ್ಯವು ಮಯನ್ಮಾರ್ ದೇಶದೊಂದಿಗೆ ಯಾವುದೇ ಅಂತಾರಾಷ್ಟ್ರೀಯ ಗಡಿಯನ್ನು ಹಂಚಿಕೊಳ್ಳುವುದಿಲ್ಲ (ಅರುಣಾಚಲ ಪ್ರದೇಶ, ನಾಗಾಲ್ಯಾಂಡ್, ಮಣಿಪುರ ಮತ್ತು ಮಿಜೋರಾಂ ಹಂಚಿಕೊಳ್ಳುತ್ತವೆ)."
+    "a": 0,
+    "e": "ಅಸ್ಸಾಂ ಮಯನ್ಮಾರ್ ಗಡಿ ಹಂಚಿಕೊಳ್ಳುವುದಿಲ್ಲ (ಅರುಣಾಚಲ, ನಾಗಾಲ್ಯಾಂಡ್, ಮಣಿಪುರ, ಮಿಜೋರಾಂ ಹಂಚಿಕೊಳ್ಳುತ್ತವೆ). https://en.wikipedia.org/wiki/India%E2%80%93Myanmar_border"
   },
   {
     "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಜೋಡಿ ರಾಜ್ಯಗಳು ಪ್ರಾದೇಶಿಕ ಗ್ರಾಮೀಣ ಬ್ಯಾಂಕ್‌ಗಳನ್ನು (RRBs) ಒಳಗೊಂಡಿಲ್ಲ?",
@@ -162,743 +162,688 @@
       "ಗೋವಾ ಮತ್ತು ನಾಗಾಲ್ಯಾಂಡ್"
     ],
     "a": 2,
-    "e": "ಸಿಕ್ಕಿಂ ಮತ್ತು ಗೋವಾ ರಾಜ್ಯಗಳಲ್ಲಿ ಯಾವುದೇ ಪ್ರಾದೇಶಿಕ ಗ್ರಾಮೀಣ ಬ್ಯಾಂಕ್‌ಗಳು (RRB) ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿಲ್ಲ."
+    "e": "ಸಿಕ್ಕಿಂ ಮತ್ತು ಗೋವಾ ರಾಜ್ಯಗಳಲ್ಲಿ ಯಾವುದೇ ಪ್ರಾದೇಶಿಕ ಗ್ರಾಮೀಣ ಬ್ಯಾಂಕ್‌ಗಳು (RRB) ಇಲ್ಲ. https://en.wikipedia.org/wiki/Regional_rural_bank"
   },
   {
     "q": "ಭಾರತದ ಕೆಳಗಿನ ರಾಜ್ಯಗಳನ್ನು ಅವುಗಳ ಭೌಗೋಳಿಕ ವಿಸ್ತೀರ್ಣದ ಅವರೋಹಣ (ದೊಡ್ಡದರಿಂದ ಚಿಕ್ಕದಕ್ಕೆ) ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿ.",
     "o": [
-      "ಮಧ್ಯ ಪ್ರದೇಶ - ಆಂದ್ರ ಪ್ರದೇಶ - ಉತ್ತರ ಪ್ರದೇಶ - ಮಹಾರಾಷ್ಟ್ರ",
+      "ಮಧ್ಯ ಪ್ರದೇಶ - ಮಹಾರಾಷ್ಟ್ರ - ಆಂದ್ರ ಪ್ರದೇಶ - ಉತ್ತರ ಪ್ರದೇಶ",
       "ಮಧ್ಯ ಪ್ರದೇಶ - ಮಹಾರಾಷ್ಟ್ರ - ಉತ್ತರ ಪ್ರದೇಶ - ಆಂದ್ರ ಪ್ರದೇಶ",
       "ಆಂದ್ರ ಪ್ರದೇಶ - ಉತ್ತರ ಪ್ರದೇಶ - ಮಹಾರಾಷ್ಟ್ರ - ಮಧ್ಯ ಪ್ರದೇಶ",
-      "ಮಧ್ಯ ಪ್ರದೇಶ - ಮಹಾರಾಷ್ಟ್ರ - ಆಂದ್ರ ಪ್ರದೇಶ - ಉತ್ತರ ಪ್ರದೇಶ"
+      "ಮಧ್ಯ ಪ್ರದೇಶ - ಆಂದ್ರ ಪ್ರದೇಶ - ಉತ್ತರ ಪ್ರದೇಶ - ಮಹಾರಾಷ್ಟ್ರ"
     ],
     "a": 1,
-    "e": "ವಿಸ್ತೀರ್ಣದ ಅವರೋಹಣ ಕ್ರಮದಲ್ಲಿ ಮಧ್ಯ ಪ್ರದೇಶ, ಮಹಾರಾಷ್ಟ್ರ, ಉತ್ತರ ಪ್ರದೇಶ ಮತ್ತು ಆಂದ್ರ ಪ್ರದೇಶ (ವಿಭಜಿತ) ಸರಿಯಾದ ಕ್ರಮವಾಗಿದೆ."
+    "e": "ವಿಸ್ತೀರ್ಣ: MP 308,252 > MH 307,713 > UP 240,928 > AP 162,968 ಚ.ಕಿ.ಮೀ. https://simple.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_area"
   },
   {
     "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಭಾರತದ (ವಿಶೇಷವಾಗಿ ಹಿಮಾಲಯ ಮತ್ತು ಉತ್ತರ ಭಾಗದ) ಭೂಕಂಪಗಳ ಹಿಂದಿನ ಪ್ರಮುಖ ಕಾರಣ ಯಾವುದು?",
     "o": [
-      "ಜ್ವಾಲಾಮುಖಿ ಚಲನೆ",
+      "ಭೂಗತ ಭೂಕುಸಿತ",
       "ಉಷ್ಣವಲಯದ ಮಾನ್ಸೂನ್ ಹವಾಮಾನ",
       "ಟೆಕ್ಟೋನಿಕ್ ಚಲನೆ",
-      "ಭೂಗತ ಭೂಕುಸಿತ"
+      "ಜ್ವಾಲಾಮುಖಿ ಚಲನೆ"
     ],
     "a": 2,
-    "e": "ಭಾರತೀಯ ಫಲಕ ಮತ್ತು ಯುರೇಷಿಯನ್ ಫಲಕಗಳ ಟೆಕ್ಟೋನಿಕ್ ಚಲನೆ ಮತ್ತು ಘರ್ಷಣೆಯು ಭಾರತದಲ್ಲಿ ಭೂಕಂಪಗಳು ಸಂಭವಿಸಲು ಪ್ರಮುಖ ಕಾರಣವಾಗಿದೆ."
+    "e": "ಭಾರತೀಯ ಮತ್ತು ಯುರೇಷಿಯನ್ ಫಲಕಗಳ ಟೆಕ್ಟೋನಿಕ್ ಚಲನೆಯು ಭೂಕಂಪಗಳಿಗೆ ಪ್ರಮುಖ ಕಾರಣ. https://en.wikipedia.org/wiki/Indian_plate"
   },
   {
     "q": "ಅಶೋಕನ ಶಾಸನಗಳಲ್ಲಿ ಬಳಸಲಾದ ಬ್ರಾಹ್ಮಿ ಲಿಪಿಯನ್ನು 1837 ರಲ್ಲಿ ಮೊದಲು ಅರ್ಥೈಸಿದವರು ಯಾರು?",
     "o": [
-      "ಮ್ಯಾಕ್ಸ್‌ ಮುಲ್ಲರ್",
+      "ಜೇಮ್ಸ್ ಪ್ರಿನ್ಸೆಪ್",
       "ಮಾರ್ಟಿಮರ್ ವೀಲರ್",
-      "ಫೆಡ್ರಿಕ್ ಸೀಜರ್",
-      "ಜೇಮ್ಸ್ ಪ್ರಿನ್ಸೆಪ್"
+      "ಮ್ಯಾಕ್ಸ್‌ ಮುಲ್ಲರ್",
+      "ಫೆಡ್ರಿಕ್ ಸೀಜರ್"
     ],
-    "a": 3,
-    "e": "ಜೇಮ್ಸ್ ಪ್ರಿನ್ಸೆಪ್ ಅವರು 1837 ರಲ್ಲಿ ಮೊದಲು ಅಶೋಕನ ಬ್ರಾಹ್ಮಿ ಲಿಪಿಯ ಶಾಸನಗಳನ್ನು ಓದಿ ಅರ್ಥೈಸುವಲ್ಲಿ ಯಶಸ್ವಿಯಾದರು."
+    "a": 0,
+    "e": "ಜೇಮ್ಸ್ ಪ್ರಿನ್ಸೆಪ್ 1837ರಲ್ಲಿ ಅಶೋಕನ ಬ್ರಾಹ್ಮಿ ಲಿಪಿಯನ್ನು ಮೊದಲು ಅರ್ಥೈಸಿದರು. https://en.wikipedia.org/wiki/James_Prinsep"
   },
   {
     "q": "ಪ್ರಾಚೀನ ವೈದಿಕ ಸಾಹಿತ್ಯದಲ್ಲಿ ಯಾವ ನದಿಯನ್ನು 'ವಿಪಾಸ' ಎಂದು ಕರೆಯಲಾಗುತ್ತಿತ್ತು?",
     "o": [
-      "ಚಿನಾಬ್",
-      "ಬಿಯಾಸ್",
       "ಜೀಲಂ",
+      "ಬಿಯಾಸ್",
+      "ಚಿನಾಬ್",
       "ರಾವಿ"
     ],
     "a": 1,
-    "e": "ಪ್ರಾಚೀನ ವೈದಿಕ ಕಾಲದಲ್ಲಿ ಬಿಯಾಸ್ ನದಿಯನ್ನು 'ವಿಪಾಸ' ಎಂಬ ಹೆಸರಿನಿಂದ ಕರೆಯಲಾಗುತ್ತಿತ್ತು."
+    "e": "ಋಗ್ವೇದದಲ್ಲಿ ಬಿಯಾಸ್ ನದಿಯನ್ನು 'ವಿಪಾಸ' ಎಂದು ಕರೆಯಲಾಗುತ್ತಿತ್ತು. https://en.wikipedia.org/wiki/Beas_River"
   },
   {
     "q": "ಮೊಘಲ್ ದೊರೆ ಅಕ್ಬರ್ ವಿವಿಧ ಧರ್ಮಗಳ ತತ್ವಗಳ ಬಗ್ಗೆ ಚರ್ಚೆ ನಡೆಸಲು ಎಲ್ಲಿ 'ಇಬಾದತ್ ಖಾನಾ' ಸ್ಥಾಪಿಸಿದನು?",
     "o": [
-      "ಪಂಚ ಮಹಲ್",
+      "ಫತೇಪುರ್ ಸಿಕ್ರಿ",
       "ಜೋಧಾಬಾಯಿ ಅರಮನೆ",
       "ಬುಲಂದ್ ದರ್ವಾಜ",
-      "ಫತೇಪುರ್ ಸಿಕ್ರಿ"
+      "ಪಂಚ ಮಹಲ್"
     ],
-    "a": 3,
-    "e": "ಅಕ್ಬರ್ ವಿವಿಧ ಧರ್ಮಗಳ ಬಗ್ಗೆ ಚರ್ಚೆ ನಡೆಸಲು ಫತೇಪುರ್ ಸಿಕ್ರಿಯಲ್ಲಿ 'ಇಬಾದತ್ ಖಾನಾ'ವನ್ನು ನಿರ್ಮಿಸಿದ್ದನು."
+    "a": 0,
+    "e": "ಅಕ್ಬರ್ 1575ರಲ್ಲಿ ಫತೇಪುರ್ ಸಿಕ್ರಿಯಲ್ಲಿ 'ಇಬಾದತ್ ಖಾನಾ' ಸ್ಥಾಪಿಸಿದನು. https://en.wikipedia.org/wiki/Ibadat_Khana"
   },
   {
     "q": "ಹರ್ಬಿಲಾಸ್ ಶಾರ್ದಾ ಪ್ರಾಯೋಜಿಸಿದ 1929 ರ ಶಾರ್ದಾ ಕಾಯ್ದೆಯು ಭಾರತೀಯ ಸಮಾಜದಲ್ಲಿ ಯಾವ ಪದ್ಧತಿಯನ್ನು ತಡೆಯಲು ಜಾರಿಗೆ ಬಂದಿತು?",
     "o": [
+      "ವರದಕ್ಷಿಣೆ",
       "ಸತಿ ಪದ್ಧತಿ",
       "ವಿಧವೆಯ ಮರು ವಿವಾಹ",
-      "ಬಾಲ್ಯ ವಿವಾಹ",
-      "ವರದಕ್ಷಿಣೆ"
+      "ಬಾಲ್ಯ ವಿವಾಹ"
     ],
-    "a": 2,
-    "e": "1929 ರ ಶಾರ್ದಾ ಕಾಯ್ದೆಯು ಭಾರತದಲ್ಲಿ ಮಕ್ಕಳ ಅಂದರೆ ಬಾಲ್ಯ ವಿವಾಹ ಪದ್ಧತಿಯನ್ನು ಕಾನೂನುಬದ್ಧವಾಗಿ ತಡೆಯಲು ಜಾರಿಗೆ ಬಂದಿತು."
+    "a": 3,
+    "e": "1929ರ ಶಾರ್ದಾ ಕಾಯ್ದೆಯು ಭಾರತದಲ್ಲಿ ಬಾಲ್ಯ ವಿವಾಹ ತಡೆಯಲು ಜಾರಿಗೆ ಬಂದಿತು. https://en.wikipedia.org/wiki/Shareefa_Hamid_Ali"
   },
   {
     "q": "ಹೆಚ್ಚಿನ ಜ್ವರದ ಸ್ಥಿತಿಯಲ್ಲಿ ದೇಹದ ತಾಪಮಾನವನ್ನು ತಗ್ಗಿಸಲು ಬಳಸುವ ಔಷಧೀಯ ಪದಾರ್ಥಗಳನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
     "o": [
-      "Antiseptics",
+      "Antipyretics",
       "Antibiotics",
-      "Pyretics",
-      "Antipyretics"
+      "Antiseptics",
+      "Pyretics"
     ],
-    "a": 3,
-    "e": "ದೇಹದ ಉಷ್ಣತೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು ಜ್ವರ ನಿವಾರಿಸಲು ಆಂಟಿಪೈರೆಟಿಕ್ಸ್ (Antipyretics) ಔಷಧಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    "a": 0,
+    "e": "ಜ್ವರ ಇಳಿಸಿ ದೇಹದ ತಾಪಮಾನ ತಗ್ಗಿಸುವ ಔಷಧಿಗಳನ್ನು Antipyretics ಎನ್ನುವರು. https://en.wikipedia.org/wiki/Antipyretic"
   },
   {
     "q": "ಕೆಳಗಿನ ಯಾವ ಪೌಷ್ಟಿಕಾಂಶ ಕೊರತೆ ರೋಗವು ಪ್ರೋಟೀನ್‌ಗಳ ತೀವ್ರ ಕೊರತೆಯಿಂದ ಉಂಟಾಗುತ್ತದೆ?",
     "o": [
-      "ಗಾಯಿಟರ್",
-      "ಕ್ವಾಶಿಯೋರ್ಕರ್",
+      "ಆಸ್ಟಿಯೋ ಪೊರೋಸಿಸ್",
       "ರಕ್ತಹೀನತೆ",
-      "ಆಸ್ಟಿಯೋ ಪೊರೋಸಿಸ್"
+      "ಗಾಯಿಟರ್",
+      "ಕ್ವಾಶಿಯೋರ್ಕರ್"
     ],
-    "a": 1,
-    "e": "ಮಕ್ಕಳಲ್ಲಿ ಪ್ರೋಟೀನ್ ಕೊರತೆಯಿಂದ ಕ್ವಾಶಿಯೋರ್ಕರ್ (Kwashiorkor) ರೋಗ ಉಂಟಾಗುತ್ತದೆ."
+    "a": 3,
+    "e": "ಮಕ್ಕಳಲ್ಲಿ ತೀವ್ರ ಪ್ರೋಟೀನ್ ಕೊರತೆಯಿಂದ ಕ್ವಾಶಿಯೋರ್ಕರ್ ರೋಗ ಉಂಟಾಗುತ್ತದೆ. https://www.britannica.com/science/kwashiorkor"
   },
   {
     "q": "ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ಜೀವ ವೈವಿದ್ಯ ಪ್ರಾಧಿಕಾರ (NBA) ಅನ್ನು ಯಾವ ವರ್ಷದಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಯಿತು?",
     "o": [
-      "1988",
       "1992",
+      "1988",
       "2003",
       "1997"
     ],
     "a": 2,
-    "e": "ಜೀವವೈವಿಧ್ಯ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ (2002) ರ ಅಡಿಯಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ಜೀವವೈವಿದ್ಯ ಪ್ರಾಧಿಕಾರವನ್ನು 2003 ರಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಯಿತು."
+    "e": "ಜೀವವೈವಿಧ್ಯ ಕಾಯ್ದೆ (2002) ಅಡಿಯಲ್ಲಿ 2003ರಲ್ಲಿ NBA ಸ್ಥಾಪನೆಯಾಯಿತು (ಕೇಂದ್ರ: ಚೆನ್ನೈ). https://www.nbaindia.nic.in/"
   },
   {
     "q": "ಕ್ಯೋಟೋ ಶಿಷ್ಟಾಚಾರ (Kyoto Protocol) ವನ್ನು ಈ ಕೆಳಗಿನ ಯಾವ ವರ್ಷದಲ್ಲಿ ಅಳವಡಿಸಲಾಯಿತು?",
     "o": [
-      "1987",
+      "1997",
       "1992",
-      "1995",
-      "1997"
+      "1987",
+      "1995"
     ],
-    "a": 3,
-    "e": "ಹಸಿರುಮನೆ ಅನಿಲ ಹೊರಸೂಸುವಿಕೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುವ ಉದ್ದೇಶದ ಕ್ಯೋಟೋ ಪ್ರೋಟೋಕಾಲ್ ಅನ್ನು 1997 ರಲ್ಲಿ ಅಳವಡಿಸಿಕೊಳ್ಳಲಾಯಿತು."
+    "a": 0,
+    "e": "ಕ್ಯೋಟೋ ಶಿಷ್ಟಾಚಾರವು 11 ಡಿಸೆಂಬರ್ 1997ರಂದು ಅಂಗೀಕರಿಸಲ್ಪಟ್ಟಿತು. https://unfccc.int/process-and-meetings/the-kyoto-protocol"
   },
   {
     "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
     "o": [
-      "ವಿಶ್ವ ರೇಬಿಸ್ ದಿನ = ಅಕ್ಟೋಬರ್ 28",
       "ವಿಶ್ವ ಕ್ಷಯ ರೋಗ ದಿನ = ಮಾರ್ಚ್ 24",
       "ವಿಶ್ವ ಮಲೇರಿಯಾ ದಿನ = ಏಪ್ರಿಲ್ 25",
-      "ವಿಶ್ವ ಹೆಪಟೈಟಿಸ್ ದಿನ = ಜುಲೈ 28"
+      "ವಿಶ್ವ ಹೆಪಟೈಟಿಸ್ ದಿನ = ಜುಲೈ 28",
+      "ವಿಶ್ವ ರೇಬಿಸ್ ದಿನ = ಅಕ್ಟೋಬರ್ 28"
     ],
-    "a": 0,
-    "e": "ವಿಶ್ವ ರೇಬಿಸ್ ದಿನವನ್ನು ಪ್ರತಿವರ್ಷ ಸೆಪ್ಟೆಂಬರ್ 28 ರಂದು ಆಚರಿಸಲಾಗುತ್ತದೆ, ಅಕ್ಟೋಬರ್ 28 ಅಲ್ಲ."
+    "a": 3,
+    "e": "ವಿಶ್ವ ರೇಬಿಸ್ ದಿನ ಸೆಪ್ಟೆಂಬರ್ 28ರಂದು ಆಚರಿಸಲಾಗುತ್ತದೆ (ಅಕ್ಟೋಬರ್ 28 ಅಲ್ಲ). https://www.who.int/campaigns/world-rabies-day"
   },
   {
     "q": "ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಾಗಿ ಹೋಲಿಕೆಯಾಗಿಲ್ಲ?",
     "o": [
-      "ಕೇಂದ್ರೀಯ ಮೈನಿಂಗ್ ಸಂಶೋಧನಾ ಕೇಂದ್ರ = ಓರಿಸ್ಸಾ",
-      "ಕೇಂದ್ರೀಯ ಸೆಣಬು ಸಂಶೋಧನಾ ಕೇಂದ್ರ = ಕೋಲ್ಕತ್ತಾ",
       "ಕೇಂದ್ರೀಯ ಅರಣ್ಯ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ = ಡೆಹ್ರಾಡೂನ್",
+      "ಕೇಂದ್ರೀಯ ಸೆಣಬು ಸಂಶೋಧನಾ ಕೇಂದ್ರ = ಕೋಲ್ಕತ್ತಾ",
+      "ಕೇಂದ್ರೀಯ ಮೈನಿಂಗ್ ಸಂಶೋಧನಾ ಕೇಂದ್ರ = ಓರಿಸ್ಸಾ",
       "ನೇತಾಜಿ ಸುಭಾಶ್ ಚಂದ್ರ ಬೋಸ್ ರಾಷ್ಟ್ರೀಯ ಕ್ರೀಡಾ ಸಂಸ್ಥೆ = ಪಂಜಾಬ್"
     ],
-    "a": 0,
-    "e": "ಕೇಂದ್ರೀಯ ಗಣಿ (ಮೈನಿಂಗ್) ಸಂಶೋಧನಾ ಸಂಸ್ಥೆಯು ಒರಿಸ್ಸಾದಲ್ಲಿ ಅಲ್ಲ, ಜಾರ್ಖಂಡ್‌ನ ಧನ್‌ವಾದ್‌ನಲ್ಲಿದೆ."
+    "a": 2,
+    "e": "ಕೇಂದ್ರೀಯ ಗಣಿ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ (CIMFR) ಜಾರ್ಖಂಡ್‌ನ ಧನ್‌ಬಾದ್‌ನಲ್ಲಿದೆ (ಒರಿಸ್ಸಾದಲ್ಲಲ್ಲ). https://en.wikipedia.org/wiki/Central_Institute_of_Mining_and_Fuel_Research"
   },
   {
     "q": "IPCC ಇದರ ನಿಖರ ವಿಸ್ತೃತ ರೂಪವೇನು?",
     "o": [
-      "International Pollution Control Council",
-      "Inter governmental Panel on Climate Change",
       "International Panel of Climate Control",
-      "International Panel of Climate Change"
+      "Inter governmental Panel on Climate Change",
+      "International Panel of Climate Change",
+      "International Pollution Control Council"
     ],
     "a": 1,
-    "e": "ಹವಾಮಾನ ಬದಲಾವಣೆ ಕುರಿತ ಅಂತರ್‌ ಸರಕಾರಿ ಮಂಡಳಿಯನ್ನು Intergovernmental Panel on Climate Change (IPCC) ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ."
-  },
-  {
-    "q": "ಕರ್ನಾಟಕದ ಕೆಳಗಿನ ಯಾವ ಜಿಲ್ಲೆ ಬೆಳ್ಳಿ ಮತ್ತು ಇತರ ಲೋಹದ ನಿಕ್ಷೇಪಗಳ ಸಂಬಂಧದಲ್ಲಿ ಪ್ರಸ್ತಾಪಿಸಲಾಗುತ್ತದೆ?",
-    "o": [
-      "ಬೆಳಗಾವಿ",
-      "ಕೋಲಾರ",
-      "ಚಿತ್ರದುರ್ಗ",
-      "ರಾಯಚೂರು"
-    ],
-    "a": 2,
-    "e": "ಕರ್ನಾಟಕದ ಚಿತ್ರದುರ್ಗ ಜಿಲ್ಲೆಯ ಇಂಗಳದಾಳು ಹಾಗೂ ಸುತ್ತಮುತ್ತಲಿನ ಪ್ರದೇಶಗಳು ವಿವಿಧ ಖನಿಜಗಳ ನಿಕ್ಷೇಪಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ."
+    "e": "IPCC: Intergovernmental Panel on Climate Change (ಸ್ಥಾಪನೆ 1988). https://www.ipcc.ch/"
   },
   {
     "q": "1990 ರಲ್ಲಿ ಟಿಮ್ ಬರ್ನರ್ಸ್-ಲೀ ಅವಿಷ್ಕರಿಸಿದ ಮೊದಲ ವೆಬ್‌ಬ್ರೌಸರ್ ಯಾವುದು?",
     "o": [
+      "Mozilla",
       "Internet Explorer",
-      "Mosaic",
       "Nexus",
-      "Mozilla"
+      "Mosaic"
     ],
     "a": 2,
-    "e": "ಟಿಮ್ ಬರ್ನರ್ಸ್-ಲೀ ಅವರು 1990 ರಲ್ಲಿ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ 'ನೆಕ್ಸಸ್' (ಮೊದಲು WorldWideWeb) ಪ್ರಪಂಚದ ಮೊದಲ ವೆಬ್ ಬ್ರೌಸರ್ ಆಗಿದೆ."
+    "e": "1990ರಲ್ಲಿ ಟಿಮ್ ಬರ್ನರ್ಸ್-ಲೀ WorldWideWeb (ನಂತರ Nexus) ಬ್ರೌಸರ್ ರಚಿಸಿದರು. https://en.wikipedia.org/wiki/WorldWideWeb"
   },
   {
     "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಪ್ರೊಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯನ್ನು ಲಾಜಿಕ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಮತ್ತು ಆರ್ಟಿಫಿಶಿಯಲ್ ಇಂಟೆಲಿಜೆನ್ಸ್ (AI) ಕ್ಷೇತ್ರದಲ್ಲಿ ವಿಶೇಷವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ?",
     "o": [
       "C",
+      "Prolog",
       "C++",
-      "Java",
-      "Prolog"
+      "Java"
     ],
-    "a": 3,
-    "e": "ಪ್ರೊಲಾಗ್ (Prolog) ಭಾಷೆಯನ್ನು ಪ್ರಾಥಮಿಕವಾಗಿ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ (AI) ಮತ್ತು ಲಾಜಿಕ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಗಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ."
+    "a": 1,
+    "e": "Prolog ಲಾಜಿಕ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಮತ್ತು AI ಕ್ಷೇತ್ರದಲ್ಲಿ ಪ್ರಮುಖವಾಗಿ ಬಳಸಲ್ಪಡುತ್ತದೆ. https://en.wikipedia.org/wiki/Prolog"
   },
   {
     "q": "ಕಂಪ್ಯೂಟರ್ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಫೈರ್‌ವಾಲ್ (Firewall) ಅನ್ನು ಪ್ರಮುಖವಾಗಿ ಯಾವುದಕ್ಕೆ ಬಳಸಲಾಗುತ್ತದೆ?",
     "o": [
+      "ದೃಡೀಕರಣ",
       "ಡೇಟಾ ಪ್ರಸರಣ",
       "ಭದ್ರತೆ",
-      "ದೃಡೀಕರಣ",
       "ಮೇಲ್ವಿಚಾರಣೆ"
     ],
-    "a": 1,
-    "e": "ಅನಧಿಕೃತ ಪ್ರವೇಶವನ್ನು ತಡೆಯಲು ಮತ್ತು ನೆಟ್‌ವರ್ಕ್ ಸುರಕ್ಷತೆಯನ್ನು ಕಾಪಾಡಲು ಫೈರ್‌ವಾಲ್ ಅನ್ನು ಭದ್ರತಾ ಸಾಧನವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ."
+    "a": 2,
+    "e": "ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಅನಧಿಕೃತ ಪ್ರವೇಶ ತಡೆದು ಭದ್ರತೆ ನೀಡಲು ಫೈರ್‌ವಾಲ್ ಬಳಸುತ್ತಾರೆ. https://en.wikipedia.org/wiki/Firewall_(computing)"
   },
   {
     "q": "ಕಂಪ್ಯೂಟರ್ ಪ್ರಪಂಚದಲ್ಲಿ ಟ್ರೋಜಾನ್ ಹಾರ್ಸ್ (Trojan Horse) ಎಂದರೆ?",
     "o": [
-      "Virus",
+      "Spyware",
       "Worm",
-      "Malware",
-      "Spyware"
+      "Virus",
+      "Malware"
     ],
-    "a": 2,
-    "e": "ಟ್ರೋಜನ್ ಹಾರ್ಸ್ ಎನ್ನುವುದು ಉಪಯುಕ್ತ ಸಾಫ್ಟ್‌ವೇರ್ ನಂತೆ ನಟಿಸಿ ಸಿಸ್ಟಮ್ ಅನ್ನು ಹಾನಿ ಮಾಡುವ ಒಂದು ರೀತಿಯ ಮಾಲ್‌ವೇರ್ (Malware) ಆಗಿದೆ."
+    "a": 3,
+    "e": "ಟ್ರೋಜನ್ ಹಾರ್ಸ್ ಉಪಯುಕ್ತ ಸಾಫ್ಟ್‌ವೇರ್‌ನಂತೆ ನಟಿಸುವ ಮಾಲ್‌ವೇರ್ ಆಗಿದೆ. https://en.wikipedia.org/wiki/Trojan_horse_(computing)"
   },
   {
     "q": "ಎಕ್ಸೆಲ್ ಸ್ಪ್ರೆಡ್‌ಶೀಟ್‌ನಲ್ಲಿ ಸಾಲು (Row) ಮತ್ತು ಕಾಲಮ್ (Column) ಛೇದಿಸುವ ಮೂಲ ಘಟಕವನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
     "o": [
-      "Data",
-      "Insert",
       "Tab",
-      "Cell"
+      "Data",
+      "Cell",
+      "Insert"
     ],
-    "a": 3,
-    "e": "ಎಕ್ಸೆಲ್ ಸ್ಪ್ರೆಡ್‌ಶೀಟ್‌ನಲ್ಲಿ ಸಾಲು ಮತ್ತು ಕಾಲಮ್‌ಗಳು ಛೇದಿಸುವ ಮೂಲ ಘಟಕವನ್ನು 'ಸೆಲ್' (Cell) ಎನ್ನಲಾಗುತ್ತದೆ."
+    "a": 2,
+    "e": "Excelನಲ್ಲಿ ಸಾಲು ಮತ್ತು ಕಾಲಮ್ ಛೇದಿಸುವ ಘಟಕವನ್ನು Cell ಎನ್ನುವರು. https://support.microsoft.com/en-us/excel"
   },
   {
     "q": "ವಿಲಕ್ಷಣವಾದುದನ್ನು ಗುರುತಿಸಿ:",
     "o": [
-      "Character printer",
       "Page printer",
       "Paragraph printer",
+      "Character printer",
       "Line printer"
     ],
-    "a": 2,
-    "e": "ಪ್ಯಾರಾಗ್ರಾಫ್ ಪ್ರಿಂಟರ್ ಎಂಬ ವರ್ಗವು ಮುದ್ರಕಗಳಲ್ಲಿ ಇಲ್ಲ; ಉಳಿದ ಮೂರು ಪ್ರಿಂಟರ್ ವಿಧಗಳಾಗಿವೆ."
+    "a": 1,
+    "e": "Character, Line ಮತ್ತು Page ಪ್ರಿಂಟರ್ ವಿಧಗಳು; Paragraph printer ಎಂಬ ವಿಧ ಇಲ್ಲ. https://en.wikipedia.org/wiki/Line_printer"
   },
   {
     "q": "ಕಂಪ್ಯೂಟರ್ ಪ್ರೋಗ್ರಾಂನಲ್ಲಿ ಕಂಡುಬರುವ ತಪ್ಪು ಅಥವಾ ದೋಷವನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
     "o": [
-      "Debug",
       "Script",
-      "Bug",
-      "Review"
+      "Review",
+      "Debug",
+      "Bug"
     ],
-    "a": 2,
-    "e": "ಕಂಪ್ಯೂಟರ್ ಪ್ರೋಗ್ರಾಂನಲ್ಲಿ ಕಂಡುಬರುವ ತಪ್ಪು ಅಥವಾ ದೋಷವನ್ನು 'ಬಗ್' (Bug) ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ (ದೋಷ ನಿವಾರಣೆಯನ್ನು Debug ಎನ್ನುತ್ತಾರೆ)."
+    "a": 3,
+    "e": "ಕಂಪ್ಯೂಟರ್ ಪ್ರೋಗ್ರಾಂನ ದೋಷವನ್ನು Bug ಎನ್ನುವರು (ನಿವಾರಣೆ: Debug). https://en.wikipedia.org/wiki/Software_bug"
   },
   {
     "q": "ವೆಬ್‌ಪುಟಗಳನ್ನು ರಚಿಸಲು ಮತ್ತು ವೆಬ್‌ನಲ್ಲಿ ಪ್ರಕಟಿಸಲು ಬಳಸುವ ಮೂಲ ಮಾರ್ಕಪ್ ಭಾಷೆ ಯಾವುದು?",
     "o": [
-      "HTTP",
-      "FTP",
       "HTML",
-      "WWW"
+      "FTP",
+      "WWW",
+      "HTTP"
     ],
-    "a": 2,
-    "e": "HTML (HyperText Markup Language) ಬಳಸಿ ಸಿದ್ಧಪಡಿಸಿದ ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳನ್ನು ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ಪ್ರಕಟಿಸಬಹುದು."
+    "a": 0,
+    "e": "ವೆಬ್ ಪುಟಗಳನ್ನು ರಚಿಸಲು HTML ಮಾರ್ಕಪ್ ಭಾಷೆ ಬಳಸುತ್ತಾರೆ. https://en.wikipedia.org/wiki/HTML"
   },
   {
     "q": "ಕಂಪ್ಯೂಟರ್‌ಗಳು ಆಂತರಿಕವಾಗಿ ಯಾವ ಸಿಗ್ನಲ್‌ಗಳ ರೂಪದಲ್ಲಿ ಡೇಟಾವನ್ನು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸುತ್ತವೆ?",
     "o": [
-      "Analog",
       "Prolog",
       "Modulated",
+      "Analog",
       "Digital"
     ],
     "a": 3,
-    "e": "ಕಂಪ್ಯೂಟರ್‌ಗಳು ಪ್ರಮುಖವಾಗಿ ಡಿಜಿಟಲ್ (ದ್ವಿಮುಖ ಸೊನ್ನೆ ಮತ್ತು ಒಂದು) ಸಿಗ್ನಲ್‌ಗಳ ಮೂಲಕ ಕೆಲಸ ಮಾಡುತ್ತವೆ."
+    "e": "ಕಂಪ್ಯೂಟರ್‌ಗಳು ಆಂತರಿಕವಾಗಿ Digital (0 ಮತ್ತು 1) ಸಿಗ್ನಲ್ ಬಳಸುತ್ತವೆ. https://en.wikipedia.org/wiki/Digital_signal"
   },
   {
     "q": "1 Nibble ನಲ್ಲಿ ಎಷ್ಟು ಬಿಟ್‌ಗಳು ಇರುತ್ತವೆ?",
     "o": [
-      "1 bit",
-      "8 bits",
       "4 bits",
-      "32 bits"
+      "32 bits",
+      "8 bits",
+      "1 bit"
     ],
-    "a": 2,
-    "e": "ಒಂದು ನಿಬಲ್ (Nibble) ಎಂದರೆ 4 ಬಿಟ್‌ಗಳ ಮಾಹಿತಿಯಾಗಿದೆ (2 ನಿಬಲ್ = 1 ಬೈಟ್ = 8 ಬಿಟ್)."
+    "a": 0,
+    "e": "1 Nibble = 4 bits (1 Byte = 8 bits = 2 Nibbles). https://en.wikipedia.org/wiki/Nibble"
   },
   {
     "q": "MS-Word ನಲ್ಲಿ ಪೇಜ್ ಬ್ರೇಕ್ (Page Break) ಮಾಡಲು ಸಾಮಾನ್ಯವಾಗಿ ಯಾವ ಶಾರ್ಟ್‌ಕಟ್ ಕೀ ಬಳಸಲಾಗುತ್ತದೆ?",
     "o": [
       "Alt+F4",
+      "Ctrl+Enter",
       "Alt+F5",
-      "Ctrl+F4",
-      "Ctrl+Enter"
+      "Ctrl+F4"
     ],
-    "a": 3,
-    "e": "ಮೈಕ್ರೋಸಾಫ್ಟ್ ವರ್ಡ್‌ನಲ್ಲಿ ಪೇಜ್ ಬ್ರೇಕ್ ಸೇರಿಸಲು Ctrl+Enter ಬಳಸಲಾಗುತ್ತದೆ (ನೀಡಿರುವ ಇತರ ಆಯ್ಕೆಗಳು ಪೇಜ್ ಬ್ರೇಕ್‌ಗಾಗಿ ಅಲ್ಲ)."
+    "a": 1,
+    "e": "MS Wordನಲ್ಲಿ ಪೇಜ್ ಬ್ರೇಕ್ ಸೇರಿಸಲು Ctrl+Enter ಶಾರ್ಟ್‌ಕಟ್ ಬಳಸುತ್ತಾರೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
   },
   {
     "q": "What is the use of the Shift + Delete shortcut?",
     "o": [
-      "For temporary delete to Recycle Bin",
-      "Both A and B",
       "For permanent delete without Recycle Bin",
-      "None of the above"
+      "To copy files to clipboard",
+      "For temporary delete to Recycle Bin",
+      "To open File Properties"
     ],
-    "a": 2,
-    "e": "Shift + Delete ಕೀಗಳನ್ನು ಒತ್ತಿದರೆ ಫೈಲ್ ರೀಸೈಕಲ್ ಬಿನ್ ಗೆ ಹೋಗದೆ ನೇರವಾಗಿ ಶಾಶ್ವತವಾಗಿ ಡಿಲೀಟ್ ಆಗುತ್ತದೆ."
+    "a": 0,
+    "e": "Shift + Delete ಕೀಗಳು ರೀಸೈಕಲ್ ಬಿನ್ ಬಿಟ್ಟು ಫೈಲ್ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುತ್ತವೆ. https://learn.microsoft.com/en-us/questions/5843708/how-do-i-make-sure-files-that-i-deleted-are-perman"
   },
   {
     "q": "ARPANET stands for?",
     "o": [
-      "Artificial Research Projects Agency Network",
-      "Absolute Research Projects Agency Network",
       "American Research Projects Agency Network",
-      "Advanced Research Projects Agency Network"
+      "Artificial Research Projects Agency Network",
+      "Advanced Research Projects Agency Network",
+      "Absolute Research Projects Agency Network"
     ],
-    "a": 3,
-    "e": "ಇಂಟರ್ನೆಟ್ ನ ಮೂಲರೂಪವಾದ ARPANET ನ ವಿಸ್ತೃತ ರೂಪ Advanced Research Projects Agency Network ಆಗಿದೆ."
+    "a": 2,
+    "e": "ARPANET: Advanced Research Projects Agency Network. https://en.wikipedia.org/wiki/ARPANET"
   },
   {
     "q": "What is a DBMS?",
     "o": [
       "DBMS is a high level language",
-      "DBMS is collection of queries",
       "DBMS stores, modifies and retrieves data",
-      "DBMS is a programming language and collection of queries"
+      "DBMS is a programming language and collection of queries",
+      "DBMS is collection of queries"
     ],
-    "a": 2,
-    "e": "ಡೇಟಾಬೇಸ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಸಿಸ್ಟಮ್ (DBMS) ಎನ್ನುವುದು ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು, ಮಾರ್ಪಡಿಸಲು ಮತ್ತು ಮರುಪಡೆಯಲು ಸಹಾಯ ಮಾಡುವ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದೆ."
+    "a": 1,
+    "e": "DBMS is software that stores, modifies, and retrieves data in databases. https://en.wikipedia.org/wiki/Database"
   },
   {
     "q": "In most Windows applications, the F12 key is used to open?",
     "o": [
-      "Open dialog box",
-      "Save dialog box",
       "Save As dialog box",
-      "Close the dialog box"
+      "Open dialog box",
+      "Close the dialog box",
+      "Save dialog box"
     ],
-    "a": 2,
-    "e": "ಕಂಪ್ಯೂಟರ್ ಕೀಬೋರ್ಡ್‌ನಲ್ಲಿ F12 ಕೀಯನ್ನು ಒತ್ತಿದರೆ 'ಸೇವ್ ಆಸ್' (Save As) ಡೈಲಾಗ್ ಬಾಕ್ಸ್ ತೆರೆದುಕೊಳ್ಳುತ್ತದೆ."
+    "a": 0,
+    "e": "In Microsoft Office/Windows apps, F12 opens the Save As dialog box. https://www.excel-easy.com/examples/save-as.html"
   },
   {
     "q": "A standardized set of rules governing data communication defines?",
     "o": [
-      "FTP",
+      "SMT",
       "HTTP",
       "Protocol",
-      "SMT"
+      "FTP"
     ],
     "a": 2,
-    "e": "ಕಂಪ್ಯೂಟರ್ ನೆಟ್‌ವರ್ಕ್‌ಗಳಲ್ಲಿ ಸಂವಹನ ನಡೆಸಲು ಅನುಸರಿಸಬೇಕಾದ ನಿಯಮಗಳ ಸಮೂಹವನ್ನು 'ಪ್ರೋಟೋಕಾಲ್' (Protocol) ಎನ್ನಲಾಗುತ್ತದೆ."
+    "e": "A protocol is a standardized set of rules governing data communication. https://en.wikipedia.org/wiki/Communication_protocol"
   },
   {
     "q": "ವೆಬ್ ಪುಟಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡಲು ಈ ಕೆಳಗಿನ ಯಾವ Protocol ನ್ನು ಪ್ರಮುಖವಾಗಿ ಉಪಯೋಗಿಸುತ್ತಾರೆ?",
     "o": [
-      "TCP",
       "HTML",
+      "TCP",
       "FTP",
       "HTTP"
     ],
     "a": 3,
-    "e": "ವೆಬ್ ಪುಟಗಳನ್ನು ಇಂಟರ್ನೆಟ್‌ನಲ್ಲಿ ವೀಕ್ಷಿಸಲು ಮತ್ತು ಬ್ರೌಸ್ ಮಾಡಲು HTTP ಪ್ರೋಟೋಕಾಲ್ ಅನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    "e": "ವೆಬ್ ಪುಟಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡಲು HTTP ಪ್ರೋಟೋಕಾಲ್ ಬಳಸಲಾಗುತ್ತದೆ. https://en.wikipedia.org/wiki/HTTP"
   },
   {
     "q": "IPv6 address ಎಷ್ಟು bits ಗಳನ್ನು ಒಳಗೊಂಡಿದೆ?",
     "o": [
-      "16 bits",
-      "32 bits",
+      "128 bits",
       "64 bits",
-      "128 bits"
+      "16 bits",
+      "32 bits"
     ],
-    "a": 3,
-    "e": "ಇಂಟರ್ನೆಟ್ ಪ್ರೋಟೋಕಾಲ್ ವರ್ಷನ್ 6 (IPv6) ವಿಳಾಸವು ಒಟ್ಟು 128 ಬಿಟ್‌ಗಳ ಉದ್ದವನ್ನು ಹೊಂದಿದೆ (IPv4 32 ಬಿಟ್‌ಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ)."
+    "a": 0,
+    "e": "IPv6 ವಿಳಾಸವು 128 ಬಿಟ್‌ಗಳ ಉದ್ದ ಹೊಂದಿದೆ (IPv4 = 32 ಬಿಟ್‌ಗಳು). https://en.wikipedia.org/wiki/IPv6_address"
   },
   {
     "q": "ಕನ್ನಡದ ನಾಡೋಜ ಎಂದು ಯಾರನ್ನು ಕರೆಯಲಾಗಿದೆ?",
     "o": [
       "ಪಂಜೆ ಮಂಗೇಶರಾಯ",
       "ಮುಳಿಯ ತಿಮ್ಮಪ್ಪಯ್ಯ",
-      "2ನೇ ನಾಗವರ್ಮ",
-      "ಬಸವರಾಜ್ ಕಟ್ಟಿಮನಿ"
+      "ಬಸವರಾಜ್ ಕಟ್ಟಿಮನಿ",
+      "2ನೇ ನಾಗವರ್ಮ"
     ],
     "a": 1,
-    "e": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಮತ್ತು ಸಂಶೋಧನಾ ಕ್ಷೇತ್ರಕ್ಕೆ ಸಲ್ಲಿಸಿದ ಗಣನೀಯ ಸೇವೆಯನ್ನು ಪರಿಗಣಿಸಿ ಮುಳಿಯ ತಿಮ್ಮಪ್ಪಯ್ಯ ಅವರನ್ನು 'ಕನ್ನಡದ ನಾಡೋಜ' ಎಂದು ಗೌರವಿಸಲಾಗಿದೆ."
+    "e": "ಮುಳಿಯ ತಿಮ್ಮಪ್ಪಯ್ಯ ಅವರನ್ನು 'ಕನ್ನಡದ ನಾಡೋಜ' ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. https://www.chanakyakanaja.com/2021/06/general-kannada-literature.html"
   },
   {
     "q": "'ಊಹಾತೀತ' ಎಂಬುದರ ಸರಿಯಾದ ವಿಗ್ರಹ ವಾಕ್ಯ ಯಾವುದು?",
     "o": [
-      "ಊಹೆಯಿಂದ ಅತೀತ",
       "ಊಹೆಯಲ್ಲಿ ಅತೀತ",
-      "ಊಹೆಗೆ ಅತೀತ",
-      "ಊಹೆಯ ಅತೀತ"
+      "ಊಹೆಯಿಂದ ಅತೀತ",
+      "ಊಹೆಯ ಅತೀತ",
+      "ಊಹೆಗೆ ಅತೀತ"
     ],
-    "a": 2,
-    "e": "ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯಗಳ ಬಳಕೆಯನ್ವಯ 'ಊಹೆಗೆ ಅತೀತ' ಎಂಬುದು ಚತುರ್ಥಿ ತತ್ಪುರುಷ ಸಮಾಸದ ವಿಗ್ರಹ ವಾಕ್ಯವಾಗಿದೆ."
+    "a": 3,
+    "e": "'ಊಹಾತೀತ' ವಿಗ್ರಹ ವಾಕ್ಯ: ಊಹೆಗೆ ಅತೀತ (ಚತುರ್ಥೀ ತತ್ಪುರುಷ ಸಮಾಸ). https://en.wikipedia.org/wiki/Kannada_grammar"
   },
   {
     "q": "'ನಂಬಿಕೆ' ಎಂಬ ಪದವು ಕನ್ನಡ ವ್ಯಾಕರಣದ ಯಾವ ನಾಮಪದ ವರ್ಗಕ್ಕೆ ಸೇರಿದೆ?",
     "o": [
       "ಕೃದಂತ ನಾಮ",
-      "ತದ್ಧಿತಾಂತ ನಾಮ",
       "ಕೃದಂತ ಭಾವನಾಮ",
+      "ತದ್ಧಿತಾಂತ ನಾಮ",
       "ತದ್ಧಿತಾಂತ ಭಾವನಾಮ"
     ],
-    "a": 2,
-    "e": "ಧಾತುವಿನಿಂದ ಬಂದು ಭಾವಾರ್ಥವನ್ನು ತಿಳಿಸುವ ಪದವನ್ನು ಕೃದಂತ ಭಾವನಾಮ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ."
+    "a": 1,
+    "e": "'ನಂಬಿಕೆ' (ನಂಬು + ಇಕೆ) ಕೃದಂತ ಭಾವನಾಮವಾಗಿದೆ. https://kannadagrammar.com/krudantagalu-in-kannada-vyakarana/"
   },
   {
     "q": "ಕನ್ನಡ ಅಕ್ಷರಗಳ ಅಚ್ಚಿನ ಮೊಳೆಗಳನ್ನು ವಿನ್ಯಾಸ ಮಾಡಿದವರಲ್ಲಿ ಪ್ರಮುಖರಾದವರು ಯಾರು?",
     "o": [
-      "ಹಾ. ಮಾ ನಾಯಕ",
-      "ಅತ್ತಾವರ ಅನಂತಚಾರಿ",
       "ಫರ್ಡಿನೆಂಡ್ ಕಿಟ್ಟೆಲ್",
-      "ಕೃಷ್ಣಮೂರ್ತಿ ಪುರಾಣಿಕ"
+      "ಹಾ. ಮಾ ನಾಯಕ",
+      "ಕೃಷ್ಣಮೂರ್ತಿ ಪುರಾಣಿಕ",
+      "ಅತ್ತಾವರ ಅನಂತಚಾರಿ"
     ],
-    "a": 2,
-    "e": "ಕನ್ನಡ ಮುದ್ರಣ ರಂಗಕ್ಕೆ ಮತ್ತು ಅಚ್ಚಿನ ಮೊಳೆಗಳ (Types) ವಿನ್ಯಾಸ ಹಾಗೂ ತಯಾರಿಕೆಗೆ ಫರ್ಡಿನೆಂಡ್ ಕಿಟ್ಟೆಲ್ ಪ್ರಮುಖ ಕೊಡುಗೆ ನೀಡಿದ್ದಾರೆ."
+    "a": 3,
+    "e": "ಮಂಗಳೂರಿನ ಅತ್ತಾವರ ಅನಂತಾಚಾರಿ ಕನ್ನಡ ಅಚ್ಚಿನ ಮೊಳೆಗಳ ವಿನ್ಯಾಸದ ಪ್ರವರ್ತಕರು. https://en.wikipedia.org/wiki/Basel_Mission"
   },
   {
     "q": "ಗುಂಪಿಗೆ ಸೇರದ ಪದವನ್ನು ಗುರುತಿಸಿ.",
     "o": [
-      "ಬೆಂಗದಿರ",
+      "ತಂಗದಿರ",
       "ಕೆಂಗದಿರ",
       "ತರಣಿ",
-      "ತಂಗದಿರ"
+      "ಬೆಂಗದಿರ"
     ],
-    "a": 2,
-    "e": "ತರಣಿ ಎಂದರೆ ಸೂರ್ಯ ಎಂದರ್ಥ; ಉಳಿದ ಮೂರು ಪದಗಳು ಚಂದ್ರ ಅಥವಾ ತಂಪಾದ ಕಿರಣಗಳನ್ನು ಸೂಚಿಸುತ್ತವೆ."
+    "a": 0,
+    "e": "ತಂಗದಿರ ಎಂದರೆ ಚಂದ್ರ; ಬೆಂಗದಿರ, ಕೆಂಗದಿರ, ತರಣಿ ಮೂರೂ ಸೂರ್ಯನನ್ನು ಸೂಚಿಸುತ್ತವೆ. https://en.wikipedia.org/wiki/Moon"
   },
   {
     "q": "'ವರ್ಧಮಾನ' ಎಂಬ ಕೃತಿಗೆ ಕೇಂದ್ರ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ದೊರೆತ ಸಾಹಿತಿ ಯಾರು?",
     "o": [
-      "ಜಿ.ಎಸ್. ಶಿವರುದ್ರಪ್ಪ",
       "ಎಸ್.ಎಲ್. ಬೈರಪ್ಪ",
       "ತ.ರಾ.ಸು",
-      "ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗ"
+      "ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗ",
+      "ಜಿ.ಎಸ್. ಶಿವರುದ್ರಪ್ಪ"
     ],
     "a": 2,
-    "e": "ಪ್ರಸಿದ್ಧ ಕಾದಂಬರಿಕಾರ ತ.ರಾ.ಸು (ತ.ರಾ. ಸುಬ್ಬರಾವ್) ಅವರ 'ವರ್ಧಮಾನ' ಕೃತಿಗೆ ಕೇಂದ್ರ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ಲಭಿಸಿದೆ."
-  },
-  {
-    "q": "'ನೀರು ನೀಡಿ' - ಇದಕ್ಕೆ ಕನ್ನಡ ವ್ಯಾಕರಣದಲ್ಲಿ ಯಾವ ಹೆಸರಿದೆ?",
-    "o": [
-      "ಜೋಡಿ ಪದ",
-      "ದ್ವಿರುಕ್ತಿ",
-      "ಅನುಕರಣ ಅವ್ಯಯ",
-      "ಭಾವಸೂಚಕ"
-    ],
-    "a": 1,
-    "e": "ಒಂದೇ ಪದವು ಅರ್ಥ ಕೆಡದಂತೆ ಎರಡು ಬಾರಿ ಪುನರಾವರ್ತನೆಗೊಂಡು ಬರುವುದನ್ನು ದ್ವಿರುಕ್ತಿ ಎನ್ನಲಾಗುತ್ತದೆ."
+    "e": "1974ರಲ್ಲಿ ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗರ 'ವರ್ಧಮಾನ' ಕೃತಿಗೆ ಕೇಂದ್ರ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ಲಭಿಸಿತು. https://en.wikipedia.org/wiki/List_of_Sahitya_Akademi_Award_winners_for_Kannada"
   },
   {
     "q": "“ಅಕ್ಕ ಕೇಳವ್ವ ನಾನೊಂದ ಕನಸ ಕಂಡೆ\" ಇಲ್ಲಿ 'ಕಂಡೆ' ಎಂಬ ಕ್ರಿಯಾಪದವು ಯಾವ ಕಾಲವನ್ನು ಸೂಚಿಸುತ್ತದೆ?",
     "o": [
-      "ಭವಿಷ್ಯತ್",
       "ವರ್ತಮಾನ",
+      "ಭೂತಕಾಲ",
       "ಆಪತ್ಕಾಲ",
-      "ಭೂತಕಾಲ"
+      "ಭವಿಷ್ಯತ್"
     ],
-    "a": 3,
-    "e": "ಈ ವಾಕ್ಯದಲ್ಲಿನ 'ಕಂಡೆ' ಕ್ರಿಯಾಪದವು ಈಗಾಗಲೇ ನಡೆದುಹೋದ ಕೆಲಸವನ್ನು ಅಂದರೆ ಭೂತಕಾಲವನ್ನು ತಿಳಿಸುತ್ತದೆ."
+    "a": 1,
+    "e": "ಅಕ್ಕಮಹಾದೇವಿ ವಚನದ 'ಕಂಡೆ' ಕ್ರಿಯಾಪದವು ಭೂತಕಾಲವನ್ನು ಸೂಚಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Akka_Mahadevi"
   },
   {
     "q": "ಗುಂಪಿಗೆ ಸೇರದ ಪದವನ್ನು ಗುರುತಿಸಿ.",
     "o": [
-      "ಡವಡವ",
+      "ಕೊತಕೊತ",
       "ಫಳಫಳ",
       "ತಳಬುಡ",
-      "ಕೊತಕೊತ"
+      "ಡವಡವ"
     ],
     "a": 2,
-    "e": "ತಳಬುಡ ಎಂಬುದು ಜೋಡಿ ಪದವಾಗಿದೆ, ಉಳಿದವು ಅನುಕರಣಾವ್ಯಯಗಳಾಗಿವೆ."
-  },
-  {
-    "q": "'ಮುದ್ದುಗೈದು' ಎಂಬುದು ಯಾವ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
-    "o": [
-      "ದ್ವಂದ್ವ ಸಮಾಸ",
-      "ಬಹುಹ್ರೀಹಿ ಸಮಾಸ",
-      "ಕರ್ಮಧಾರೆಯ ಸಮಾಸ",
-      "ಗಮಕ ಸಮಾಸ"
-    ],
-    "a": 2,
-    "e": "ವಿಶೇಷಣ ಮತ್ತು ವಿಶೇಷ್ಯಗಳ ಕೂಟವಿರುವ ಈ ಪದವು ಕರ್ಮಧಾರೆಯ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿದೆ."
-  },
-  {
-    "q": "'ಸೀತಾ ತನಯ' ಎಂಬುದು ಯಾರ ಕಾವ್ಯನಾಮವಾಗಿದೆ?",
-    "o": [
-      "ಅಶ್ವಥ್ ನಾರಾಯಣ್ ಕೂದುವಳ್ಳಿ",
-      "ಗೊರೂರು ರಾಮಸ್ವಾಮಿ ಅಯ್ಯಂಗಾರ್",
-      "ಅನಂತ ಕೃಷ್ಣ ಶಹಾಪೂರ",
-      "ವೆಂಕಟೇಶ್ ತಿರಕೋ ಕುಲಕರ್ಣಿ"
-    ],
-    "a": 2,
-    "e": "'ಸೀತಾ ತನಯ' ಎಂಬುದು ಕನ್ನಡದ ಪ್ರಸಿದ್ಧ ಸಾಹಿತಿ ಅನಂತ ಕೃಷ್ಣ ಶಹಾಪೂರ ಅವರ ಕಾವ್ಯನಾಮವಾಗಿದೆ."
+    "e": "'ತಳಬುಡ' ಜೋಡಿ ಪದ; ಡವಡವ, ಫಳಫಳ, ಕೊತಕೊತ ಅನುಕರಣಾವ್ಯಯಗಳು. https://en.wikipedia.org/wiki/Kannada_grammar"
   },
   {
     "q": "ಈ ಕೆಳಗಿನ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೋಲಿಕೆಯಾಗಿದೆ?",
     "o": [
-      "ಕನ್ನಡದ ಕಾಳಿದಾಸ = ಪರಮೇಶ್ವರ ಭಟ್ಟ",
-      "ಚುಟುಕು ಬ್ರಹ್ಮ = ದಿನಕರ ದೇಸಾಯಿ",
       "ವಚನ ಬ್ರಹ್ಮ = ಜಚನಿ",
+      "ಚುಟುಕು ಬ್ರಹ್ಮ = ದಿನಕರ ದೇಸಾಯಿ",
+      "ಕನ್ನಡದ ಕಾಳಿದಾಸ = ಪರಮೇಶ್ವರ ಭಟ್ಟ",
       "ವರಕವಿ = ಕುವೆಂಪು"
     ],
     "a": 3,
-    "e": "ವರಕವಿ ಎಂಬ ಬಿರುದು ಕುವೆಂಪು ಅವರಲ್ಲ, ದ.ರಾ. ಬೇಂದ್ರೆ ಅವರಿಗೆ ಸಲ್ಲುತ್ತದೆ."
+    "e": "ವರಕವಿ ಬಿರುದು ದ.ರಾ. ಬೇಂದ್ರೆಯವರದು, ಕುವೆಂಪು ಅವರದಲ್ಲ. https://en.wikipedia.org/wiki/D._R._Bendre"
   },
   {
     "q": "'ತಾಯಿ' ಎಂಬ ಸಾಮಾಜಿಕ ಏಕಾಂತ ನಾಟಕವನ್ನು ಬರೆದವರು ಯಾರು?",
     "o": [
-      "ಗೋವಿಂದ ಪೈ",
-      "ಬೇಂದ್ರೆ",
+      "ಕೆ.ವಿ. ಪುಟ್ಟಪ್ಪ",
       "ಪಂಜೆ ಮಂಗೇಶರಾಯ",
-      "ಕೆ.ವಿ. ಪುಟ್ಟಪ್ಪ"
+      "ಗೋವಿಂದ ಪೈ",
+      "ಬೇಂದ್ರೆ"
     ],
     "a": 2,
-    "e": "'ತಾಯಿ' ಎಂಬ ಸಾಮಾಜಿಕ ಏಕಾಂತ ನಾಟಕವನ್ನು ಪಂಜೆ ಮಂಗೇಶರಾಯರು ರಚಿಸಿದ್ದಾರೆ."
+    "e": "'ತಾಯಿ' ಎಂಬ ನಾಟಕವನ್ನು ಮಂಜೇಶ್ವರ ಗೋವಿಂದ ಪೈ ರಚಿಸಿದ್ದಾರೆ. https://en.wikipedia.org/wiki/M._Govinda_Pai"
   },
   {
     "q": "After Rajendra Chola returned from his voyage to Indonesia, he ______ to visit the temple in Thanjavur.",
     "o": [
-      "is wishing",
       "was wishing",
-      "wished",
-      "had wished"
+      "is wishing",
+      "had wished",
+      "wished"
     ],
-    "a": 2,
-    "e": "Past narrative sequence in simple past tense uses 'wished' here."
+    "a": 3,
+    "e": "Simple past 'wished' matches the completed past narrative after 'returned'. https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked"
   },
   {
     "q": "Choose the word most similar in meaning to the given word: Educe",
     "o": [
-      "Exert",
-      "Educate",
+      "Extract",
       "Extend",
-      "Extract"
+      "Exert",
+      "Educate"
     ],
-    "a": 3,
-    "e": "'Educe' means to bring out or develop something latent, making 'Extract' the closest synonym."
+    "a": 0,
+    "e": "'Educe' means to draw out something latent; 'Extract' is closest. https://www.merriam-webster.com/dictionary/educe"
   },
   {
     "q": "The book, including all its chapters, ______ interesting. Each student, as well as the instructor, ______ in agreement about it.",
     "o": [
-      "are, are",
       "is, are",
+      "are, are",
       "were, was",
       "is, was"
     ],
     "a": 3,
-    "e": "With singular head nouns ('book' and 'each student') and intervening prepositional/parenthetical phrases, singular verbs ('is, was') agree properly."
+    "e": "Singular head nouns 'book' and 'each student' take singular verbs ('is, was'). https://dictionary.cambridge.org/grammar/british-grammar/subject-verb-agreement"
   },
   {
     "q": "Select the word that fits the analogy: Explicit : Implicit :: Express :",
     "o": [
-      "Impress",
-      "Repress",
       "Suppress",
+      "Repress",
+      "Impress",
       "Compress"
     ],
-    "a": 2,
-    "e": "'Explicit' and 'Implicit' are antonyms; likewise, 'Suppress' contrasts directly with 'Express' in this antonymic pair."
+    "a": 1,
+    "e": "Antonym analogy: Explicit:Implicit :: Express:Repress (GATE 2020 EC). https://iaeacademy.in/study/general-aptitude/logical-reasoning/ec-2020-ga3"
   },
   {
     "q": "A hater of knowledge and learning is called a?",
     "o": [
+      "Misologist",
       "Bibliophile",
-      "Philologist",
       "Misogynist",
-      "Misologist"
+      "Philologist"
     ],
-    "a": 3,
-    "e": "A 'misologist' is a hater or distrust of reason, knowledge, or learning."
+    "a": 0,
+    "e": "A 'misologist' is a hater of reason, knowledge, or learning. https://www.merriam-webster.com/dictionary/misologist"
   },
   {
     "q": "Choose the most natural and grammatically appropriate sentence for a polite offer.",
     "o": [
-      "Do you like a glass of water?",
       "Would you like the glass of water?",
       "Would you like a glass of water?",
-      "Do you like the glass of water?"
+      "Do you like the glass of water?",
+      "Do you like a glass of water?"
     ],
-    "a": 2,
-    "e": "'Would you like a glass of water?' uses 'would' for a polite offer and the indefinite article 'a' for one unspecified glass."
+    "a": 1,
+    "e": "'Would you like a glass of water?' is the natural polite offer. https://dictionary.cambridge.org/grammar/british-grammar/offers"
   },
   {
     "q": "Choose the best modal verb for a polite request: ________ you help me with the housework, please?",
     "o": [
-      "Can",
-      "Will",
+      "Could",
       "Should",
-      "Could"
+      "Can",
+      "Will"
     ],
-    "a": 3,
-    "e": "'Could' is commonly used to make a polite, courteous request."
+    "a": 0,
+    "e": "'Could' is the standard polite modal verb for requests. https://dictionary.cambridge.org/grammar/british-grammar/requests"
   },
   {
     "q": "To play second fiddle (Choose the correct meaning of this idiom)",
     "o": [
-      "Happy, cheerful and healthy",
       "To reduce importance of one's senior",
+      "To do back seat driving",
       "To support the role and view of another person",
-      "To do back seat driving"
+      "Happy, cheerful and healthy"
     ],
     "a": 2,
-    "e": "To 'play second fiddle' means to take a subordinate or supporting role to someone else."
+    "e": "'To play second fiddle' means to take a subordinate/supporting role. https://dictionary.cambridge.org/dictionary/english/play-second-fiddle"
   },
   {
     "q": "Any sentence which states a fact or makes a statement is known as a:",
     "o": [
       "Exclamatory",
+      "Interrogative",
       "Imperative",
-      "Declarative",
-      "Interrogative"
+      "Declarative"
     ],
-    "a": 2,
-    "e": "A declarative sentence makes a statement or asserts a fact and typically ends with a period."
+    "a": 3,
+    "e": "A declarative sentence states a fact or opinion. https://dictionary.cambridge.org/dictionary/english/declarative"
   },
   {
     "q": "In the sentence 'The book was lying on the table', what type of noun is 'book'?",
     "o": [
-      "Proper noun",
-      "Collective noun",
+      "Common noun",
       "Abstract noun",
-      "Common noun"
+      "Proper noun",
+      "Collective noun"
     ],
-    "a": 3,
-    "e": "'Book' refers to a general class of objects rather than a specific named entity, making it a common noun."
+    "a": 0,
+    "e": "'Book' names a general class of objects, making it a common noun. https://dictionary.cambridge.org/dictionary/english/common-noun"
   },
   {
     "q": "Select the suitable prefix for the given word: ( _________ measurable )",
     "o": [
       "In",
       "Un",
-      "Pre",
-      "Im"
+      "Im",
+      "Pre"
     ],
-    "a": 3,
-    "e": "Adding the prefix 'im-' before words starting with 'm' or 'p' forms 'immeasurable' (too large or vast to be measured)."
+    "a": 2,
+    "e": "The prefix 'im-' joins 'measurable' to form 'immeasurable'. https://www.merriam-webster.com/dictionary/immeasurable"
   },
   {
     "q": "Select the option that is NOT an antonym formed by adding the negative prefix 'in-' to an existing root word",
     "o": [
-      "Incurable",
-      "Inconsistent",
       "Incomparable",
-      "Increment"
+      "Increment",
+      "Inconsistent",
+      "Incurable"
     ],
-    "a": 3,
-    "e": "'Increment' is a standalone noun meaning an increase, not an antonym formed by prefixing 'in-' to negate a word."
+    "a": 1,
+    "e": "'Increment' derives from Latin increscere (to grow), not negative 'in-'. https://www.merriam-webster.com/dictionary/increment"
   },
   {
     "q": "Choose the correct tense of the verb: \"The journal ________ twice a month.\"",
     "o": [
-      "Is appearing",
       "Had appeared",
-      "Appeared",
-      "Appears"
+      "Is appearing",
+      "Appears",
+      "Appeared"
     ],
-    "a": 3,
-    "e": "Regular schedules and habitual or recurring events use the simple present tense ('appears')."
+    "a": 2,
+    "e": "Recurring schedules use simple present tense: 'appears'. https://dictionary.cambridge.org/grammar/british-grammar/present-simple-i-work"
   },
   {
     "q": "Fill the blank in the following sentence with suitable article: \"The teacher has been teaching for ________ hour.\"",
     "o": [
-      "A",
-      "The",
       "No article",
+      "The",
+      "A",
       "An"
     ],
     "a": 3,
-    "e": "Because 'hour' begins with a vowel sound (/aʊər/), it takes the indefinite article 'an'."
+    "e": "'Hour' begins with a vowel sound (silent 'h'), so it takes 'an'. https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the"
   },
   {
     "q": "ಇಂಡೋನೇಷ್ಯಾದ “ಲಡಾಂಗ್” (Lalang/Ladang) ಮಾದರಿಯನ್ನು ಹೋಲುವ ಸ್ಥಳಾಂತರ ಕೃಷಿ ಪದ್ಧತಿಯನ್ನು ಭಾರತದ ಯಾವ ಭಾಗಗಳಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಕಾಣಬಹುದು?",
     "o": [
       "ಪಶ್ಚಿಮ ಭಾರತ",
-      "ದಕ್ಷಿಣ ಭಾರತ",
+      "ಈಶಾನ್ಯ ಭಾರತ",
       "ಮಧ್ಯ ಭಾರತ",
-      "ಈಶಾನ್ಯ ಭಾರತ"
+      "ದಕ್ಷಿಣ ಭಾರತ"
     ],
-    "a": 3,
-    "e": "ಭಾರತದ ಈಶಾನ್ಯ ಭಾಗಗಳಲ್ಲಿ ಇಂಡೋನೇಷ್ಯಾದ ಲಡಾಂಗ್ ಕೃಷಿ ಪದ್ಧತಿಯನ್ನು ಹೋಲುವ ಜೂಮ್ ಅಥವಾ ಸ್ಥಳಾಂತರ ಕೃಷಿ ಮಾಡಲಾಗುತ್ತದೆ."
+    "a": 1,
+    "e": "ಈಶಾನ್ಯ ಭಾರತದಲ್ಲಿ ಲಡಾಂಗ್ ಮಾದರಿಯ ಜೂಮ್ (ಸ್ಥಳಾಂತರ) ಕೃಷಿ ಕಂಡುಬರುತ್ತದೆ. https://en.wikipedia.org/wiki/Shifting_cultivation"
   },
   {
     "q": "ಈ ಕೆಳಗಿನ ಯಾವ ಪರಾವಲಂಬಿ ಹುಳುವಿನ ಲಾರ್ವಾ ಮಾನವ ದೇಹವನ್ನು ನೇರವಾಗಿ ಚರ್ಮದ ಮೂಲಕ ಪ್ರವೇಶಿಸಬಲ್ಲದು?",
     "o": [
-      "ಚಪ್ಪಟೆ ಹುಳು",
       "ದುಂಡು ಹುಳು",
+      "ಚಪ್ಪಟೆ ಹುಳು",
       "ಕೊಕ್ಕೆ ಹುಳು",
       "ದಾರದ ಹುಳು"
     ],
     "a": 2,
-    "e": "ಕೊಕ್ಕೆ ಹುಳುಗಳ (Hookworm) ಮರಿಹುಳುಗಳು ನೇರವಾಗಿ ಮಾನವನ ಚರ್ಮದ ಮೂಲಕ ಒಳನುಗ್ಗಿ ಸೋಂಕು ಉಂಟುಮಾಡುತ್ತವೆ."
+    "e": "ಕೊಕ್ಕೆ ಹುಳುವಿನ (Hookworm) ಲಾರ್ವಾಗಳು ಚರ್ಮದ ಮೂಲಕ ನೇರವಾಗಿ ದೇಹ ಪ್ರವೇಶಿಸುತ್ತವೆ. https://www.cdc.gov/dpdx/hookworm/index.html"
   },
   {
     "q": "ವಿಶೇಷ ಆರ್ಥಿಕ ವಲಯ (Special Economic Zones - SEZ) ಕಾಯ್ದೆಯನ್ನು ಭಾರತದಲ್ಲಿ ಯಾವ ವರ್ಷದಲ್ಲಿ ಜಾರಿಗೆ ತರಲಾಯಿತು?",
     "o": [
-      "2000",
+      "2005",
       "2008",
       "2010",
-      "2005"
+      "2000"
     ],
-    "a": 3,
-    "e": "ಭಾರತದಲ್ಲಿ ರಫ್ತು ಹೆಚ್ಚಿಸಲು ಮತ್ತು ಹೂಡಿಕೆಯನ್ನು ಆಕರ್ಷಿಸಲು SEZ ಕಾಯ್ದೆಯನ್ನು 2005 ರಲ್ಲಿ ಜಾರಿಗೆ ತರಲಾಯಿತು."
+    "a": 0,
+    "e": "SEZ ಕಾಯ್ದೆ 2005ರಲ್ಲಿ ಜಾರಿಯಾಗಿ 2006 ಫೆಬ್ರವರಿಯಿಂದ ನಿಯಮಗಳು ಅನ್ವಯವಾದವು. https://www.nsez.gov.in/Resources/SEZ%20Act,%202005.pdf"
   },
   {
     "q": "ತೇಗ (Teak) ಮತ್ತು ಸಾಲ್ (Sal) ಪ್ರಮುಖವಾಗಿ ಯಾವ ಅರಣ್ಯಗಳ ಉತ್ಪನ್ನಗಳಾಗಿವೆ?",
     "o": [
+      "ಮ್ಯಾಂಗ್ರೋವ್ ಕಾಡುಗಳು",
       "ಉಷ್ಣವಲಯದ ನಿತ್ಯಹರಿದ್ವರ್ಣ ಕಾಡುಗಳು",
-      "ಕೋನಿಫೆರಸ್ ಕಾಡುಗಳು",
       "ಉಷ್ಣವಲಯದ ಎಲೆ ಉದುರಿಸುವ ಕಾಡುಗಳು",
-      "ಮ್ಯಾಂಗ್ರೋವ್ ಕಾಡುಗಳು"
+      "ಕೋನಿಫೆರಸ್ ಕಾಡುಗಳು"
     ],
     "a": 2,
-    "e": "ತೇಗ ಮತ್ತು ಸಾಲ್ ಮರಗಳು ನಿರ್ದಿಷ್ಟ ಋತುವಿನಲ್ಲಿ ಎಲೆಗಳನ್ನು ಉದುರಿಸುವ ಉಷ್ಣವಲಯದ ಎಲೆ ಉದುರಿಸುವ (Deciduous) ಕಾಡುಗಳ ಪ್ರಮುಖ ಮರಗಳಾಗಿವೆ."
+    "e": "ತೇಗ ಮತ್ತು ಸಾಲ್ ಉಷ್ಣವಲಯದ ಎಲೆ ಉದುರಿಸುವ ಕಾಡುಗಳ ಪ್ರಮುಖ ಮರಗಳು. https://ncert.nic.in/textbook/pdf/kegy105.pdf"
   },
   {
     "q": "ತಮಿಳುನಾಡಿನ ನೇವೇಲಿ ಕೆಳಗಿನ ಯಾವ ರೀತಿಯ ಕಲ್ಲಿದ್ದಲು ನಿಕ್ಷೇಪಕ್ಕೆ ಪ್ರಸಿದ್ಧವಾಗಿದೆ?",
     "o": [
-      "ಆಂಥ್ರಾಸೈಟ್",
+      "ಲಿಗ್ನೈಟ್",
       "ಬಿಟುಮಿನಸ್",
-      "ಪೀಟ್",
-      "ಲಿಗ್ನೈಟ್"
+      "ಆಂಥ್ರಾಸೈಟ್",
+      "ಪೀಟ್"
     ],
-    "a": 3,
-    "e": "ತಮಿಳುನಾಡಿನ ನೇವೇಲಿ ಪ್ರದೇಶವು ಕಂದು ಬಣ್ಣದ ಕಲ್ಲಿದ್ದಲಾದ 'ಲಿಗ್ನೈಟ್' (Lignite) ನಿಕ್ಷೇಪಗಳಿಗೆ ಅತ್ಯಂತ ಹೆಸರುವಾಸಿಯಾಗಿದೆ."
+    "a": 0,
+    "e": "ತಮಿಳುನಾಡಿನ ನೇವೇಲಿ ಲಿಗ್ನೈಟ್ (ಕಂದು ಕಲ್ಲಿದ್ದಲು) ನಿಕ್ಷೇಪಕ್ಕೆ ಪ್ರಸಿದ್ಧ. https://en.wikipedia.org/wiki/NLC_India_Limited"
   },
   {
     "q": "ಈ ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳಲ್ಲಿ ಸರಿಯಾದುದನ್ನು ಗುರುತಿಸಿ.\n1) ಇರುಳಿಗ ಬುಡಕಟ್ಟು ಜನಾಂಗವು ಪ್ರಾಥಮಿಕವಾಗಿ ಕರ್ನಾಟಕದ ಬುಡಕಟ್ಟು ಜನಾಂಗವಾಗಿದ್ದು, ಹೆಚ್ಚಾಗಿ ರಾಮನಗರ ಮತ್ತು ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆಗಳಲ್ಲಿ ವಾಸಿಸುತ್ತಿದ್ದಾರೆ.\n2) ತೋಡ ಬುಡಕಟ್ಟು ತಮಿಳುನಾಡಿನ ನೀಲಗಿರಿ ಬೆಟ್ಟಗಳ ಅತ್ಯಂತ ಪ್ರಾಚೀನ ಬುಡಕಟ್ಟುಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ.",
     "o": [
-      "1 ಮಾತ್ರ ಸರಿ",
       "2 ಮಾತ್ರ ಸರಿ",
+      "1 ಮಾತ್ರ ಸರಿ",
       "1 ಮತ್ತು 2 ತಪ್ಪು",
       "1 ಮತ್ತು 2 ಸರಿ"
     ],
     "a": 3,
-    "e": "ನೀಡಿರುವ ಎರಡೂ ಹೇಳಿಕೆಗಳು ಭಾರತದ ನಿರ್ದಿಷ್ಟ ಬುಡಕಟ್ಟು ಜನಾಂಗಗಳ ಭೌಗೋಳಿಕ ನೆಲೆಯ ಕುರಿತು ಸರಿಯಾದ ಮಾಹಿತಿಯನ್ನು ಹೊಂದಿವೆ."
+    "e": "ಕರ್ನಾಟಕದಲ್ಲಿ ಇರುಳಿಗರು (ರಾಮನಗರ/ಬೆಂಗಳೂರು) ಮತ್ತು ನೀಲಗಿರಿಯಲ್ಲಿ ತೋಡರು ನೆಲೆಸಿದ್ದಾರೆ. https://en.wikipedia.org/wiki/Toda_people"
   },
   {
     "q": "ಒಬ್ಬ ವ್ಯಕ್ತಿ ತನ್ನ ಮಗನಿಗಿಂತ 24 ವರ್ಷ ದೊಡ್ಡವನು. ಎರಡು ವರ್ಷಗಳಲ್ಲಿ ಅವನ ವಯಸ್ಸು ಅವನ ಮಗನ ವಯಸ್ಸಿನ ಎರಡು ಪಟ್ಟು ಹೆಚ್ಚಾಗುತ್ತದೆ (ಅಂದರೆ ಎರಡು ಪಟ್ಟು ಆಗುತ್ತದೆ). ಹಾಗಾದರೆ ಮಗನ ಈಗಿನ ವಯಸ್ಸು ಎಷ್ಟು?",
     "o": [
       "14 ವರ್ಷಗಳು",
+      "22 ವರ್ಷಗಳು",
       "18 ವರ್ಷಗಳು",
-      "26 ವರ್ಷಗಳು",
-      "22 ವರ್ಷಗಳು"
+      "26 ವರ್ಷಗಳು"
     ],
-    "a": 3,
-    "e": "ಮಗನ ಈಗಿನ ವಯಸ್ಸು $x$ ಎಂದಾದರೆ, ತಂದೆಯ ವಯಸ್ಸು $x + 24$. 2 ವರ್ಷಗಳ ನಂತರ: $x + 26 = 2(x + 2) \\Rightarrow x + 26 = 2x + 4 \\Rightarrow x = 22$ ವರ್ಷಗಳು."
-  },
-  {
-    "q": "ಕಂಪ್ಯೂಟರ್‌ಗಳಲ್ಲಿ ಫೈರ್‌ವಾಲ್ (Firewall) ಅನ್ನು ಪ್ರಮುಖವಾಗಿ ಯಾವುದಕ್ಕಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ?",
-    "o": [
-      "ವೇಗವನ್ನು ಹೆಚ್ಚಿಸಲು",
-      "ಮಾಹಿತಿ ಸಂಗ್ರಹಿಸಲು",
-      "ವೈರಸ್ ತೆಗೆದುಹಾಕಲು",
-      "ಅನಧಿಕೃತ ಪ್ರವೇಶ ತಡೆಯಲು"
-    ],
-    "a": 3,
-    "e": "ಫೈರ್‌ವಾಲ್ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಭದ್ರತಾ ಗೋಡೆಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಿ ಅನಧಿಕೃತ ಬಳಕೆದಾರರ ಪ್ರವೇಶವನ್ನು ತಡೆಯುತ್ತದೆ."
+    "a": 1,
+    "e": "ಮಗನ ವಯಸ್ಸು x ಆದರೆ 2 ವರ್ಷಗಳ ನಂತರ x + 26 = 2(x + 2) => x = 22 ವರ್ಷಗಳು. https://en.wikipedia.org/wiki/Linear_equation"
   }
 ]
