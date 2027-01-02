@@ -1,0 +1,552 @@
+[
+  {
+    "q": "MS Office ನ Presentation Software ಯಾವುದು?",
+    "o": [
+      "MS Publisher",
+      "MS Access",
+      "MS Outlook",
+      "MS PowerPoint"
+    ],
+    "a": 3,
+    "e": "Slides ಬಳಸಿ Presentation ರಚಿಸುವ Microsoft ತಂತ್ರಾಂಶವೇ MS PowerPoint. https://support.microsoft.com/en-us/powerpoint/training/what-is-powerpoint"
+  },
+  {
+    "q": "MS Office ನಲ್ಲಿ ಇ-ಮೇಲ್ ಮತ್ತು Calendar ನಿರ್ವಹಣೆಗೆ ಬಳಸುವ Application ಯಾವುದು?",
+    "o": [
+      "MS Word",
+      "MS Outlook",
+      "MS Access",
+      "MS Paint"
+    ],
+    "a": 1,
+    "e": "MS Outlook ಇ-ಮೇಲ್, Calendar ಮತ್ತು ಸಂಪರ್ಕಗಳ ನಿರ್ವಹಣೆಯನ್ನು ಒದಗಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/accounts-billing/subscriptions/microsoft-365-personal-family-and-premium-subscription-benefits"
+  },
+  {
+    "q": "MS Office 2010 ಮತ್ತು ನಂತರದ Desktop ಆವೃತ್ತಿಗಳಲ್ಲಿ File Tab ಕ್ಲಿಕ್ ಮಾಡಿದಾಗ ತೆರೆಯುವ View ಯಾವುದು?",
+    "o": [
+      "Outline View",
+      "Normal View",
+      "Backstage View",
+      "Draft View"
+    ],
+    "a": 2,
+    "e": "File Tab ಕ್ಲಿಕ್ ಮಾಡಿದಾಗ Save, Open, Print ಇರುವ Backstage View ತೆರೆಯುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/where-are-the-menus-and-toolbars"
+  },
+  {
+    "q": "MS Office ನಲ್ಲಿ Ctrl + Z ಮತ್ತು Ctrl + Y ಕ್ರಮವಾಗಿ ಯಾವ ಕಾರ್ಯ ಮಾಡುತ್ತವೆ?",
+    "o": [
+      "Save ಮತ್ತು Print",
+      "Undo ಮತ್ತು Redo",
+      "Cut ಮತ್ತು Copy",
+      "Copy ಮತ್ತು Paste"
+    ],
+    "a": 1,
+    "e": "Ctrl + Z ಕ್ರಿಯೆಯನ್ನು Undo ಮಾಡುತ್ತದೆ; Ctrl + Y ಅದನ್ನು Redo ಮಾಡುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations"
+  },
+  {
+    "q": "Microsoft 365 ನ Cloud Storage ಸೌಲಭ್ಯ ಯಾವುದು?",
+    "o": [
+      "Microsoft Defender",
+      "Microsoft Edge",
+      "Notepad",
+      "OneDrive"
+    ],
+    "a": 3,
+    "e": "OneDrive ಫೈಲ್‌ಗಳನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಉಳಿಸುವ Microsoft Cloud Storage ಸೌಲಭ್ಯವಾಗಿದೆ. https://support.microsoft.com/en-us/onedrive/what-is-microsoft-cloud-storage"
+  },
+  {
+    "q": "PowerPoint ನಲ್ಲಿ ಒಂದು Presentation ನ ಪ್ರತ್ಯೇಕ ಪುಟವನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+    "o": [
+      "Worksheet",
+      "Frame",
+      "Slide",
+      "Document"
+    ],
+    "a": 2,
+    "e": "PowerPoint Presentation ನಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಪ್ರತ್ಯೇಕ ಪುಟವನ್ನು Slide ಎಂದು ಕರೆಯುತ್ತಾರೆ. https://support.microsoft.com/en-us/powerpoint/basic-tasks-for-creating-a-powerpoint-presentation"
+  },
+  {
+    "q": "PowerPoint 2007 ಮತ್ತು ನಂತರದ ಸಾಮಾನ್ಯ Presentation File Extension ಯಾವುದು?",
+    "o": [
+      ".ppt",
+      ".pptx",
+      ".ppsx",
+      ".potx"
+    ],
+    "a": 1,
+    "e": "PowerPoint 2007 ಮತ್ತು ನಂತರದ XML ಆಧಾರಿತ ಸಾಮಾನ್ಯ Presentation Extension .pptx ಆಗಿದೆ. https://support.microsoft.com/en-us/powerpoint/file-formats-that-are-supported-in-powerpoint"
+  },
+  {
+    "q": "PowerPoint 97-2003 Presentation ನ File Extension ಯಾವುದು?",
+    "o": [
+      ".pptx",
+      ".doc",
+      ".ppt",
+      ".potx"
+    ],
+    "a": 2,
+    "e": "PowerPoint 97-2003 ಆವೃತ್ತಿಯ Presentation ಫೈಲ್ Extension .ppt ಆಗಿದೆ. https://support.microsoft.com/en-us/powerpoint/use-compatibility-mode-to-work-with-different-versions-of-powerpoint"
+  },
+  {
+    "q": "PowerPoint Show ಆಗಿ ಉಳಿಸಿದ ಆಧುನಿಕ Presentation ನ Extension ಯಾವುದು?",
+    "o": [
+      ".ppsx",
+      ".pptm",
+      ".pptx",
+      ".potx"
+    ],
+    "a": 0,
+    "e": ".ppsx ಫೈಲ್ ನೇರವಾಗಿ Slide Show View ನಲ್ಲಿ ತೆರೆಯುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/file-formats-that-are-supported-in-powerpoint"
+  },
+  {
+    "q": "PowerPoint Template ನ ಸಾಮಾನ್ಯ File Extension ಯಾವುದು?",
+    "o": [
+      ".ppsx",
+      ".pptm",
+      ".potx",
+      ".pptx"
+    ],
+    "a": 2,
+    "e": "ಮುಂದಿನ Presentation ಗಳ ವಿನ್ಯಾಸಕ್ಕಾಗಿ ಬಳಸುವ Template Extension .potx ಆಗಿದೆ. https://support.microsoft.com/en-us/powerpoint/file-formats-that-are-supported-in-powerpoint"
+  },
+  {
+    "q": "Macro-enabled PowerPoint Presentation ನ Extension ಯಾವುದು?",
+    "o": [
+      ".pptx",
+      ".potx",
+      ".ppsx",
+      ".pptm"
+    ],
+    "a": 3,
+    "e": "VBA Macros ಒಳಗೊಂಡ PowerPoint Presentation ನ Extension .pptm ಆಗಿದೆ. https://support.microsoft.com/en-us/powerpoint/file-formats-that-are-supported-in-powerpoint"
+  },
+  {
+    "q": "MS PowerPoint ನಲ್ಲಿ ಹೊಸ Presentation ರಚಿಸಲು Shortcut Key ಯಾವುದು?",
+    "o": [
+      "Ctrl + M",
+      "Ctrl + O",
+      "Ctrl + N",
+      "Ctrl + D"
+    ],
+    "a": 2,
+    "e": "PowerPoint ನಲ್ಲಿ ಹೊಸ Presentation ರಚಿಸಲು Ctrl + N ಬಳಸಲಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations"
+  },
+  {
+    "q": "PowerPoint ನಲ್ಲಿ ಹೊಸ Slide ಸೇರಿಸಲು ಯಾವ Shortcut Key ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Ctrl + M",
+      "Ctrl + K",
+      "Ctrl + N",
+      "Ctrl + L"
+    ],
+    "a": 0,
+    "e": "ಪ್ರಸ್ತುತ Presentation ಗೆ ಹೊಸ Slide ಸೇರಿಸಲು Ctrl + M ಬಳಸಲಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations"
+  },
+  {
+    "q": "ಆಯ್ಕೆ ಮಾಡಿದ Slide ನ ನಕಲು ರಚಿಸಲು ಯಾವ Shortcut ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Ctrl + Alt + D",
+      "Ctrl + Shift + D",
+      "Ctrl + Shift + N",
+      "Ctrl + Shift + C"
+    ],
+    "a": 1,
+    "e": "ಆಯ್ಕೆ ಮಾಡಿದ Slide ನ ಪ್ರತಿ (copy) ರಚಿಸಲು Ctrl + Shift + D ಬಳಸುತ್ತಾರೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations"
+  },
+  {
+    "q": "PowerPoint ನಲ್ಲಿ ಆಯ್ಕೆ ಮಾಡಿದ Object ನ Duplicate ರಚಿಸಲು Shortcut Key ಯಾವುದು?",
+    "o": [
+      "Ctrl + D",
+      "Ctrl + M",
+      "Ctrl + P",
+      "Ctrl + L"
+    ],
+    "a": 0,
+    "e": "Slide ನಲ್ಲಿ ಆಯ್ಕೆ ಮಾಡಿದ Object ಅನ್ನು Duplicate ಮಾಡಲು Ctrl + D ಬಳಸುತ್ತಾರೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations"
+  },
+  {
+    "q": "PowerPoint ನಲ್ಲಿ Slide Show ಅನ್ನು ಮೊದಲ Slide ನಿಂದ ಪ್ರಾರಂಭಿಸುವ Function Key ಯಾವುದು?",
+    "o": [
+      "F12",
+      "F5",
+      "F7",
+      "F2"
+    ],
+    "a": 1,
+    "e": "Slide Show ಅನ್ನು ಮೊದಲ Slide ನಿಂದ ಪ್ರಾರಂಭಿಸಲು F5 ಒತ್ತಲಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-deliver-powerpoint-presentations"
+  },
+  {
+    "q": "ಪ್ರಸ್ತುತ Slide ನಿಂದ Slide Show ಪ್ರಾರಂಭಿಸಲು ಯಾವ Shortcut ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Shift + F5",
+      "Alt + F5",
+      "Ctrl + Shift + F5",
+      "Ctrl + F5"
+    ],
+    "a": 0,
+    "e": "ಪ್ರಸ್ತುತ Slide ನಿಂದ Slide Show ಪ್ರಾರಂಭಿಸಲು Shift + F5 ಬಳಸುತ್ತಾರೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-deliver-powerpoint-presentations"
+  },
+  {
+    "q": "Slide Show ಅನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಿ Editing View ಗೆ ಮರಳಲು ಯಾವ Key ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Tab",
+      "Home",
+      "Esc",
+      "Delete"
+    ],
+    "a": 2,
+    "e": "ನಡೆಯುತ್ತಿರುವ Slide Show ಅನ್ನು ನಿಲ್ಲಿಸಿ ಹೊರಬರಲು Esc Key ಒತ್ತಲಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-deliver-powerpoint-presentations"
+  },
+  {
+    "q": "Slide Show ನಡೆಯುತ್ತಿರುವಾಗ ಪರದೆಯನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ಕಪ್ಪು ಮಾಡಲು ಯಾವ Key ಒತ್ತಬೇಕು?",
+    "o": [
+      "K",
+      "B",
+      "W",
+      "P"
+    ],
+    "a": 1,
+    "e": "Slide Show ವೇಳೆ B ಒತ್ತಿದರೆ ಪರದೆ ಕಪ್ಪಾಗುತ್ತದೆ; ಮತ್ತೆ ಒತ್ತಿದರೆ Slide ಮರಳುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-deliver-powerpoint-presentations"
+  },
+  {
+    "q": "Slide Show ನಡೆಯುತ್ತಿರುವಾಗ ಪರದೆಯನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ಬಿಳಿ ಮಾಡಲು ಯಾವ Key ಒತ್ತಬೇಕು?",
+    "o": [
+      "H",
+      "S",
+      "B",
+      "W"
+    ],
+    "a": 3,
+    "e": "Slide Show ವೇಳೆ W ಒತ್ತಿದರೆ ಪರದೆ ಬಿಳಿಯಾಗುತ್ತದೆ; ಮತ್ತೆ ಒತ್ತಿದರೆ Slide ಮರಳುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-deliver-powerpoint-presentations"
+  },
+  {
+    "q": "Slide Show ನಲ್ಲಿ ನೇರವಾಗಿ 15ನೇ Slide ಗೆ ಹೋಗಲು ಯಾವ ಕ್ರಮ ಅನುಸರಿಸಬೇಕು?",
+    "o": [
+      "15 ಅನ್ನು ಟೈಪ್ ಮಾಡಿ Enter ಒತ್ತುವುದು",
+      "Shift + 15",
+      "Ctrl + 15",
+      "Alt + 15"
+    ],
+    "a": 0,
+    "e": "Slide Show ವೇಳೆ ಬೇಕಾದ Slide ಸಂಖ್ಯೆಯನ್ನು ಟೈಪ್ ಮಾಡಿ Enter ಒತ್ತಿದರೆ ಆ Slide ತೆರೆಯುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/go-to-a-slide-when-delivering-your-presentation"
+  },
+  {
+    "q": "PowerPoint ನಲ್ಲಿ ಆಯ್ಕೆ ಮಾಡಿದ Objects ಅನ್ನು Group ಮಾಡಲು ಯಾವ Shortcut ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Ctrl + R",
+      "Ctrl + J",
+      "Ctrl + G",
+      "Ctrl + H"
+    ],
+    "a": 2,
+    "e": "ಹಲವು Objects ಅನ್ನು ಒಂದೇ ಗುಂಪಾಗಿ Group ಮಾಡಲು Ctrl + G ಬಳಸುತ್ತಾರೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations"
+  },
+  {
+    "q": "PowerPoint ನಲ್ಲಿ Group ಮಾಡಿರುವ Objects ಅನ್ನು Ungroup ಮಾಡಲು ಯಾವ Shortcut ಸರಿಯಾಗಿದೆ?",
+    "o": [
+      "Shift + G",
+      "Ctrl + Alt + G",
+      "Ctrl + U",
+      "Ctrl + Shift + G"
+    ],
+    "a": 3,
+    "e": "Group ಮಾಡಿರುವ Objects ಅನ್ನು ಬೇರ್ಪಡಿಸಲು (Ungroup) Ctrl + Shift + G ಬಳಸುತ್ತಾರೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations"
+  },
+  {
+    "q": "Slide ನಲ್ಲಿ Hyperlink ಸೇರಿಸಲು ಯಾವ Shortcut ಬಳಸಬೇಕು?",
+    "o": [
+      "Ctrl + K",
+      "Ctrl + R",
+      "Ctrl + H",
+      "Ctrl + J"
+    ],
+    "a": 0,
+    "e": "ಪಠ್ಯ ಅಥವಾ Object ಗೆ Hyperlink ಸೇರಿಸಲು Ctrl + K ಬಳಸಲಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations"
+  },
+  {
+    "q": "PowerPoint 2021 ನಲ್ಲಿ New Slide, Layout ಮತ್ತು Reset Commands ಗಳು ಯಾವ Tab ನ Slides Group ನಲ್ಲಿ ಇರುತ್ತವೆ?",
+    "o": [
+      "Design",
+      "Insert",
+      "View",
+      "Home"
+    ],
+    "a": 3,
+    "e": "Home Tab ನಲ್ಲಿರುವ Slides Group ನಲ್ಲಿ New Slide, Layout ಮತ್ತು Reset ಇರುತ್ತವೆ. https://support.microsoft.com/en-us/powerpoint/training/apply-a-slide-layout"
+  },
+  {
+    "q": "Title and Content, Two Content ಹಾಗೂ Blank ಯಾವುದರ ವಿಧಗಳಾಗಿವೆ?",
+    "o": [
+      "Transition Effects",
+      "Slide Layouts",
+      "Animation Effects",
+      "Slide Sizes"
+    ],
+    "a": 1,
+    "e": "ಇವು Slide ನಲ್ಲಿ ಪಠ್ಯ ಮತ್ತು ವಸ್ತುಗಳನ್ನು ಜೋಡಿಸುವ Slide Layouts ವಿಧಗಳಾಗಿವೆ. https://support.microsoft.com/en-us/powerpoint/training/apply-a-slide-layout"
+  },
+  {
+    "q": "Slide ನ ಪೂರ್ವನಿರ್ಧರಿತ ವಿನ್ಯಾಸದಲ್ಲಿ ಪಠ್ಯ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೇರಿಸಲು ನೀಡಿರುವ ಜಾಗವನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+    "o": [
+      "Placeholder",
+      "Task Pane",
+      "Thumbnail",
+      "Status Bar"
+    ],
+    "a": 0,
+    "e": "Placeholder ಪಠ್ಯ, ಚಿತ್ರ ಅಥವಾ ಚಾರ್ಟ್ ಸೇರಿಸಲು Slide ನಲ್ಲಿರುವ ಪೂರ್ವನಿರ್ಧರಿತ ಸ್ಥಳವಾಗಿದೆ. https://support.microsoft.com/en-us/powerpoint/add-edit-or-remove-a-placeholder-on-a-slide-layout"
+  },
+  {
+    "q": "ಒಂದೇ ರೀತಿಯ ಬಣ್ಣ, Font ಮತ್ತು Effects ಗಳನ್ನು Presentation ಗೆ ಅನ್ವಯಿಸುವ ಸಮಗ್ರ ವಿನ್ಯಾಸ ಯಾವುದು?",
+    "o": [
+      "Slide Show",
+      "Theme",
+      "Animation",
+      "Comment"
+    ],
+    "a": 1,
+    "e": "Theme Presentation ಗೆ ಏಕರೂಪದ ಬಣ್ಣ, Font ಮತ್ತು Effects ನೀಡುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/training/add-color-and-design-to-your-slides-with-themes"
+  },
+  {
+    "q": "Slide Size (Standard ಅಥವಾ Widescreen) ಬದಲಿಸಲು PowerPoint 2021 ರ ಯಾವ Tab ಆಯ್ಕೆ ಮಾಡಬೇಕು?",
+    "o": [
+      "Transitions",
+      "Home",
+      "Design",
+      "Review"
+    ],
+    "a": 2,
+    "e": "Design Tab ನ Customize Group ನಲ್ಲಿ Slide Size ಆಯ್ಕೆ ಇರುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/change-the-size-of-your-powerpoint-slides"
+  },
+  {
+    "q": "ಎಲ್ಲ Slides ಗಳಲ್ಲಿ ಒಂದೇ ರೀತಿಯ Logo, Font ಅಥವಾ Layout ಕಾಪಾಡಲು ಯಾವ ಸೌಲಭ್ಯ ಸೂಕ್ತವಾಗಿದೆ?",
+    "o": [
+      "Slide Master",
+      "Reading View",
+      "Slide Sorter",
+      "Notes Page"
+    ],
+    "a": 0,
+    "e": "Slide Master ಮೂಲಕ ಎಲ್ಲ Slides ಗಳಿಗೆ ಒಮ್ಮೆಲೇ ಏಕರೂಪದ ವಿನ್ಯಾಸ ನೀಡಬಹುದು. https://support.microsoft.com/en-us/powerpoint/training/choose-the-right-view-for-the-task-in-powerpoint"
+  },
+  {
+    "q": "Slide Master View ತೆರೆಯಲು ಯಾವ Tab ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Design",
+      "Insert",
+      "Home",
+      "View"
+    ],
+    "a": 3,
+    "e": "View Tab ನ Master Views Group ನಿಂದ Slide Master View ತೆರೆಯಲಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/training/apply-a-slide-layout"
+  },
+  {
+    "q": "Slide ಗಳನ್ನು Thumbnail ರೂಪದಲ್ಲಿ ನೋಡಿ ಅವುಗಳ ಕ್ರಮ ಬದಲಿಸಲು ಯಾವ View ಸೂಕ್ತವಾಗಿದೆ?",
+    "o": [
+      "Slide Sorter View",
+      "Normal View",
+      "Reading View",
+      "Notes Page"
+    ],
+    "a": 0,
+    "e": "Slide Sorter View ನಲ್ಲಿ Slides Thumbnails ಆಗಿ ಕಾಣಿಸಿ ಕ್ರಮ ಬದಲಿಸಲು ಸುಲಭವಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/training/choose-the-right-view-for-the-task-in-powerpoint"
+  },
+  {
+    "q": "PowerPoint ನಲ್ಲಿ Slide ರಚನೆ ಮತ್ತು ಸಂಪಾದನೆಗೆ ಬಳಸುವ ಮುಖ್ಯ View ಯಾವುದು?",
+    "o": [
+      "Slide Sorter",
+      "Notes Page",
+      "Slide Show View",
+      "Normal View"
+    ],
+    "a": 3,
+    "e": "Normal View Slides ರಚನೆ ಮತ್ತು ಸಂಪಾದನೆಗೆ ಬಳಸುವ ಪ್ರಮುಖ View ಆಗಿದೆ. https://support.microsoft.com/en-us/powerpoint/training/choose-the-right-view-for-the-task-in-powerpoint"
+  },
+  {
+    "q": "Slide ನಲ್ಲಿರುವ ಪಠ್ಯದ ರಚನೆಯನ್ನು ಮುಖ್ಯವಾಗಿ ನೋಡಲು ಯಾವ View ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Outline View",
+      "Presenter View",
+      "Reading View",
+      "Slide Master"
+    ],
+    "a": 0,
+    "e": "Outline View ಪ್ರತಿ Slide ನ ಶೀರ್ಷಿಕೆ ಮತ್ತು ಮುಖ್ಯ ಪಠ್ಯವನ್ನು ಮಾತ್ರ ತೋರಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/training/choose-the-right-view-for-the-task-in-powerpoint"
+  },
+  {
+    "q": "Slide Show ಸಂದರ್ಭದಲ್ಲಿ ನಿರೂಪಕರಿಗೆ Notes, Timer ಮತ್ತು ಮುಂದಿನ Slide ನೋಡಲು ಸಹಾಯ ಮಾಡುವ View ಯಾವುದು?",
+    "o": [
+      "Notes Page View",
+      "Outline View",
+      "Presenter View",
+      "Slide Sorter View"
+    ],
+    "a": 2,
+    "e": "Presenter View ನಿರೂಪಕರಿಗೆ Notes, Timer ಮತ್ತು ಮುಂದಿನ Slide ತೋರಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/training/choose-the-right-view-for-the-task-in-powerpoint"
+  },
+  {
+    "q": "ಒಂದು Slide ನಿಂದ ಮತ್ತೊಂದು Slide ಗೆ ಬದಲಾಗುವಾಗ ಕಾಣುವ ದೃಶ್ಯ ಪರಿಣಾಮವನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+    "o": [
+      "Theme",
+      "Transition",
+      "Animation",
+      "Layout"
+    ],
+    "a": 1,
+    "e": "Transition ಎಂದರೆ ಎರಡು Slides ಗಳ ನಡುವಿನ ಬದಲಾವಣೆಯ ದೃಶ್ಯ ಪರಿಣಾಮ. https://support.microsoft.com/en-us/powerpoint/training/add-change-or-remove-transitions-between-slides"
+  },
+  {
+    "q": "Slide ನಲ್ಲಿರುವ Text ಅಥವಾ Object ಗೆ ಚಲನೆಯ ಪರಿಣಾಮ ನೀಡುವುದನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+    "o": [
+      "Slide Master",
+      "Transition",
+      "Animation",
+      "Slide Orientation"
+    ],
+    "a": 2,
+    "e": "Slide ಮೇಲಿನ Text ಅಥವಾ Objects ಗೆ ಚಲನೆ ನೀಡುವುದನ್ನು Animation ಎನ್ನುತ್ತಾರೆ. https://support.microsoft.com/en-us/powerpoint/training/animate-text-or-objects"
+  },
+  {
+    "q": "Entrance, Emphasis, Exit ಮತ್ತು Motion Paths ಇವು ಯಾವುದರ ವಿಧಗಳು?",
+    "o": [
+      "Transition Sounds",
+      "Animation Effects",
+      "Slide Layouts",
+      "Print Settings"
+    ],
+    "a": 1,
+    "e": "Entrance, Emphasis, Exit ಮತ್ತು Motion Paths ಇವು Animation Effects ವಿಧಗಳು. https://support.microsoft.com/en-us/powerpoint/add-a-motion-path-animation-effect"
+  },
+  {
+    "q": "Animation ಪರಿಣಾಮಗಳ ಕ್ರಮ ಮತ್ತು ಸಮಯವನ್ನು ನಿಯಂತ್ರಿಸಲು ಯಾವ ಸೌಲಭ್ಯ ಬಳಸಬೇಕು?",
+    "o": [
+      "Notes Pane",
+      "Slide Sorter",
+      "Selection Pane",
+      "Animation Pane"
+    ],
+    "a": 3,
+    "e": "Animation Pane ಮೂಲಕ ಪರಿಣಾಮಗಳ ಕ್ರಮ ಮತ್ತು ಸಮಯವನ್ನು ನಿರ್ವಹಿಸಬಹುದು. https://support.microsoft.com/en-us/powerpoint/apply-multiple-animation-effects-to-one-object"
+  },
+  {
+    "q": "Animation ನ Start ಆಯ್ಕೆಗಳಲ್ಲಿ ಹಿಂದಿನ ಪರಿಣಾಮ ಮುಗಿದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪ್ರಾರಂಭವಾಗುವ ಆಯ್ಕೆ ಯಾವುದು?",
+    "o": [
+      "Apply to All",
+      "After Previous",
+      "With Previous",
+      "On Click"
+    ],
+    "a": 1,
+    "e": "After Previous ಆಯ್ಕೆಯು ಹಿಂದಿನ Animation ಮುಗಿದ ತಕ್ಷಣ ಮುಂದಿನದನ್ನು ಆರಂಭಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/training/animate-text-or-objects"
+  },
+  {
+    "q": "ಒಂದು Slide ಗೆ ಅನ್ವಯಿಸಿದ Transition ಅನ್ನು ಎಲ್ಲಾ Slides ಗಳಿಗೂ ಅನ್ವಯಿಸಲು ಯಾವ Command ಬಳಸಬೇಕು?",
+    "o": [
+      "Hide Slide",
+      "Rehearse Timings",
+      "Apply To All",
+      "Reset Slide"
+    ],
+    "a": 2,
+    "e": "Apply To All ಒಂದೇ Transition ಅನ್ನು ಎಲ್ಲಾ Slides ಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/training/add-change-or-remove-transitions-between-slides"
+  },
+  {
+    "q": "Slide Show ಅಭ್ಯಾಸ ಮಾಡಿ ಪ್ರತಿ Slide ಗೆ ಬೇಕಾದ ಪ್ರದರ್ಶನ ಸಮಯ ದಾಖಲಿಸುವ ಸೌಲಭ್ಯ ಯಾವುದು?",
+    "o": [
+      "Slide Master",
+      "Custom Slide Show",
+      "Animation Painter",
+      "Rehearse Timings"
+    ],
+    "a": 3,
+    "e": "Rehearse Timings ಪ್ರತಿ Slide ಪ್ರದರ್ಶನದ ಸಮಯವನ್ನು ದಾಖಲಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/training/rehearse-and-time-the-delivery-of-a-presentation"
+  },
+  {
+    "q": "Slide ಅನ್ನು ಅಳಿಸದೆ ಸಾಮಾನ್ಯ Slide Show ನಲ್ಲಿ ಪ್ರದರ್ಶಿಸದಂತೆ ಮಾಡಲು ಯಾವ Command ಬಳಸಬೇಕು?",
+    "o": [
+      "Hide Slide",
+      "Lock Slide",
+      "Reset Slide",
+      "Delete Slide"
+    ],
+    "a": 0,
+    "e": "Hide Slide ಬಳಸಿದರೆ Slide ಫೈಲ್‌ನಲ್ಲಿ ಉಳಿದರೂ Slide Show ನಲ್ಲಿ ಕಾಣಿಸುವುದಿಲ್ಲ. https://support.microsoft.com/en-us/powerpoint/hide-or-show-a-slide"
+  },
+  {
+    "q": "Slide ಗಳ ಆಯ್ದ ಗುಂಪನ್ನು ಮಾತ್ರ ನಿರ್ದಿಷ್ಟ ಕ್ರಮದಲ್ಲಿ ಪ್ರದರ್ಶಿಸಲು ಯಾವ ಸೌಲಭ್ಯ ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Reading View",
+      "Slide Layout",
+      "Slide Master",
+      "Custom Slide Show"
+    ],
+    "a": 3,
+    "e": "Custom Slide Show ಆಯ್ದ Slides ಗಳ ಗುಂಪನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಪ್ರದರ್ಶಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/create-and-present-a-custom-show"
+  },
+  {
+    "q": "ಪ್ರಸ್ತುತಿಯ ಸಂಬಂಧಗಳು, ಕ್ರಮಗಳು ಅಥವಾ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ದೃಶ್ಯಾತ್ಮಕವಾಗಿ ತೋರಿಸಲು ಯಾವ ಆಯ್ಕೆ ಸೂಕ್ತವಾಗಿದೆ?",
+    "o": [
+      "Word Count",
+      "Header",
+      "SmartArt",
+      "Slide Number"
+    ],
+    "a": 2,
+    "e": "SmartArt ಪ್ರಕ್ರಿಯೆಗಳು, ಕ್ರಮಗಳು ಮತ್ತು ಸಂಬಂಧಗಳನ್ನು ಚಿತ್ರರೂಪದಲ್ಲಿ ತೋರಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/office/graphics-visuals/learn-more-about-smartart-graphics"
+  },
+  {
+    "q": "PowerPoint 2021 ನಲ್ಲಿ Pictures, Audio, Video ಮತ್ತು Shapes ಸೇರಿಸಲು ಮುಖ್ಯವಾಗಿ ಯಾವ Tab ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Design",
+      "Animations",
+      "Review",
+      "Insert"
+    ],
+    "a": 3,
+    "e": "Pictures, Shapes, Audio ಮತ್ತು Video ಸೇರಿಸಲು Insert Tab ಬಳಸಲಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/basic-tasks-for-creating-a-powerpoint-presentation"
+  },
+  {
+    "q": "ಒಂದು ಅಥವಾ ಹೆಚ್ಚಿನ Slide ಗಳ ಸಣ್ಣ ಪ್ರತಿಗಳನ್ನು ಒಂದೇ ಕಾಗದದ ಪುಟದಲ್ಲಿ ಮುದ್ರಿಸಲು ಯಾವ Print Layout ಸೂಕ್ತ?",
+    "o": [
+      "Handouts",
+      "Full Page Slides",
+      "Outline",
+      "Notes Pages"
+    ],
+    "a": 0,
+    "e": "Handouts ಆಯ್ಕೆಯು ಒಂದೇ ಪುಟದಲ್ಲಿ ಹಲವು Slides ಗಳ ಸಣ್ಣ ಪ್ರತಿಗಳನ್ನು ಮುದ್ರಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/powerpoint/print-handouts-using-adobe-reader"
+  },
+  {
+    "q": "ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳಲ್ಲಿ ಸರಿಯಾದವು ಯಾವುವು?\nI. Transition Slide ಗಳ ನಡುವಿನ ಪರಿಣಾಮವಾಗಿದೆ.\nII. Animation Slide ನ Object ಗೆ ಅನ್ವಯಿಸಬಹುದು.\nIII. Slide Master ಏಕರೂಪದ ವಿನ್ಯಾಸಕ್ಕೆ ನೆರವಾಗುತ್ತದೆ.",
+    "o": [
+      "II ಮತ್ತು III ಮಾತ್ರ",
+      "I, II ಮತ್ತು III",
+      "I ಮತ್ತು III ಮಾತ್ರ",
+      "I ಮತ್ತು II ಮಾತ್ರ"
+    ],
+    "a": 1,
+    "e": "ಈ ಮೂರೂ ಹೇಳಿಕೆಗಳೂ PowerPoint ನ Transition, Animation ಮತ್ತು Slide Master ಬಗ್ಗೆ ಸರಿ. https://support.microsoft.com/en-us/powerpoint/training/choose-the-right-view-for-the-task-in-powerpoint"
+  },
+  {
+    "q": "PowerPoint ನಲ್ಲಿ ಆಯ್ಕೆ ಮಾಡಿದ Text ಅಥವಾ Object ನ Formatting ಅನ್ನು Copy ಮಾಡಿ ಇನ್ನೊಂದಕ್ಕೆ Paste ಮಾಡಲು ಕ್ರಮವಾಗಿ ಯಾವ Shortcut Keys ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Ctrl + Alt + C ಮತ್ತು Ctrl + Alt + V",
+      "Ctrl + O ಮತ್ತು Ctrl + P",
+      "Ctrl + C ಮತ್ತು Ctrl + V",
+      "Ctrl + Shift + C ಮತ್ತು Ctrl + Shift + V"
+    ],
+    "a": 3,
+    "e": "Ctrl + Shift + C Formatting Copy ಮಾಡುತ್ತದೆ; Ctrl + Shift + V Paste ಮಾಡುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations"
+  },
+  {
+    "q": "ಸರಿಯಾದ ಹೇಳಿಕೆಗಳನ್ನು ಗುರುತಿಸಿ:\nI. Standard Slide Size 4:3 ಆಗಿದೆ.\nII. Widescreen Slide Size 16:9 ಆಗಿದೆ.\nIII. Slide Show ವೇಳೆ Ctrl + P Pen ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ.\nIV. Slide Show ವೇಳೆ Ctrl + P Print Dialog ತೆರೆಯುತ್ತದೆ.",
+    "o": [
+      "I, II, III ಮತ್ತು IV",
+      "II, III ಮತ್ತು IV ಮಾತ್ರ",
+      "I, II ಮತ್ತು III ಮಾತ್ರ",
+      "I ಮತ್ತು II ಮಾತ್ರ"
+    ],
+    "a": 2,
+    "e": "Slide Size 4:3, 16:9 ಮತ್ತು Slide Show ನಲ್ಲಿ Ctrl + P Pen ಸಕ್ರಿಯಗೊಳಿಸುವುದು ಸರಿ. https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-deliver-powerpoint-presentations"
+  }
+]
