@@ -1,0 +1,530 @@
+[
+  {
+    "q": "MS Office ಅನ್ನು ಯಾವ ವರ್ಗದ ಸಾಫ್ಟ್‌ವೇರ್ ಎಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Device Driver",
+      "Firmware",
+      "Application Software",
+      "System Software"
+    ],
+    "a": 2,
+    "e": "MS Office ಬಳಕೆದಾರರ ಕಚೇರಿ ಕೆಲಸಗಳಿಗಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಿದ ಅಪ್ಲಿಕೇಶನ್ ಸಾಫ್ಟ್‌ವೇರ್ ಸೂಟ್ ಆಗಿದೆ. https://en.wikipedia.org/wiki/Application_software"
+  },
+  {
+    "q": "Microsoft Office ಅನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಸಂಸ್ಥೆ ಯಾವುದು?",
+    "o": [
+      "IBM",
+      "Adobe",
+      "Oracle",
+      "Microsoft"
+    ],
+    "a": 3,
+    "e": "Microsoft Office ಉತ್ಪಾದಕತಾ ಸಾಫ್ಟ್‌ವೇರ್ ಸೂಟ್ ಅನ್ನು Microsoft ಸಂಸ್ಥೆ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದೆ. https://en.wikipedia.org/wiki/Microsoft_Office"
+  },
+  {
+    "q": "MS Office ನಲ್ಲಿ Ribbon ಎಂದರೇನು?",
+    "o": [
+      "Tabs ಮತ್ತು Command Groups ಹೊಂದಿರುವ ಭಾಗ",
+      "ಫೈಲ್ ಹೆಸರು ಪ್ರದರ್ಶಿಸುವ ಭಾಗ",
+      "ಸ್ಕ್ರೋಲ್ ಮಾಡುವ ಪಟ್ಟಿ",
+      "ಪುಟದ ಕೆಳಗಿನ ಮಾಹಿತಿ ಪಟ್ಟಿ"
+    ],
+    "a": 0,
+    "e": "Ribbon ವಿಂಡೋದ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಸಂಬಂಧಿತ ಆದೇಶಗಳನ್ನು Tabs ಮತ್ತು Groups ಆಗಿ ಜೋಡಿಸುವ ಟೂಲ್‌ಬಾರ್. https://support.microsoft.com/en-us/office/foundations-experiences/show-or-hide-the-ribbon-in-office"
+  },
+  {
+    "q": "Quick Access Toolbar (QAT) ನ ಮುಖ್ಯ ಉದ್ದೇಶವೇನು?",
+    "o": [
+      "ಡಾಕ್ಯುಮೆಂಟ್‌ನ ಗಾತ್ರ ಬದಲಿಸುವುದು",
+      "ಪದೇ ಪದೇ ಬಳಸುವ ಆದೇಶಗಳನ್ನು ತ್ವರಿತವಾಗಿ ಬಳಸುವುದು",
+      "ಪಠ್ಯವನ್ನು ಅನುವಾದಿಸುವುದು",
+      "ಪುಟಗಳನ್ನು ಮರೆಮಾಡುವುದು"
+    ],
+    "a": 1,
+    "e": "QAT ಮೂಲಕ ಯಾವ Tab ಆಯ್ಕೆ ಮಾಡಿದ್ದರೂ ಪದೇ ಪದೇ ಬಳಸುವ ಆದೇಶಗಳನ್ನು ತಕ್ಷಣ ಪ್ರವೇಶಿಸಬಹುದು. https://support.microsoft.com/en-gb/office/customize-the-quick-access-toolbar"
+  },
+  {
+    "q": "Office 2007 ರಲ್ಲಿ ಪರಿಚಯಿಸಲಾದ ಪ್ರಮುಖ ಇಂಟರ್‌ಫೇಸ್ ಬದಲಾವಣೆ ಯಾವುದು?",
+    "o": [
+      "Control Panel",
+      "MS-DOS Interface",
+      "Ribbon Interface",
+      "Command Prompt"
+    ],
+    "a": 2,
+    "e": "Office 2007 ಹಳೆಯ ಮೆನುಗಳ ಬದಲು Tabs ಆಧಾರಿತ Ribbon ಇಂಟರ್‌ಫೇಸ್ ಅನ್ನು ಪರಿಚಯಿಸಿತು. https://en.wikipedia.org/wiki/Microsoft_Office_2007"
+  },
+  {
+    "q": "MS Word ಮುಖ್ಯವಾಗಿ ಯಾವ ಕಾರ್ಯಕ್ಕೆ ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Word Processing",
+      "ವೆಬ್ ಬ್ರೌಸಿಂಗ್",
+      "ಚಿತ್ರ ಸಂಪಾದನೆ",
+      "ಡೇಟಾಬೇಸ್ ನಿರ್ವಹಣೆ"
+    ],
+    "a": 0,
+    "e": "MS Word ಎಂಬುದು ದಾಖಲೆಗಳನ್ನು ರಚಿಸಲು, ಸಂಪಾದಿಸಲು ಮತ್ತು ವಿನ್ಯಾಸಗೊಳಿಸಲು ಬಳಸುವ ವರ್ಡ್ ಪ್ರೊಸೆಸರ್. https://en.wikipedia.org/wiki/Microsoft_Word"
+  },
+  {
+    "q": "Word 2007 ಮತ್ತು ನಂತರದ ಆವೃತ್ತಿಗಳಲ್ಲಿ ಸಾಮಾನ್ಯ ಡಾಕ್ಯುಮೆಂಟ್‌ನ Default File Extension ಯಾವುದು?",
+    "o": [
+      ".dotx",
+      ".rtf",
+      ".docx",
+      ".doc"
+    ],
+    "a": 2,
+    "e": "Word 2007 ನಂತರದ ಆವೃತ್ತಿಗಳಲ್ಲಿ XML ಆಧಾರಿತ .docx ಡೀಫಾಲ್ಟ್ ಫೈಲ್ ಫಾರ್ಮ್ಯಾಟ್ ಆಗಿದೆ. https://support.microsoft.com/en-us/word/file-formats-for-saving-documents"
+  },
+  {
+    "q": "Word 97-2003 ಡಾಕ್ಯುಮೆಂಟ್‌ನ File Extension ಯಾವುದು?",
+    "o": [
+      ".dotx",
+      ".doc",
+      ".docx",
+      ".docm"
+    ],
+    "a": 1,
+    "e": "Word 97-2003 ಆವೃತ್ತಿಗಳಲ್ಲಿ .doc ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳ ಪ್ರಮಾಣಿತ ಫೈಲ್ ಎಕ್ಸ್‌ಟೆನ್ಶನ್ ಆಗಿತ್ತು. https://support.microsoft.com/en-us/word/file-formats-for-saving-documents"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ ಹೊಸ ಖಾಲಿ ಡಾಕ್ಯುಮೆಂಟ್ ರಚಿಸಲು ಯಾವ Shortcut Key ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Ctrl + M",
+      "Ctrl + W",
+      "Ctrl + O",
+      "Ctrl + N"
+    ],
+    "a": 3,
+    "e": "Ctrl + N ಒತ್ತಿದಾಗ Word ನಲ್ಲಿ ತಕ್ಷಣವೇ ಹೊಸ ಖಾಲಿ ಡಾಕ್ಯುಮೆಂಟ್ ತೆರೆಯುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "ಡಾಕ್ಯುಮೆಂಟ್ ಅನ್ನು ಬೇರೆ ಹೆಸರಿನಲ್ಲಿ ಉಳಿಸಲು Save As Dialog Box ತೆರೆಯುವ Function Key ಯಾವುದು?",
+    "o": [
+      "F12",
+      "F2",
+      "F5",
+      "F7"
+    ],
+    "a": 0,
+    "e": "Word ನಲ್ಲಿ F12 ಕೀ Save As ಸಂವಾದ ಪೆಟ್ಟಿಗೆಯನ್ನು ನೇರವಾಗಿ ತೆರೆಯುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Find ಮತ್ತು Replace ಗೆ ಸಂಬಂಧಿಸಿದ ಸರಿಯಾದ ಜೋಡಿ ಯಾವುದು?",
+    "o": [
+      "Ctrl + F - Replace; Ctrl + H - Find",
+      "Ctrl + F - Find; Ctrl + H - Replace",
+      "Ctrl + G - Find; Ctrl + R - Replace",
+      "Ctrl + K - Find; Ctrl + P - Replace"
+    ],
+    "a": 1,
+    "e": "Ctrl + F ಪಠ್ಯವನ್ನು ಹುಡುಕಲು ಮತ್ತು Ctrl + H Replace ಡೈಲಾಗ್ ತೆರೆಯಲು ಬಳಸಲಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Ctrl + G ಯಾವ ಕಾರ್ಯಕ್ಕೆ ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Grammar Check",
+      "Grow Font",
+      "Go To",
+      "Group Objects"
+    ],
+    "a": 2,
+    "e": "Ctrl + G ಮೂಲಕ ನಿರ್ದಿಷ್ಟ ಪುಟ, ಬುಕ್‌ಮಾರ್ಕ್ ಅಥವಾ ಫುಟ್‌ನೋಟ್‌ಗೆ Go To ಮಾಡಬಹುದು. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ ಕರ್ಸರ್ ಅನ್ನು ಡಾಕ್ಯುಮೆಂಟ್‌ನ ಆರಂಭಕ್ಕೆ ಕೊಂಡೊಯ್ಯುವ Shortcut ಯಾವುದು?",
+    "o": [
+      "Ctrl + Home",
+      "Shift + Home",
+      "Home",
+      "Ctrl + End"
+    ],
+    "a": 0,
+    "e": "Ctrl + Home ಕರ್ಸರ್ ಅನ್ನು ಡಾಕ್ಯುಮೆಂಟ್‌ನ ಮೊದಲ ಅಕ್ಷರಕ್ಕೆ ತಕ್ಷಣ ಕೊಂಡೊಯ್ಯುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "ಕರ್ಸರ್‌ನ ಎಡಭಾಗದಲ್ಲಿರುವ ಪೂರ್ಣ ಪದವನ್ನು ಅಳಿಸಲು ಯಾವ Shortcut ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Alt + Backspace",
+      "Ctrl + Backspace",
+      "Delete",
+      "Ctrl + Delete"
+    ],
+    "a": 1,
+    "e": "Ctrl + Backspace ಕರ್ಸರ್‌ನ ಎಡಕ್ಕೆ ಇರುವ ಒಂದು ಪೂರ್ಣ ಪದವನ್ನು ಅಳಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Bold, Italic ಮತ್ತು Underline ಗಳಿಗೆ ಸರಿಯಾದ Shortcut ಕ್ರಮ ಯಾವುದು?",
+    "o": [
+      "Ctrl + B, Ctrl + U, Ctrl + I",
+      "Ctrl + I, Ctrl + B, Ctrl + U",
+      "Ctrl + U, Ctrl + I, Ctrl + B",
+      "Ctrl + B, Ctrl + I, Ctrl + U"
+    ],
+    "a": 3,
+    "e": "Word ನಲ್ಲಿ Bold ಗೆ Ctrl+B, Italic ಗೆ Ctrl+I ಮತ್ತು Underline ಗೆ Ctrl+U ಬಳಸಲಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Ctrl + J ಯ ಉಪಯೋಗವೇನು?",
+    "o": [
+      "Justify",
+      "Left Align",
+      "Center Align",
+      "Right Align"
+    ],
+    "a": 0,
+    "e": "Ctrl + J ಪ್ಯಾರಾಗ್ರಾಫ್‌ನ ಎರಡೂ ಅಂಚುಗಳನ್ನು ಸಮನಾಗಿ ಹೊಂದಿಸುತ್ತದೆ (Justify). https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Ctrl + E ಒತ್ತಿದಾಗ ಯಾವ Alignment ಅನ್ವಯವಾಗುತ್ತದೆ?",
+    "o": [
+      "Left",
+      "Right",
+      "Center",
+      "Justify"
+    ],
+    "a": 2,
+    "e": "Ctrl + E ಪಠ್ಯ ಅಥವಾ ಪ್ಯಾರಾಗ್ರಾಫ್ ಅನ್ನು ಪುಟದ ಮಧ್ಯಕ್ಕೆ (Center) ಜೋಡಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Ctrl + 1, Ctrl + 2 ಮತ್ತು Ctrl + 5 ಕ್ರಮವಾಗಿ ಯಾವುದನ್ನು ಸೂಚಿಸುತ್ತವೆ?",
+    "o": [
+      "Heading 1, 2 ಮತ್ತು 5",
+      "Font Size 1, 2, 5",
+      "Page 1, 2 ಮತ್ತು 5",
+      "Single, Double ಮತ್ತು 1.5 Line Spacing"
+    ],
+    "a": 3,
+    "e": "Ctrl+1 ಏಕ, Ctrl+2 ದ್ವಿಗುಣ ಮತ್ತು Ctrl+5 ಒಂದೂವರೆ ಸಾಲು ಅಂತರವನ್ನು ಅನ್ವಯಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ ಅಕ್ಷರಗಳನ್ನು Uppercase, Lowercase ಅಥವಾ Title Case ನಡುವೆ ಬದಲಿಸಲು ಯಾವ Key ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Shift + F3",
+      "Alt + F3",
+      "F3",
+      "Ctrl + F3"
+    ],
+    "a": 0,
+    "e": "Shift + F3 ಆಯ್ಕೆಮಾಡಿದ ಪಠ್ಯದ ಕೇಸ್ ಅನ್ನು ಮೇಲ್ಕೇಸ್, ಕೆಳಕೇಸ್ ಮತ್ತು ಶೀರ್ಷಿಕೆ ಕೇಸ್ ನಡುವೆ ಬದಲಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Spelling & Grammar ಪರಿಶೀಲನೆ ಪ್ರಾರಂಭಿಸುವ ಸಾಮಾನ್ಯ Function Key ಯಾವುದು?",
+    "o": [
+      "F2",
+      "F7",
+      "F12",
+      "F5"
+    ],
+    "a": 1,
+    "e": "F7 ಒತ್ತಿದಾಗ ಕಾಗುಣಿತ ಮತ್ತು ವ್ಯಾಕರಣ ಪರಿಶೀಲಿಸುವ Editor ಪೇನ್ ತೆರೆಯುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Thesaurus ತೆರೆಯಲು ಯಾವ Shortcut ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Ctrl + F8",
+      "Ctrl + F7",
+      "Shift + F7",
+      "Alt + F7"
+    ],
+    "a": 2,
+    "e": "Shift + F7 ಸಮಾನಾರ್ಥಕ ಪದಗಳನ್ನು ತೋರಿಸುವ Thesaurus ಪೇನ್ ಅನ್ನು ತೆರೆಯುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "ಕರ್ಸರ್ ಇರುವ ಸ್ಥಳದಲ್ಲಿ ಹೊಸ ಪುಟವನ್ನು ಆರಂಭಿಸಲು ಯಾವ Shortcut ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Alt + Enter",
+      "Ctrl + Shift + Enter",
+      "Shift + Enter",
+      "Ctrl + Enter"
+    ],
+    "a": 3,
+    "e": "Ctrl + Enter ಕರ್ಸರ್ ಇರುವ ಸ್ಥಳದಲ್ಲಿ Page Break ಸೇರಿಸಿ ಹೊಸ ಪುಟ ಆರಂಭಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "ಹೊಸ Paragraph ಪ್ರಾರಂಭಿಸದೆ ಮುಂದಿನ ಸಾಲಿಗೆ ಹೋಗಲು ಯಾವ Shortcut ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Ctrl + Enter",
+      "Alt + Enter",
+      "Shift + Enter",
+      "Ctrl + End"
+    ],
+    "a": 2,
+    "e": "Shift + Enter ಹೊಸ ಪ್ಯಾರಾಗ್ರಾಫ್ ಮಾಡದೆ Line Break ಮೂಲಕ ಮುಂದಿನ ಸಾಲಿಗೆ ಹೋಗುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Superscript ಗೆ ಬಳಸುವ Shortcut Key ಯಾವುದು?",
+    "o": [
+      "Ctrl + Shift + =",
+      "Alt + =",
+      "Ctrl + Shift + -",
+      "Ctrl + ="
+    ],
+    "a": 0,
+    "e": "US ಕೀಬೋರ್ಡ್‌ನಲ್ಲಿ Ctrl+Shift+= (Ctrl+Shift++) ಅಕ್ಷರವನ್ನು Superscript ಮಾಡುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "ಒಂದು ಪಠ್ಯದ Formatting ಅನ್ನು ಇನ್ನೊಂದು ಪಠ್ಯಕ್ಕೆ ನಕಲಿಸಿ ಅನ್ವಯಿಸುವ ಸೌಲಭ್ಯ ಯಾವುದು?",
+    "o": [
+      "AutoCorrect",
+      "Track Changes",
+      "Word Count",
+      "Format Painter"
+    ],
+    "a": 3,
+    "e": "Format Painter ಒಂದು ಪಠ್ಯದ ಬಣ್ಣ, ಫಾಂಟ್, ಗಾತ್ರ ಮುಂತಾದ ವಿನ್ಯಾಸವನ್ನು ಇನ್ನೊಂದು ಪಠ್ಯಕ್ಕೆ ನಕಲಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/word/use-the-format-painter"
+  },
+  {
+    "q": "Cut, Copy ಮತ್ತು Paste ಆಯ್ಕೆಗಳು Home Tab ನ ಯಾವ Group ನಲ್ಲಿರುತ್ತವೆ?",
+    "o": [
+      "Clipboard",
+      "Font",
+      "Editing",
+      "Paragraph"
+    ],
+    "a": 0,
+    "e": "Home Tab ನ Clipboard ಗುಂಪಿನಲ್ಲಿ Cut, Copy ಮತ್ತು Paste ಆದೇಶಗಳಿರುತ್ತವೆ. https://support.microsoft.com/en-us/word/copy-and-paste-using-the-office-clipboard"
+  },
+  {
+    "q": "Bullets, Numbering ಮತ್ತು Indentation ಆಯ್ಕೆಗಳು Home Tab ನ ಯಾವ Group ನಲ್ಲಿರುತ್ತವೆ?",
+    "o": [
+      "Font",
+      "Styles",
+      "Paragraph",
+      "Editing"
+    ],
+    "a": 2,
+    "e": "Home Tab ನ Paragraph ಗುಂಪಿನಲ್ಲಿ Bullets, Numbering ಮತ್ತು Indentation ಆಯ್ಕೆಗಳಿವೆ. https://support.microsoft.com/en-us/word/define-new-bullets-numbers-and-multilevel-lists"
+  },
+  {
+    "q": "Margins, Orientation, Size ಮತ್ತು Columns ಆಯ್ಕೆಗಳು MS Word 2021 ರ ಯಾವ Tab ಅಡಿಯಲ್ಲಿವೆ?",
+    "o": [
+      "References",
+      "Layout",
+      "Insert",
+      "Review"
+    ],
+    "a": 1,
+    "e": "Word ನಲ್ಲಿ Margins, Orientation ಮತ್ತು ಪುಟದ ವಿನ್ಯಾಸದ ಆಯ್ಕೆಗಳು Layout Tab ನಲ್ಲಿರುತ್ತವೆ. https://support.microsoft.com/en-us/word/training/change-page-orientation-to-landscape-or-portrait"
+  },
+  {
+    "q": "ಪುಟವನ್ನು ಅಡ್ಡವಾಗಿ ಹೊಂದಿಸುವ Page Orientation ಯಾವುದು?",
+    "o": [
+      "Portrait",
+      "Vertical",
+      "Book Fold",
+      "Landscape"
+    ],
+    "a": 3,
+    "e": "Landscape ಪುಟವನ್ನು ಅಡ್ಡವಾಗಿ (horizontal) ಹೊಂದಿಸುತ್ತದೆ; Portrait ಲಂಬವಾಗಿರುತ್ತದೆ. https://support.microsoft.com/en-us/word/training/change-page-orientation-to-landscape-or-portrait"
+  },
+  {
+    "q": "ಪುಟದ ಅಂಚಿನ ಹೆಚ್ಚುವರಿ ಸ್ಥಳವನ್ನು ಪುಸ್ತಕದ Binding ಗಾಗಿ ಮೀಸಲಿಡುವ Margin ಯಾವುದು?",
+    "o": [
+      "Normal",
+      "Mirror",
+      "Gutter",
+      "Narrow"
+    ],
+    "a": 2,
+    "e": "Gutter ಮಾರ್ಜಿನ್ ಬೈಂಡಿಂಗ್‌ನಲ್ಲಿ ಪಠ್ಯ ಮರೆಯಾಗದಂತೆ ಹೆಚ್ಚುವರಿ ಸ್ಥಳವನ್ನು ಸೇರಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/word/set-gutter-margins"
+  },
+  {
+    "q": "ಡಾಕ್ಯುಮೆಂಟ್‌ನ ವಿವಿಧ ಭಾಗಗಳಿಗೆ ವಿಭಿನ್ನ Margins ಅಥವಾ Headers ನಿಗದಿಪಡಿಸಲು ಯಾವುದನ್ನು ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Line Break",
+      "Page Color",
+      "Word Wrap",
+      "Section Break"
+    ],
+    "a": 3,
+    "e": "Section Break ಡಾಕ್ಯುಮೆಂಟ್ ಅನ್ನು ವಿಭಾಗಿಸಿ ಪ್ರತ್ಯೇಕ ವಿನ್ಯಾಸ ಮತ್ತು ಹೆಡರ್‌ಗಳನ್ನು ನೀಡಲು ನೆರವಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/word/insert-a-section-break"
+  },
+  {
+    "q": "Watermark, Page Color ಮತ್ತು Page Borders ಆಯ್ಕೆಗಳು Word 2021 ರ ಯಾವ Tab ನಲ್ಲಿ ಲಭ್ಯ?",
+    "o": [
+      "Design",
+      "Insert",
+      "Layout",
+      "View"
+    ],
+    "a": 0,
+    "e": "Word ನಲ್ಲಿ Watermark, Page Color ಮತ್ತು Page Borders ಆಯ್ಕೆಗಳು Design Tab ನಲ್ಲಿರುತ್ತವೆ. https://support.microsoft.com/en-us/word/training/insert-a-watermark"
+  },
+  {
+    "q": "Header, Footer ಮತ್ತು Page Number ಆಯ್ಕೆಗಳು ಯಾವ Tab ನಲ್ಲಿ ಕಂಡುಬರುತ್ತವೆ?",
+    "o": [
+      "References",
+      "Insert",
+      "Review",
+      "Home"
+    ],
+    "a": 1,
+    "e": "Header, Footer ಮತ್ತು Page Number ಸೇರಿಸುವ ಆಯ್ಕೆಗಳು Insert Tab ನಲ್ಲಿ ಲಭ್ಯವಿರುತ್ತವೆ. https://support.microsoft.com/en-us/word/training/insert-a-header-or-footer"
+  },
+  {
+    "q": "Footnote ಹಾಗೂ Endnote ಸೇರಿಸಲು ಯಾವ Tab ಬಳಸಬೇಕು?",
+    "o": [
+      "Layout",
+      "Mailings",
+      "View",
+      "References"
+    ],
+    "a": 3,
+    "e": "Footnote ಮತ್ತು Endnote ಸೇರಿಸುವ ಆದೇಶಗಳು References Tab ನಲ್ಲಿರುತ್ತವೆ. https://support.microsoft.com/en-us/word/training/insert-footnotes-and-endnotes-in-word"
+  },
+  {
+    "q": "Table of Contents ಸ್ವಯಂಚಾಲಿತವಾಗಿ ರಚಿಸಲು ಮುಖ್ಯವಾಗಿ ಬಳಸುವ ಅಂಶ ಯಾವುದು?",
+    "o": [
+      "Page Color",
+      "Heading Styles",
+      "Text Highlight",
+      "WordArt"
+    ],
+    "a": 1,
+    "e": "ಡಾಕ್ಯುಮೆಂಟ್‌ಗೆ ಅನ್ವಯಿಸಿದ Heading Styles ಆಧರಿಸಿ Word ಸ್ವಯಂಚಾಲಿತ ವಿಷಯಸೂಚಿ ರಚಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/word/training/insert-a-table-of-contents"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ ಒಂದೇ ಮಾದರಿಯ ಪತ್ರವನ್ನು ಅನೇಕ ಸ್ವೀಕೃತಿದಾರರಿಗೆ ಅವರ ಹೆಸರು ಮತ್ತು ವಿಳಾಸದೊಂದಿಗೆ ರಚಿಸಲು ಯಾವ ಸೌಲಭ್ಯ ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Track Changes",
+      "Find and Replace",
+      "Mail Merge",
+      "AutoText"
+    ],
+    "a": 2,
+    "e": "Mail Merge ಒಂದೇ ಪತ್ರದ ಮಾದರಿಯನ್ನು ಅನೇಕರಿಗೆ ವೈಯಕ್ತೀಕರಿಸಿ ತಯಾರಿಸಲು ನೆರವಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes"
+  },
+  {
+    "q": "Mail Merge ನಲ್ಲಿ Main Document ಮತ್ತು ಯಾವುದನ್ನು ಸಂಯೋಜಿಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Clipboard",
+      "Theme",
+      "Watermark",
+      "Data Source"
+    ],
+    "a": 3,
+    "e": "Mail Merge ಮುಖ್ಯ ಡಾಕ್ಯುಮೆಂಟ್ ಅನ್ನು ಸ್ವೀಕೃತಿದಾರರ Data Source ಜೊತೆ ಸಂಯೋಜಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes"
+  },
+  {
+    "q": "Mail Merge ನ ಸರಿಯಾದ ಸಾಮಾನ್ಯ ಕಾರ್ಯವಿಧಾನ ಯಾವುದು?",
+    "o": [
+      "Start Mail Merge → Select Recipients → Insert Merge Fields → Finish & Merge",
+      "Finish & Merge → Select Recipients → Start Mail Merge",
+      "Finish & Merge → Start Mail Merge → Insert Merge Fields",
+      "Insert Merge Fields → Finish & Merge → Select Recipients"
+    ],
+    "a": 0,
+    "e": "ಮೊದಲು ಪ್ರಾರಂಭಿಸಿ, ಸ್ವೀಕೃತಿದಾರರನ್ನು ಆರಿಸಿ, ಫೀಲ್ಡ್ ಸೇರಿಸಿ, ಕೊನೆಗೆ Finish & Merge ಮಾಡಲಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/word/use-mail-merge-in-word-to-send-bulk-email-messages"
+  },
+  {
+    "q": "ಡಾಕ್ಯುಮೆಂಟ್‌ನಲ್ಲಿ ಮಾಡಿದ ತಿದ್ದುಪಡಿಗಳನ್ನು ದಾಖಲಿಸುವ ಸೌಲಭ್ಯ ಯಾವುದು?",
+    "o": [
+      "AutoFit",
+      "AutoSave",
+      "Word Count",
+      "Track Changes"
+    ],
+    "a": 3,
+    "e": "Track Changes ಡಾಕ್ಯುಮೆಂಟ್‌ನಲ್ಲಿ ಮಾಡಿದ ಸೇರ್ಪಡೆ ಮತ್ತು ಅಳಿಸುವಿಕೆಗಳನ್ನು ಗುರುತಿಸಿ ದಾಖಲಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/word/training/track-changes-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Track Changes ಸೌಲಭ್ಯ ಯಾವ Tab ಅಡಿಯಲ್ಲಿರುತ್ತದೆ?",
+    "o": [
+      "Insert",
+      "View",
+      "Review",
+      "Layout"
+    ],
+    "a": 2,
+    "e": "ಪರಿಶೀಲನೆ ಮತ್ತು ತಿದ್ದುಪಡಿಗಾಗಿ Track Changes ಆಯ್ಕೆ Review Tab ನಲ್ಲಿರುತ್ತದೆ. https://support.microsoft.com/en-us/word/training/track-changes-in-word"
+  },
+  {
+    "q": "ದಾಖಲೆಯಲ್ಲಿರುವ ಪದಗಳ ಸಂಖ್ಯೆಯನ್ನು ಪರಿಶೀಲಿಸಲು ಯಾವ ಸೌಲಭ್ಯ ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "Word Count",
+      "AutoFormat",
+      "Character Map",
+      "WordArt"
+    ],
+    "a": 0,
+    "e": "Word Count ಡಾಕ್ಯುಮೆಂಟ್‌ನ ಪದಗಳು, ಅಕ್ಷರಗಳು, ಪುಟಗಳು ಮತ್ತು ಸಾಲುಗಳ ಸಂಖ್ಯೆಯನ್ನು ತೋರಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/word/training/show-word-count"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Table ನ ಕೊನೆಯ Cell ನಲ್ಲಿ Tab Key ಒತ್ತಿದಾಗ ಏನಾಗುತ್ತದೆ?",
+    "o": [
+      "ಮೊದಲ Cell ಗೆ ಹೋಗುತ್ತದೆ",
+      "ಹೊಸ Row ಸೇರುತ್ತದೆ",
+      "ಹೊಸ Column ಸೇರುತ್ತದೆ",
+      "Table ಅಳಿಯುತ್ತದೆ"
+    ],
+    "a": 1,
+    "e": "ಟೇಬಲ್‌ನ ಕೊನೆಯ ಸೆಲ್‌ನಲ್ಲಿ Tab ಒತ್ತಿದಾಗ ಕೆಳಗೆ ಹೊಸ ಸಾಲು (row) ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸೇರುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/use-a-screen-reader-to-insert-a-table-in-word"
+  },
+  {
+    "q": "Table ನಲ್ಲಿ ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ Cells ಅನ್ನು ಒಂದೇ Cell ಆಗಿ ಪರಿವರ್ತಿಸುವ Command ಯಾವುದು?",
+    "o": [
+      "Repeat Header Rows",
+      "Split Cells",
+      "Merge Cells",
+      "AutoFit"
+    ],
+    "a": 2,
+    "e": "Merge Cells ಆಯ್ಕೆಮಾಡಿದ ಪಕ್ಕದ ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಸೆಲ್‌ಗಳನ್ನು ಒಂದೇ ಸೆಲ್ ಆಗಿ ಸೇರಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/word/merge-or-split-cells-in-a-table"
+  },
+  {
+    "q": "ಡಾಕ್ಯುಮೆಂಟ್ ಮುದ್ರಣಗೊಂಡಾಗ ಹೇಗೆ ಕಾಣುತ್ತದೆ ಎಂಬ ರೀತಿಯಲ್ಲಿ ಸಂಪಾದಿಸಲು ಯಾವ View ಸೂಕ್ತವಾಗಿದೆ?",
+    "o": [
+      "Outline View",
+      "Print Layout View",
+      "Web Layout View",
+      "Draft View"
+    ],
+    "a": 1,
+    "e": "Print Layout View ಪುಟವು ಮುದ್ರಣಗೊಂಡಾಗ ಹೇಗೆ ಕಾಣುತ್ತದೆ ಎಂಬುದನ್ನು ನಿಖರವಾಗಿ ತೋರಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/word/use-word-views-to-read-or-edit-your-document"
+  },
+  {
+    "q": "ಪಠ್ಯವನ್ನು ತೆಗೆದುಹಾಕದೆ ಓದುಗರಿಗೆ ಟಿಪ್ಪಣಿ ಅಥವಾ ಸಲಹೆಯನ್ನು ಸೇರಿಸಲು ಯಾವುದನ್ನು ಬಳಸಬೇಕು?",
+    "o": [
+      "New Comment",
+      "Drop Cap",
+      "Page Break",
+      "Footnote"
+    ],
+    "a": 0,
+    "e": "New Comment ಮೂಲ ಪಠ್ಯವನ್ನು ಬದಲಿಸದೆ ಅಂಚಿನಲ್ಲಿ ಸಲಹೆ ಅಥವಾ ಟಿಪ್ಪಣಿಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ. https://support.microsoft.com/en-us/word/insert-delete-or-change-a-comment"
+  },
+  {
+    "q": "ಡಾಕ್ಯುಮೆಂಟ್‌ನಲ್ಲಿ Ctrl + K ಯಿಂದ ಯಾವ ಸೌಲಭ್ಯ ತೆರೆಯುತ್ತದೆ?",
+    "o": [
+      "Change Case",
+      "Insert Hyperlink",
+      "Insert Symbol",
+      "Insert Table"
+    ],
+    "a": 1,
+    "e": "Ctrl + K ಆಯ್ಕೆಮಾಡಿದ ಪಠ್ಯಕ್ಕೆ Hyperlink ಸೇರಿಸುವ ಸಂವಾದ ಪೆಟ್ಟಿಗೆಯನ್ನು ತೆರೆಯುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Macro-enabled Document ನ File Extension ಯಾವುದು?",
+    "o": [
+      ".txt",
+      ".dotx",
+      ".docx",
+      ".docm"
+    ],
+    "a": 3,
+    "e": ".docm ಎಂಬುದು VBA ಮ್ಯಾಕ್ರೋ ಕೋಡ್ ಅನ್ನು ಉಳಿಸುವ XML ಆಧಾರಿತ Word ಫೈಲ್ ಫಾರ್ಮ್ಯಾಟ್. https://support.microsoft.com/en-us/word/file-formats-for-saving-documents"
+  },
+  {
+    "q": "MS Word ನಲ್ಲಿ Ctrl + S, Ctrl + O, Ctrl + A ಮತ್ತು Ctrl + P ಶಾರ್ಟ್‌ಕಟ್ ಕೀಗಳ ಸರಿಯಾದ ಕಾರ್ಯಕ್ರಮ ಯಾವುದು?",
+    "o": [
+      "Select All, Print, Open, Save",
+      "Save, Open, Select All, Print",
+      "Open, Save, Print, Select All",
+      "Print, Select All, Save, Open"
+    ],
+    "a": 1,
+    "e": "Ctrl+S ಉಳಿಸಲು, Ctrl+O ತೆರೆಯಲು, Ctrl+A ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆ ಮಾಡಲು, Ctrl+P ಮುದ್ರಿಸಲು ಬಳಕೆಯಾಗುತ್ತದೆ. https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+  }
+]
