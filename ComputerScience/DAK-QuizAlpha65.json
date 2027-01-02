@@ -1,0 +1,552 @@
+[
+  {
+    "q": "ಒಂದು ಕಚೇರಿಯ ಒಂದೇ ಕಟ್ಟಡದ ಕಂಪ್ಯೂಟರ್‌ಗಳನ್ನು ಜೋಡಿಸಿದ ಜಾಲ ಮತ್ತು ಹಲವು ನಗರಗಳ ಶಾಖೆಗಳನ್ನು ಜೋಡಿಸಿದ ಜಾಲ ಕ್ರಮವಾಗಿ ಯಾವುವು?",
+    "o": [
+      "LAN, WAN",
+      "WAN, PAN",
+      "MAN, LAN",
+      "PAN, MAN"
+    ],
+    "a": 0,
+    "e": "ಒಂದೇ ಕಟ್ಟಡದ ಜಾಲ LAN ಆಗಿದ್ದರೆ, ಹಲವು ನಗರಗಳು ಅಥವಾ ದೇಶಗಳ ನಡುವಿನ ವಿಶಾಲ ಜಾಲ WAN ಆಗಿದೆ. https://en.wikipedia.org/wiki/Computer_network"
+  },
+  {
+    "q": "Bluetooth ಮೂಲಕ ಮೊಬೈಲ್ ಮತ್ತು ವೈರ್‌ಲೆಸ್ ಇಯರ್‌ಫೋನ್ ಸಂಪರ್ಕಿಸುವ ಜಾಲದ ಸರಿಯಾದ ವರ್ಗೀಕರಣ ಯಾವುದು?",
+    "o": [
+      "WAN",
+      "CAN",
+      "PAN",
+      "MAN"
+    ],
+    "a": 2,
+    "e": "ವ್ಯಕ್ತಿಯ ಸಮೀಪದ ಸುಮಾರು 10 ಮೀಟರ್ ವ್ಯಾಪ್ತಿಯ ವೈಯಕ್ತಿಕ ಸಾಧನಗಳ ಜಾಲವನ್ನು PAN ಎನ್ನುತ್ತಾರೆ. https://en.wikipedia.org/wiki/Computer_network"
+  },
+  {
+    "q": "Star Topology ಕುರಿತು ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಗಮನಿಸಿ:\nI. ಒಂದು ಕೇಬಲ್ ವಿಫಲವಾದರೆ ಎಲ್ಲ Nodes ಸ್ಥಗಿತಗೊಳ್ಳುವುದಿಲ್ಲ.\nII. ಕೇಂದ್ರ Switch ವಿಫಲವಾದರೆ ಅದಕ್ಕೆ ಜೋಡಿಸಿದ Nodes ಸಂಪರ್ಕ ಕಳೆದುಕೊಳ್ಳಬಹುದು.",
+    "o": [
+      "ಎರಡೂ ತಪ್ಪು",
+      "I ಮತ್ತು II ಎರಡೂ",
+      "I ಮಾತ್ರ",
+      "II ಮಾತ್ರ"
+    ],
+    "a": 1,
+    "e": "Star Topology ಯಲ್ಲಿ ಪ್ರತಿ ಸಾಧನ ಕೇಂದ್ರ Switch ಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಜೋಡಣೆಯಾಗಿರುವುದರಿಂದ ಎರಡೂ ಹೇಳಿಕೆಗಳು ಸರಿ. https://www.geeksforgeeks.org/computer-networks/network-topology/"
+  },
+  {
+    "q": "ಪ್ರತಿ Node ಇತರ ಎಲ್ಲಾ Nodes ಗೆ ನೇರವಾಗಿ ಸಂಪರ್ಕ ಹೊಂದಿರುವ ಜಾಲ ವಿನ್ಯಾಸ ಯಾವುದು?",
+    "o": [
+      "Bus",
+      "Ring",
+      "Full Mesh",
+      "Star"
+    ],
+    "a": 2,
+    "e": "Full Mesh ವಿನ್ಯಾಸದಲ್ಲಿ ಪ್ರತಿಯೊಂದು Node ಉಳಿದ ಎಲ್ಲಾ Nodes ಗಳೊಂದಿಗೆ ನೇರ Link ಹೊಂದಿರುತ್ತದೆ. https://www.geeksforgeeks.org/computer-networks/network-topology/"
+  },
+  {
+    "q": "6 Nodes ಇರುವ Full Mesh Topology ಗೆ ಎಷ್ಟು ದ್ವಿಮುಖ ನೇರ Links ಅಗತ್ಯ?",
+    "o": [
+      "6",
+      "15",
+      "12",
+      "30"
+    ],
+    "a": 1,
+    "e": "Full Mesh ದ್ವಿಮುಖ Links ಸೂತ್ರ n(n-1)/2. ಆದ್ದರಿಂದ 6×5/2 = 15 Links ಅಗತ್ಯ. https://www.knowledgegate.ai/blog/network-topologies-explained-concepts-worked-examples"
+  },
+  {
+    "q": "ಒಂದು ಸಾಧನವು ಕಳುಹಿಸುವ ಮತ್ತು ಸ್ವೀಕರಿಸುವ ಕೆಲಸವನ್ನು ಒಂದೇ ಸಮಯದಲ್ಲಿ ಮಾಡುತ್ತದೆ. ಇದು ಯಾವ Transmission Mode?",
+    "o": [
+      "Full Duplex",
+      "Simplex",
+      "Half Duplex",
+      "Broadcast"
+    ],
+    "a": 0,
+    "e": "Full Duplex ನಲ್ಲಿ ದತ್ತಾಂಶವನ್ನು ಎರಡೂ ದಿಕ್ಕುಗಳಲ್ಲಿ ಒಂದೇ ಸಮಯದಲ್ಲಿ ಕಳುಹಿಸಿ ಸ್ವೀಕರಿಸಬಹುದು. https://en.wikipedia.org/wiki/Duplex_(telecommunications)"
+  },
+  {
+    "q": "Twisted Pair Cable ನಲ್ಲಿ ತಂತಿಗಳನ್ನು ಪರಸ್ಪರ ತಿರುಚುವ ಮುಖ್ಯ ಉದ್ದೇಶ ಯಾವುದು?",
+    "o": [
+      "IP ವಿಳಾಸ ಹೆಚ್ಚಿಸುವುದು",
+      "ಬೆಳಕಿನ ವೇಗ ಹೆಚ್ಚಿಸುವುದು",
+      "ದತ್ತಾಂಶವನ್ನು Encrypt ಮಾಡುವುದು",
+      "ವಿದ್ಯುತ್ಕಾಂತೀಯ ಹಸ್ತಕ್ಷೇಪ ಕಡಿಮೆ ಮಾಡುವುದು"
+    ],
+    "a": 3,
+    "e": "ತಂತಿಗಳನ್ನು ತಿರುಚುವುದರಿಂದ ವಿದ್ಯುತ್ ಶಬ್ದ (EMI) ಮತ್ತು ಪಕ್ಕದ ಜೋಡಿಗಳ crosstalk ಕಡಿಮೆಯಾಗುತ್ತದೆ. https://en.wikipedia.org/wiki/Twisted_pair"
+  },
+  {
+    "q": "ಕೆಳಗಿನ ಮಾಧ್ಯಮಗಳಲ್ಲಿ ವಿದ್ಯುತ್ಕಾಂತೀಯ ಹಸ್ತಕ್ಷೇಪಕ್ಕೆ ಅತ್ಯಂತ ನಿರೋಧಕವಾದುದು ಮತ್ತು ಬೆಳಕಿನ ಮೂಲಕ ದತ್ತಾಂಶ ಸಾಗಿಸುವುದು ಯಾವುದು?",
+    "o": [
+      "UTP Cable",
+      "Optical Fiber",
+      "STP Cable",
+      "Coaxial Cable"
+    ],
+    "a": 1,
+    "e": "Optical Fiber ಬೆಳಕಿನ ಸಂಕೇತಗಳನ್ನು ಬಳಸುವುದರಿಂದ ವಿದ್ಯುತ್ಕಾಂತೀಯ ಹಸ್ತಕ್ಷೇಪದಿಂದ (EMI) ಮುಕ್ತವಾಗಿದೆ. https://en.wikipedia.org/wiki/Optical_fiber"
+  },
+  {
+    "q": "OSI Model ನ ಮೇಲಿನಿಂದ ಕೆಳಕ್ಕೆ ಸರಿಯಾದ ಪದರಗಳ ಕ್ರಮ ಯಾವುದು?",
+    "o": [
+      "Application, Presentation, Session, Transport, Network, Data Link, Physical",
+      "Application, Transport, Presentation, Session, Data Link, Network, Physical",
+      "Physical, Network, Session, Transport, Data Link, Presentation, Application",
+      "Application, Session, Presentation, Transport, Network, Physical, Data Link"
+    ],
+    "a": 0,
+    "e": "OSI ಮಾದರಿಯ 7ನೇ ಪದರ Application ನಿಂದ 1ನೇ ಪದರ Physical ವರೆಗಿನ ಸರಿಯಾದ ಕ್ರಮವಿದು. https://en.wikipedia.org/wiki/OSI_model"
+  },
+  {
+    "q": "OSI Model ನಲ್ಲಿ Logical Addressing ಮತ್ತು Routing ಯಾವ Layer ನ ಮುಖ್ಯ ಕಾರ್ಯ?",
+    "o": [
+      "Session",
+      "Network",
+      "Transport",
+      "Data Link"
+    ],
+    "a": 1,
+    "e": "OSI ಮಾದರಿಯ 3ನೇ ಪದರವಾದ Network Layer IP ವಿಳಾಸ ಮತ್ತು Routing ನಿರ್ವಹಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/OSI_protocols"
+  },
+  {
+    "q": "MAC Address ಆಧರಿಸಿ Frames ಅನ್ನು Forward ಮಾಡುವ ಸಾಮಾನ್ಯ Ethernet Switch ಯಾವ OSI Layer ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ?",
+    "o": [
+      "Physical",
+      "Transport",
+      "Data Link",
+      "Network"
+    ],
+    "a": 2,
+    "e": "MAC ವಿಳಾಸ ಮತ್ತು Frames ನಿರ್ವಹಣೆ OSI ಮಾದರಿಯ 2ನೇ ಪದರವಾದ Data Link Layer ನಲ್ಲಿದೆ. https://en.wikipedia.org/wiki/OSI_model"
+  },
+  {
+    "q": "OSI Model ನಲ್ಲಿ Frame, Packet ಮತ್ತು Bit ಎಂಬ PDU ಗಳು ಕ್ರಮವಾಗಿ ಯಾವ ಪದರಗಳಿಗೆ ಸೇರಿವೆ?",
+    "o": [
+      "Data Link, Network, Physical",
+      "Physical, Network, Data Link",
+      "Data Link, Physical, Network",
+      "Network, Data Link, Physical"
+    ],
+    "a": 0,
+    "e": "Data Link ಪದರದಲ್ಲಿ Frame, Network ಪದರದಲ್ಲಿ Packet ಹಾಗೂ Physical ಪದರದಲ್ಲಿ Bit ಬಳಸಲಾಗುತ್ತದೆ. https://en.wikipedia.org/wiki/OSI_protocols"
+  },
+  {
+    "q": "TCP ಕುರಿತು ಯಾವ ಹೇಳಿಕೆಗಳು ಸರಿಯಾಗಿವೆ?\nI. ಇದು Connection-oriented Protocol.\nII. ಇದು ಕಳೆದುಹೋದ Segments ಗಳ ಮರುಪ್ರಸಾರಕ್ಕೆ ವ್ಯವಸ್ಥೆ ಹೊಂದಿದೆ.",
+    "o": [
+      "ಎರಡೂ ತಪ್ಪು",
+      "I ಮತ್ತು II ಎರಡೂ",
+      "I ಮಾತ್ರ",
+      "II ಮಾತ್ರ"
+    ],
+    "a": 1,
+    "e": "TCP ಸಂಪರ್ಕ-ಆಧಾರಿತ ಪ್ರೋಟೋಕಾಲ್ ಆಗಿದ್ದು, ಕಳೆದುಹೋದ ದತ್ತಾಂಶವನ್ನು ಮರುಪ್ರಸಾರ ಮಾಡುವ ವಿಶ್ವಾಸಾರ್ಹ ಸೇವೆ ನೀಡುತ್ತದೆ. https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+  },
+  {
+    "q": "ಕಡಿಮೆ ವಿಳಂಬ ಮುಖ್ಯವಾಗಿರುವ Live Voice ಸಂವಹನದಲ್ಲಿ Transport Layer ಗೆ ಸಾಮಾನ್ಯವಾಗಿ ಬಳಸುವ Connectionless Protocol ಯಾವುದು?",
+    "o": [
+      "TCP",
+      "ARP",
+      "FTP",
+      "UDP"
+    ],
+    "a": 3,
+    "e": "UDP ಹ್ಯಾಂಡ್‌ಶೇಕ್ ಅಥವಾ ಮರುಪ್ರಸಾರವಿಲ್ಲದೆ ವೇಗವಾಗಿ ದತ್ತಾಂಶ ಕಳುಹಿಸುವುದರಿಂದ Live Voice ಗೆ ಸೂಕ್ತ. https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+  },
+  {
+    "q": "TCP Connection ಸ್ಥಾಪಿಸುವ Three-way Handshake ನ ಸರಿಯಾದ ಕ್ರಮ ಯಾವುದು?",
+    "o": [
+      "SYN-ACK → SYN → ACK",
+      "SYN → ACK → FIN",
+      "SYN → SYN-ACK → ACK",
+      "ACK → SYN → SYN-ACK"
+    ],
+    "a": 2,
+    "e": "TCP ಸಂಪರ್ಕ ಸ್ಥಾಪನೆಗೆ ಕ್ಲೈಂಟ್ SYN, ಸರ್ವರ್ SYN-ACK, ನಂತರ ಕ್ಲೈಂಟ್ ACK ಕಳುಹಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+  },
+  {
+    "q": "IP Address 192.168.10.25 ಯಾವ Addressing Version ಗೆ ಸೇರಿದೆ ಮತ್ತು ಅದರ ಉದ್ದ ಎಷ್ಟು?",
+    "o": [
+      "IPv4, 128 bits",
+      "IPv6, 64 bits",
+      "IPv6, 32 bits",
+      "IPv4, 32 bits"
+    ],
+    "a": 3,
+    "e": "ನಾಲ್ಕು ದಶಮಾಂಶ ಸಂಖ್ಯೆಗಳಿರುವ ಈ ವಿಳಾಸ IPv4 ಆಗಿದ್ದು, ಇದರ ಒಟ್ಟು ಉದ್ದ 32 bits. https://en.wikipedia.org/wiki/Internet_Protocol"
+  },
+  {
+    "q": "ಕೆಳಗಿನ ಯಾವುದು ಮಾನ್ಯ IPv4 Address ಅಲ್ಲ?",
+    "o": [
+      "192.168.256.1",
+      "192.168.1.254",
+      "10.5.0.1",
+      "172.16.4.10"
+    ],
+    "a": 0,
+    "e": "IPv4 ನ ಪ್ರತಿಯೊಂದು octet 0 ರಿಂದ 255 ರ ಒಳಗಿರಬೇಕು; 256 ಅಮಾನ್ಯವಾಗಿದೆ. https://en.wikipedia.org/wiki/IPv4"
+  },
+  {
+    "q": "ಕೆಳಗಿನ IPv4 Address ಗಳಲ್ಲಿ Private IP Address ಯಾವುದು?",
+    "o": [
+      "8.8.8.8",
+      "11.0.0.1",
+      "172.32.0.1",
+      "172.20.10.5"
+    ],
+    "a": 3,
+    "e": "RFC 1918 ಪ್ರಕಾರ 172.16.0.0–172.31.255.255 ಖಾಸಗಿ ವ್ಯಾಪ್ತಿಗೆ ಸೇರಿದ್ದು 172.20.10.5 Private IP ಆಗಿದೆ. https://datatracker.ietf.org/doc/html/rfc1918"
+  },
+  {
+    "q": "192.168.1.0/26 Subnet ನಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಎಷ್ಟು ಬಳಕೆಗೆ ಯೋಗ್ಯ Host Addresses ಇರುತ್ತವೆ?",
+    "o": [
+      "126",
+      "30",
+      "62",
+      "64"
+    ],
+    "a": 2,
+    "e": "/26 ನಲ್ಲಿ 6 Host bits ಇರುವುದರಿಂದ 2^6 = 64 ವಿಳಾಸಗಳಿವೆ; Network ಮತ್ತು Broadcast ಬಿಟ್ಟರೆ 62 ಬಳಕೆಗೆ ಯೋಗ್ಯ. https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing"
+  },
+  {
+    "q": "IPv4 Subnet Mask 255.255.255.0 ಗೆ ಸಮಾನವಾದ CIDR Notation ಯಾವುದು?",
+    "o": [
+      "/25",
+      "/24",
+      "/16",
+      "/32"
+    ],
+    "a": 1,
+    "e": "255.255.255.0 ನಲ್ಲಿ ಮೊದಲ 24 bits ಗಳು 1 ಆಗಿರುವುದರಿಂದ ಇದರ CIDR ರೂಪ /24 ಆಗಿದೆ. https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing"
+  },
+  {
+    "q": "192.168.1.45/24 ವಿಳಾಸದ Network Address ಯಾವುದು?",
+    "o": [
+      "192.168.0.0",
+      "192.168.1.45",
+      "192.168.1.0",
+      "192.168.1.255"
+    ],
+    "a": 2,
+    "e": "/24 prefix ನಲ್ಲಿ ಕೊನೆಯ octet ಅನ್ನು 0 ಮಾಡಿದಾಗ ಸಿಗುವ Network Address 192.168.1.0 ಆಗಿದೆ. https://en.wikipedia.org/wiki/Default_gateway"
+  },
+  {
+    "q": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ IPv6 ಕುರಿತು ತಪ್ಪಾದ ಹೇಳಿಕೆ ಯಾವುದು?",
+    "o": [
+      "Colon ಮೂಲಕ ಗುಂಪುಗಳನ್ನು ಬೇರ್ಪಡಿಸಲಾಗುತ್ತದೆ",
+      "32-bit Address ಹೊಂದಿದೆ",
+      "128-bit Address ಹೊಂದಿದೆ",
+      "Hexadecimal ರೂಪದಲ್ಲಿ ಬರೆಯಬಹುದು"
+    ],
+    "a": 1,
+    "e": "IPv6 ವಿಳಾಸ 128-bit ಉದ್ದದ್ದಾಗಿದೆ; 32-bit ವಿಳಾಸ IPv4 ಗೆ ಸಂಬಂಧಿಸಿದೆ. https://en.wikipedia.org/wiki/IPv6"
+  },
+  {
+    "q": "ಕಂಪ್ಯೂಟರ್ ತನ್ನ ಸ್ಥಳೀಯ TCP/IP Stack ಅನ್ನು ಪರೀಕ್ಷಿಸಲು ಸಾಮಾನ್ಯವಾಗಿ ಬಳಸುವ IPv4 Loopback Address ಯಾವುದು?",
+    "o": [
+      "0.0.0.0",
+      "255.255.255.255",
+      "127.0.0.1",
+      "192.168.0.1"
+    ],
+    "a": 2,
+    "e": "127.0.0.0/8 ವ್ಯಾಪ್ತಿ loopback ಗೆ ಮೀಸಲಾಗಿದ್ದು, 127.0.0.1 ಸಾಮಾನ್ಯ localhost ವಿಳಾಸವಾಗಿದೆ. https://en.wikipedia.org/wiki/IPv4"
+  },
+  {
+    "q": "ಸ್ಥಳೀಯ ಜಾಲದಲ್ಲಿ IPv4 Address ಗೆ ಸಂಬಂಧಿಸಿದ MAC Address ಕಂಡುಹಿಡಿಯಲು ಬಳಸುವ Protocol ಯಾವುದು?",
+    "o": [
+      "DNS",
+      "ICMP",
+      "DHCP",
+      "ARP"
+    ],
+    "a": 3,
+    "e": "ARP ಸ್ಥಳೀಯ ಜಾಲದಲ್ಲಿ IPv4 ವಿಳಾಸಕ್ಕೆ ಅನುಗುಣವಾದ MAC ವಿಳಾಸವನ್ನು ಪತ್ತೆಹಚ್ಚುತ್ತದೆ. https://en.wikipedia.org/wiki/Address_Resolution_Protocol"
+  },
+  {
+    "q": "ಒಂದು ಕಂಪ್ಯೂಟರ್‌ಗೆ IP Address, Subnet Mask ಮತ್ತು Default Gateway ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನೀಡುವ Protocol ಯಾವುದು?",
+    "o": [
+      "SMTP",
+      "HTTP",
+      "DHCP",
+      "SNMP"
+    ],
+    "a": 2,
+    "e": "DHCP ಸರ್ವರ್ ಸಾಧನಗಳಿಗೆ IP ವಿಳಾಸ ಮತ್ತು ಇತರ ಜಾಲ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಹಂಚಿಕೆ ಮಾಡುತ್ತದೆ. https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol"
+  },
+  {
+    "q": "Domain Name ಅನ್ನು IP Address ಗೆ Resolve ಮಾಡಲು ಮುಖ್ಯವಾಗಿ ಯಾವ ಸೇವೆಯನ್ನು ಬಳಸಲಾಗುತ್ತದೆ?",
+    "o": [
+      "NTP",
+      "DNS",
+      "FTP",
+      "SMTP"
+    ],
+    "a": 1,
+    "e": "DNS ಮಾನವರು ಓದಬಹುದಾದ ಡೊಮೇನ್ ಹೆಸರುಗಳನ್ನು ಕಂಪ್ಯೂಟರ್ ಬಳಸುವ IP ವಿಳಾಸಗಳಿಗೆ ಪರಿವರ್ತಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Domain_Name_System"
+  },
+  {
+    "q": "HTTP ಮತ್ತು HTTPS ಗಳ ಸುಪ್ರಸಿದ್ಧ Default Ports ಕ್ರಮವಾಗಿ ಯಾವುವು?",
+    "o": [
+      "80, 443",
+      "21, 22",
+      "443, 80",
+      "25, 110"
+    ],
+    "a": 0,
+    "e": "HTTP ಸಾಮಾನ್ಯವಾಗಿ port 80 ಅನ್ನು ಮತ್ತು ಸುರಕ್ಷಿತ HTTPS port 443 ಅನ್ನು ಬಳಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Port_(computer_networking)"
+  },
+  {
+    "q": "SSH, FTP Control ಮತ್ತು SMTP ಗಳ Default Ports ಕ್ರಮವಾಗಿ ಯಾವುವು?",
+    "o": [
+      "22, 25, 21",
+      "21, 22, 25",
+      "25, 21, 22",
+      "22, 21, 25"
+    ],
+    "a": 3,
+    "e": "IANA ಪ್ರಕಾರ SSH port 22, FTP Control port 21 ಮತ್ತು SMTP port 25 ಬಳಸುತ್ತವೆ. https://en.wikipedia.org/wiki/Port_(computer_networking)"
+  },
+  {
+    "q": "ಇ-ಮೇಲ್ ಸಂದೇಶಗಳನ್ನು Server ಮೇಲೆಯೇ ಉಳಿಸಿ ಹಲವು ಸಾಧನಗಳಲ್ಲಿ ಸಮನ್ವಯಗೊಳಿಸಿ ಓದಲು ಸೂಕ್ತ Protocol ಯಾವುದು?",
+    "o": [
+      "FTP",
+      "IMAP",
+      "SNMP",
+      "SMTP"
+    ],
+    "a": 1,
+    "e": "IMAP ಸಂದೇಶಗಳನ್ನು ಸರ್ವರ್‌ನಲ್ಲೇ ಉಳಿಸಿ ಹಲವು ಇ-ಮೇಲ್ ಕ್ಲೈಂಟ್‌ಗಳ ನಡುವೆ ಸಮನ್ವಯ ಒದಗಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol"
+  },
+  {
+    "q": "Ping Command ಸಾಮಾನ್ಯವಾಗಿ ಯಾವ Protocol ನ Echo Request ಮತ್ತು Echo Reply ಸಂದೇಶಗಳನ್ನು ಬಳಸುತ್ತದೆ?",
+    "o": [
+      "ICMP",
+      "TCP",
+      "ARP",
+      "DNS"
+    ],
+    "a": 0,
+    "e": "Ping ಸಾಧನದ ತಲುಪುವಿಕೆಯನ್ನು ಪರೀಕ್ಷಿಸಲು ICMP Echo Request ಹಾಗೂ Echo Reply ಬಳಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Ping_(networking_utility)"
+  },
+  {
+    "q": "Packet ಗಳು ಗುರಿಯನ್ನು ತಲುಪುವಾಗ ಹಾದುಹೋಗುವ ಹಲವು Router Hops ಗುರುತಿಸಲು ಬಳಸುವ Utility ಯಾವುದು?",
+    "o": [
+      "ipconfig",
+      "netstat",
+      "nslookup",
+      "traceroute / tracert"
+    ],
+    "a": 3,
+    "e": "IP ಜಾಲದಲ್ಲಿ ಪ್ಯಾಕೆಟ್‌ಗಳು ಸಾಗುವ ಮಾರ್ಗ ಮತ್ತು ವಿಳಂಬವನ್ನು ತೋರಿಸಲು traceroute/tracert ಬಳಸಲಾಗುತ್ತದೆ. https://en.wikipedia.org/wiki/Traceroute"
+  },
+  {
+    "q": "ಒಂದು ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ಬೇರೆ ಜಾಲಕ್ಕೆ Packet ಕಳುಹಿಸಲು ಬಳಸುವ Default Gateway ಸಾಮಾನ್ಯವಾಗಿ ಯಾವ ಸಾಧನ?",
+    "o": [
+      "Router",
+      "Hub",
+      "NIC",
+      "Repeater"
+    ],
+    "a": 0,
+    "e": "ಬೇರೆ ಜಾಲಗಳಿಗೆ ಪ್ಯಾಕೆಟ್‌ಗಳನ್ನು ರವಾನಿಸುವ Default Gateway ಸಾಮಾನ್ಯವಾಗಿ Router ಆಗಿರುತ್ತದೆ. https://en.wikipedia.org/wiki/Default_gateway"
+  },
+  {
+    "q": "ಯಾವ ಸಾಧನವು ಸ್ವೀಕರಿಸಿದ Signal ಅನ್ನು ಪುನರುತ್ಪಾದಿಸಿ ಜಾಲದ ಪ್ರಸರಣ ದೂರವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ?",
+    "o": [
+      "Gateway",
+      "Router",
+      "Firewall",
+      "Repeater"
+    ],
+    "a": 3,
+    "e": "Repeater ಭೌತಿಕ ಸಿಗ್ನಲ್ ಅನ್ನು ವರ್ಧಿಸಿ ಪುನರುತ್ಪಾದಿಸುವ ಮೂಲಕ ಜಾಲದ ವ್ಯಾಪ್ತಿ ಹೆಚ್ಚಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Repeater"
+  },
+  {
+    "q": "Hub ಮತ್ತು ಸಾಮಾನ್ಯ Switch ಕುರಿತಂತೆ ಸರಿಯಾದ ಹೇಳಿಕೆ ಯಾವುದು?",
+    "o": [
+      "Hub ಪಡೆದ Signal ಅನ್ನು ಇತರ Ports ಗೆ ಪ್ರಸಾರ ಮಾಡುತ್ತದೆ; Switch MAC Table ಬಳಸುತ್ತದೆ",
+      "Switch ಎಲ್ಲಾ Ports ಗೆ ಪ್ರತಿಯೊಂದು Frame ಕಳುಹಿಸುತ್ತದೆ",
+      "Hub MAC Table ಬಳಸುತ್ತದೆ",
+      "ಇವೆರಡೂ IP Routing ಮಾಡುತ್ತವೆ"
+    ],
+    "a": 0,
+    "e": "Hub ಸಿಗ್ನಲ್ ಅನ್ನು ಎಲ್ಲಾ ಪೋರ್ಟ್‌ಗಳಿಗೆ ಕಳುಹಿಸಿದರೆ, Switch MAC Table ಬಳಸಿ ನಿಖರ ಪೋರ್ಟ್‌ಗೆ Frame ಕಳುಹಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Network_switch"
+  },
+  {
+    "q": "ಒಂದು ಮನೆ ಅಥವಾ ಕಚೇರಿಯ ಹಲವು Private IP ಸಾಧನಗಳು ಒಂದೇ Public IPv4 Address ಬಳಸಿ Internet ಸಂಪರ್ಕಿಸುವ ವ್ಯವಸ್ಥೆ ಯಾವುದು?",
+    "o": [
+      "ARP",
+      "DNS Cache",
+      "PAT (NAT Overload)",
+      "VLAN"
+    ],
+    "a": 2,
+    "e": "PAT ಪೋರ್ಟ್ ಸಂಖ್ಯೆಗಳನ್ನು ಬಳಸಿ ಹಲವು ಖಾಸಗಿ IP ವಿಳಾಸಗಳನ್ನು ಒಂದೇ ಸಾರ್ವಜನಿಕ IP ಗೆ ನಕ್ಷೆ ಮಾಡುತ್ತದೆ. https://en.wikipedia.org/wiki/Network_address_translation"
+  },
+  {
+    "q": "VLAN ರಚಿಸುವ ಮುಖ್ಯ ಉದ್ದೇಶ ಯಾವುದು?",
+    "o": [
+      "ಕೇಬಲ್ ವೇಗವನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ದ್ವಿಗುಣಗೊಳಿಸುವುದು",
+      "ಪ್ರತಿ ಕಂಪ್ಯೂಟರ್‌ಗೆ DNS Server ಸ್ಥಾಪಿಸುವುದು",
+      "Public IP ಗಳನ್ನು ಹೆಚ್ಚಿಸುವುದು",
+      "ಒಂದೇ Physical Switch ಜಾಲವನ್ನು Logical Broadcast Domains ಆಗಿ ವಿಭಜಿಸುವುದು"
+    ],
+    "a": 3,
+    "e": "VLAN ಒಂದೇ ಭೌತಿಕ Switch ಜಾಲವನ್ನು ಭದ್ರತೆ ಮತ್ತು ನಿರ್ವಹಣೆಗಾಗಿ ಹಲವು Broadcast Domains ಆಗಿ ವಿಭಜಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/VLAN"
+  },
+  {
+    "q": "Ethernet ಮತ್ತು Wi-Fi ಗಳ IEEE Standards ಕ್ರಮವಾಗಿ ಯಾವುವು?",
+    "o": [
+      "802.1Q, 802.3",
+      "802.3, 802.11",
+      "802.15, 802.16",
+      "802.11, 802.3"
+    ],
+    "a": 1,
+    "e": "ತಂತಿ ಆಧಾರಿತ Ethernet ಗೆ IEEE 802.3 ಮತ್ತು ವೈರ್‌ಲೆಸ್ Wi-Fi ಗೆ IEEE 802.11 ಮಾನದಂಡಗಳು. https://en.wikipedia.org/wiki/IEEE_802.11"
+  },
+  {
+    "q": "Shared Half-Duplex Ethernet ಮತ್ತು Wi-Fi ನ Medium Access ವಿಧಾನಗಳನ್ನು ಕ್ರಮವಾಗಿ ಗುರುತಿಸಿ.",
+    "o": [
+      "CSMA/CD, CSMA/CA",
+      "Token Passing, CSMA/CD",
+      "FDMA, TDMA",
+      "CSMA/CA, CSMA/CD"
+    ],
+    "a": 0,
+    "e": "ಹಳೆಯ ಹಂಚಿದ Ethernet ನಲ್ಲಿ CSMA/CD ಮತ್ತು ವೈರ್‌ಲೆಸ್ Wi-Fi ನಲ್ಲಿ CSMA/CA ಬಳಸಲಾಗುತ್ತದೆ. https://en.wikipedia.org/wiki/Carrier-sense_multiple_access"
+  },
+  {
+    "q": "Wi-Fi Network ನಲ್ಲಿ SSID ಎಂದರೆ ಏನು?",
+    "o": [
+      "Wi-Fi Password",
+      "Router ನ MAC Address",
+      "Wireless Network ನ ಗುರುತಿನ ಹೆಸರು",
+      "IP Address ನ Subnet Mask"
+    ],
+    "a": 2,
+    "e": "SSID ಎಂಬುದು IEEE 802.11 ವೈರ್‌ಲೆಸ್ ಜಾಲವನ್ನು ಗುರುತಿಸುವ ಹೆಸರು (Service Set Identifier). https://en.wikipedia.org/wiki/Service_set_(802.11_network)"
+  },
+  {
+    "q": "Wi-Fi ಜಾಲದ ದೃಢ ಸುರಕ್ಷತೆಗಾಗಿ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಸೂಕ್ತವಾದ ಹೊಸ ಮಾನದಂಡ ಯಾವುದು?",
+    "o": [
+      "WPA3",
+      "Open Wi-Fi",
+      "WPA (Original)",
+      "WEP"
+    ],
+    "a": 0,
+    "e": "WPA3 ಬಲವಾದ ದೃಢೀಕರಣ ಮತ್ತು ಎನ್‌ಕ್ರಿಪ್ಷನ್ ನೀಡುವ ಆಧುನಿಕ Wi-Fi ಸುರಕ್ಷತಾ ಮಾನದಂಡವಾಗಿದೆ. https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access"
+  },
+  {
+    "q": "Bandwidth ಮತ್ತು Throughput ಕುರಿತಂತೆ ಸರಿಯಾದ ಹೇಳಿಕೆ ಯಾವುದು?",
+    "o": [
+      "ಎರಡೂ ಸದಾ ಸಮಾನ",
+      "Bandwidth ಸೈದ್ಧಾಂತಿಕ ಸಾಮರ್ಥ್ಯ; Throughput ನಿಜವಾದ ದತ್ತಾಂಶ ವರ್ಗಾವಣೆ ದರ",
+      "Bandwidth ಅನ್ನು ಕೇವಲ Seconds ನಲ್ಲಿ ಅಳೆಯಲಾಗುತ್ತದೆ",
+      "Throughput ಯಾವಾಗಲೂ Bandwidth ಗಿಂತ ಹೆಚ್ಚು"
+    ],
+    "a": 1,
+    "e": "Bandwidth ಗರಿಷ್ಠ ವರ್ಗಾವಣೆ ಸಾಮರ್ಥ್ಯವಾಗಿದ್ದರೆ, Throughput ಯಶಸ್ವಿಯಾಗಿ ವರ್ಗಾವಣೆಯಾದ ನಿಜವಾದ ದರ. https://en.wikipedia.org/wiki/Bandwidth_(computing)"
+  },
+  {
+    "q": "100 Mbps Link ನ ಸೈದ್ಧಾಂತಿಕ ಗರಿಷ್ಠ Byte ವರ್ಗಾವಣೆ ದರ ಎಷ್ಟು? (1 Byte = 8 bits)",
+    "o": [
+      "100 MB/s",
+      "800 MB/s",
+      "8 MB/s",
+      "12.5 MB/s"
+    ],
+    "a": 3,
+    "e": "1 Byte = 8 bits ಆದ್ದರಿಂದ 100 Mbps / 8 = 12.5 MB/s ಸೈದ್ಧಾಂತಿಕ ಗರಿಷ್ಠ ದರವಾಗುತ್ತದೆ. https://en.wikipedia.org/wiki/Bandwidth_(computing)"
+  },
+  {
+    "q": "ಜಾಲದಲ್ಲಿ Packet ಗುರಿಯನ್ನು ತಲುಪಲು ತೆಗೆದುಕೊಳ್ಳುವ ವಿಳಂಬ ಮತ್ತು ಆ ವಿಳಂಬದ ಬದಲಾವಣೆ ಕ್ರಮವಾಗಿ ಯಾವುವು?",
+    "o": [
+      "Latency, Jitter",
+      "Bandwidth, Packet Loss",
+      "Throughput, Latency",
+      "Jitter, Bandwidth"
+    ],
+    "a": 0,
+    "e": "ಪ್ಯಾಕೆಟ್ ತಲುಪುವ ಸಮಯ ವಿಳಂಬ Latency ಆಗಿದ್ದು, ಆ ವಿಳಂಬದಲ್ಲಾಗುವ ವ್ಯತ್ಯಾಸ Jitter ಆಗಿದೆ. https://en.wikipedia.org/wiki/Network_performance"
+  },
+  {
+    "q": "ಅನುಮೋದಿತ Access Rules ಆಧರಿಸಿ ಒಳಬರುವ ಮತ್ತು ಹೊರಹೋಗುವ Network Traffic ಅನ್ನು ನಿಯಂತ್ರಿಸುವ ವ್ಯವಸ್ಥೆ ಯಾವುದು?",
+    "o": [
+      "Repeater",
+      "DNS Resolver",
+      "Firewall",
+      "Modem"
+    ],
+    "a": 2,
+    "e": "Firewall ನಿಯಮಗಳ ಆಧಾರದಲ್ಲಿ ಜಾಲದ ಒಳಬರುವ ಮತ್ತು ಹೊರಹೋಗುವ ಟ್ರಾಫಿಕ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ ನಿಯಂತ್ರಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Firewall_(computing)"
+  },
+  {
+    "q": "VPN ನ ಮುಖ್ಯ ಕಾರ್ಯ ಯಾವುದು?",
+    "o": [
+      "ದತ್ತಾಂಶವನ್ನು ಸಂಕುಚಿತಗೊಳಿಸುವುದು ಮಾತ್ರ",
+      "ಸಾರ್ವಜನಿಕ ಜಾಲದ ಮೂಲಕ ಸುರಕ್ಷಿತ Logical Tunnel ಒದಗಿಸುವುದು",
+      "IP Address ಅನ್ನು DNS Name ಗೆ ಬದಲಾಯಿಸುವುದು",
+      "Ethernet Frame ಗೆ MAC Address ನೀಡುವುದು"
+    ],
+    "a": 1,
+    "e": "VPN ಎನ್‌ಕ್ರಿಪ್ಷನ್ ಮತ್ತು tunneling ಬಳಸಿ ಸಾರ್ವಜನಿಕ ಜಾಲದ ಮೂಲಕ ಸುರಕ್ಷಿತ ಸಂಪರ್ಕ ಕಲ್ಪಿಸುತ್ತದೆ. https://en.wikipedia.org/wiki/Virtual_private_network"
+  },
+  {
+    "q": "HTTPS ಕುರಿತು ಹೇಳಿಕೆಗಳನ್ನು ಗಮನಿಸಿ:\nI. ಇದು TLS ಬಳಸುತ್ತದೆ.\nII. HTTPS ಇರುವುದರಿಂದ Website ಯಾವಾಗಲೂ ವಿಶ್ವಾಸಾರ್ಹವಾಗಿರುತ್ತದೆ.",
+    "o": [
+      "ಎರಡೂ ತಪ್ಪು",
+      "ಎರಡೂ ಸರಿ",
+      "I ಮಾತ್ರ",
+      "II ಮಾತ್ರ"
+    ],
+    "a": 2,
+    "e": "HTTPS ದತ್ತಾಂಶವನ್ನು TLS ಮೂಲಕ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುತ್ತದೆ; ಆದರೆ ಅದು ವೆಬ್‌ಸೈಟ್‌ನ ಒಳ್ಳೆಯತನವನ್ನು ಖಾತರಿಪಡಿಸುವುದಿಲ್ಲ. https://en.wikipedia.org/wiki/HTTPS"
+  },
+  {
+    "q": "Client-Server ಜಾಲ ಮತ್ತು Peer-to-Peer ಜಾಲದ ನಡುವಿನ ಪ್ರಮುಖ ವ್ಯತ್ಯಾಸ ಯಾವುದು?",
+    "o": [
+      "Client-Server ನಲ್ಲಿ ಕೇವಲ ಒಂದು ಕಂಪ್ಯೂಟರ್ ಇರುತ್ತದೆ",
+      "P2P ನಲ್ಲಿ IP Address ಇರುವುದಿಲ್ಲ",
+      "P2P ಗೆ ಜಾಲ ಸಂಪರ್ಕ ಅಗತ್ಯವಿಲ್ಲ",
+      "Client-Server ನಲ್ಲಿ ಕೇಂದ್ರೀಕೃತ ಸೇವೆ; P2P ನಲ್ಲಿ Peers ನೇರವಾಗಿ ಸಂಪನ್ಮೂಲ ಹಂಚಿಕೊಳ್ಳಬಹುದು"
+    ],
+    "a": 3,
+    "e": "Client-Server ನಲ್ಲಿ ಕೇಂದ್ರೀಯ ಸರ್ವರ್ ಸೇವೆ ನೀಡುತ್ತದೆ; P2P ನಲ್ಲಿ ಸಾಧನಗಳು ನೇರವಾಗಿ ಸಂಪನ್ಮೂಲ ಹಂಚಿಕೊಳ್ಳುತ್ತವೆ. https://en.wikipedia.org/wiki/Peer-to-peer"
+  },
+  {
+    "q": "Intranet ಮತ್ತು Extranet ಕುರಿತ ಸರಿಯಾದ ಹೇಳಿಕೆ ಯಾವುದು?",
+    "o": [
+      "Intranet ಸಂಸ್ಥೆಯ ಆಂತರಿಕ ಜಾಲ; Extranet ಆಯ್ದ ಹೊರಗಿನವರಿಗೆ ನಿಯಂತ್ರಿತ ಪ್ರವೇಶ ನೀಡುತ್ತದೆ",
+      "Intranet ಎಲ್ಲರಿಗೂ ಮುಕ್ತ Internet ಆಗಿದೆ",
+      "Extranet ಗೆ Access Control ಇರುವುದಿಲ್ಲ",
+      "ಎರಡೂ ಒಂದೇ ಅರ್ಥ ಹೊಂದಿವೆ"
+    ],
+    "a": 0,
+    "e": "Intranet ಉದ್ಯೋಗಿಗಳಿಗೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿದ್ದರೆ, Extranet ಅನುಮೋದಿತ ಗ್ರಾಹಕರು ಅಥವಾ ಪಾಲುದಾರರಿಗೆ ಪ್ರವೇಶ ನೀಡುತ್ತದೆ. https://en.wikipedia.org/wiki/Intranet"
+  },
+  {
+    "q": "SNMP, NTP ಮತ್ತು SFTP ಗಳ ಮುಖ್ಯ ಕಾರ್ಯಗಳು ಕ್ರಮವಾಗಿ ಯಾವುವು?",
+    "o": [
+      "Network Management, ಸುರಕ್ಷಿತ File Transfer, ಸಮಯ ಸಮನ್ವಯ",
+      "ಸುರಕ್ಷಿತ File Transfer, Network Management, ಸಮಯ ಸಮನ್ವಯ",
+      "ಸಮಯ ಸಮನ್ವಯ, Network Management, ಸುರಕ್ಷಿತ File Transfer",
+      "Network Management, ಸಮಯ ಸಮನ್ವಯ, ಸುರಕ್ಷಿತ File Transfer"
+    ],
+    "a": 3,
+    "e": "SNMP ಜಾಲ ನಿರ್ವಹಣೆ, NTP ಸಮಯ ಸಮನ್ವಯ ಮತ್ತು SFTP ಸುರಕ್ಷಿತ ಫೈಲ್ ವರ್ಗಾವಣೆಗೆ ಬಳಕೆಯಾಗುತ್ತವೆ. https://beta.computer-networking.info/syllabus/default/glossary.html"
+  },
+  {
+    "q": "ಒಂದು ಕಂಪ್ಯೂಟರ್ IP Address ಮೂಲಕ Website ತಲುಪುತ್ತದೆ; ಆದರೆ Domain Name ಮೂಲಕ ತಲುಪುವುದಿಲ್ಲ. ಮೊದಲಿಗೆ ಯಾವ ಸೇವೆಯನ್ನು ಪರಿಶೀಲಿಸಬೇಕು?",
+    "o": [
+      "Ethernet Cable ಮಾತ್ರ",
+      "DNS Resolution",
+      "FTP Server",
+      "DHCP Lease ಮಾತ್ರ"
+    ],
+    "a": 1,
+    "e": "IP ಮೂಲಕ ಸಂಪರ್ಕ ಆಗುತ್ತಿದ್ದು ಹೆಸರಿನಿಂದ ಆಗದಿದ್ದರೆ Domain-IP ಪರಿವರ್ತಿಸುವ DNS ಸಮಸ್ಯೆ ಇರುತ್ತದೆ. https://en.wikipedia.org/wiki/Domain_Name_System"
+  }
+]
